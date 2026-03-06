@@ -1,0 +1,107 @@
+import { Link } from "wouter";
+import { Phone, MessageCircle, MapPin, Clock, Flame, Mail } from "lucide-react";
+import { districts } from "@/data/districts";
+import { services } from "@/data/services";
+
+export default function Footer() {
+  const featuredDistricts = districts.slice(0, 16);
+
+  return (
+    <footer className="bg-gray-900 text-gray-300">
+      <div className="max-w-7xl mx-auto px-4 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          <div>
+            <div className="flex items-center gap-2 mb-5">
+              <div className="w-9 h-9 bg-orange-500 rounded-md flex items-center justify-center">
+                <Flame className="w-5 h-5 text-white" />
+              </div>
+              <div>
+                <div className="font-bold text-white text-base leading-tight">İstanbul Kombi</div>
+                <div className="text-xs text-orange-400 font-medium leading-tight">Servisi</div>
+              </div>
+            </div>
+            <p className="text-sm text-gray-400 leading-relaxed mb-5">
+              İstanbul'un tüm ilçelerinde 7/24 kombi servisi, bakım, tamir, montaj ve petek temizleme hizmetleri sunuyoruz.
+            </p>
+            <div className="space-y-3">
+              <a href="tel:02122126726" className="flex items-center gap-2.5 text-sm hover:text-orange-400 transition-colors" data-testid="link-footer-phone">
+                <Phone className="w-4 h-4 text-orange-400 flex-shrink-0" />
+                <span>0212 212 67 26</span>
+              </a>
+              <a href="https://wa.me/905323904547" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-sm hover:text-green-400 transition-colors" data-testid="link-footer-whatsapp">
+                <MessageCircle className="w-4 h-4 text-green-400 flex-shrink-0" />
+                <span>0532 390 45 47</span>
+              </a>
+              <div className="flex items-center gap-2.5 text-sm">
+                <Clock className="w-4 h-4 text-orange-400 flex-shrink-0" />
+                <span>7/24 Acil Servis</span>
+              </div>
+              <div className="flex items-center gap-2.5 text-sm">
+                <MapPin className="w-4 h-4 text-orange-400 flex-shrink-0" />
+                <span>İstanbul, Türkiye</span>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 className="text-white font-semibold text-base mb-4">Hizmetlerimiz</h3>
+            <ul className="space-y-2">
+              {services.map(s => (
+                <li key={s.slug}>
+                  <Link href={`/hizmet/${s.slug}`} data-testid={`link-footer-service-${s.slug}`}>
+                    <span className="text-sm text-gray-400 hover:text-orange-400 transition-colors cursor-pointer">
+                      {s.name}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-white font-semibold text-base mb-4">İlçe Servisleri (1)</h3>
+            <ul className="space-y-2">
+              {featuredDistricts.slice(0, 8).map(d => (
+                <li key={d.slug}>
+                  <Link href={`/${d.slug}-kombi-servisi`} data-testid={`link-footer-district-${d.slug}`}>
+                    <span className="text-sm text-gray-400 hover:text-orange-400 transition-colors cursor-pointer">
+                      {d.name} Kombi Servisi
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div>
+            <h3 className="text-white font-semibold text-base mb-4">İlçe Servisleri (2)</h3>
+            <ul className="space-y-2">
+              {featuredDistricts.slice(8, 16).map(d => (
+                <li key={d.slug}>
+                  <Link href={`/${d.slug}-kombi-servisi`} data-testid={`link-footer-district2-${d.slug}`}>
+                    <span className="text-sm text-gray-400 hover:text-orange-400 transition-colors cursor-pointer">
+                      {d.name} Kombi Servisi
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 pt-8 border-t border-gray-800">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+            <p className="text-sm text-gray-500">
+              © {new Date().getFullYear()} İstanbul Kombi Servisi. Tüm hakları saklıdır.
+            </p>
+            <div className="flex flex-wrap gap-4 text-sm text-gray-500">
+              <Link href="/hakkimizda"><span className="hover:text-orange-400 cursor-pointer transition-colors">Hakkımızda</span></Link>
+              <Link href="/iletisim"><span className="hover:text-orange-400 cursor-pointer transition-colors">İletişim</span></Link>
+              <Link href="/ilceler"><span className="hover:text-orange-400 cursor-pointer transition-colors">Tüm İlçeler</span></Link>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

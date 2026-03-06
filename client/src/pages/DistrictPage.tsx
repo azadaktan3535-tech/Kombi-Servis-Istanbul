@@ -1,0 +1,193 @@
+import { useParams } from "wouter";
+import { Link } from "wouter";
+import { Phone, MessageCircle, CheckCircle, MapPin, Clock, Wrench, Star, ChevronRight, ArrowLeft } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { getDistrictBySlug, districts } from "@/data/districts";
+import { services } from "@/data/services";
+import ServiceCard from "@/components/ServiceCard";
+import NotFound from "@/pages/not-found";
+
+export default function DistrictPage() {
+  const params = useParams<{ slug: string }>();
+  const rawSlug = params.slug || "";
+  const districtSlug = rawSlug.replace("-kombi-servisi", "");
+  const district = getDistrictBySlug(districtSlug);
+
+  if (!district) return <NotFound />;
+
+  const nearbyDistricts = districts.filter(d => d.slug !== district.slug).slice(0, 8);
+
+  return (
+    <div>
+      <title>{district.title} - 7/24 Kombi Tamir, Bakım, Montaj | 0212 212 67 26</title>
+      <meta name="description" content={district.metaDescription} />
+      <meta name="keywords" content={district.keywords} />
+
+      <section className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-orange-950 text-white overflow-hidden">
+        <div className="absolute inset-0 opacity-10">
+          <div className="absolute top-0 left-0 w-80 h-80 bg-orange-400 rounded-full filter blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+          <div className="absolute bottom-0 right-0 w-64 h-64 bg-orange-500 rounded-full filter blur-3xl translate-x-1/4 translate-y-1/4"></div>
+        </div>
+        <div className="relative max-w-7xl mx-auto px-4 py-16 lg:py-20">
+          <Link href="/">
+            <span className="inline-flex items-center gap-1.5 text-gray-400 hover:text-white text-sm mb-6 cursor-pointer transition-colors" data-testid="link-breadcrumb-home">
+              <ArrowLeft className="w-4 h-4" />
+              Anasayfa
+            </span>
+          </Link>
+          <div className="inline-flex items-center gap-2 bg-orange-500/20 border border-orange-400/30 rounded-full px-4 py-1.5 text-orange-300 text-sm font-medium mb-5">
+            <MapPin className="w-4 h-4" />
+            {district.name}
+          </div>
+          <h1 className="text-4xl md:text-5xl font-bold mb-5">
+            {district.name} <span className="text-orange-400">Kombi Servisi</span>
+          </h1>
+          <p className="text-gray-300 text-lg max-w-2xl leading-relaxed mb-8">
+            {district.name}'de 7/24 kombi tamir, bakım, montaj ve petek temizleme hizmetleri. Aynı gün hizmet garantisi.
+          </p>
+          <div className="flex flex-wrap gap-4 mb-8">
+            <a href="tel:02122126726" data-testid="link-district-phone">
+              <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-white font-bold gap-2.5 border-0 text-base px-7">
+                <Phone className="w-5 h-5" />
+                0212 212 67 26
+              </Button>
+            </a>
+            <a href="https://wa.me/905323904547?text=Merhaba%2C%20{district.name}%20kombi%20servisi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" data-testid="link-district-whatsapp">
+              <Button size="lg" variant="outline" className="border-green-400/50 text-green-300 bg-green-500/10 font-bold gap-2.5 text-base px-7">
+                <MessageCircle className="w-5 h-5" />
+                WhatsApp
+              </Button>
+            </a>
+          </div>
+          <div className="flex flex-wrap gap-5 text-sm text-gray-400">
+            {["7/24 Acil Servis", "Aynı Gün Hizmet", "Garantili Onarım", "Ücretsiz Keşif"].map(f => (
+              <div key={f} className="flex items-center gap-2">
+                <CheckCircle className="w-4 h-4 text-orange-400" />
+                <span>{f}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-orange-50 border-b border-orange-100 py-5">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="flex items-center gap-2 text-sm text-gray-500 flex-wrap">
+            <Link href="/"><span className="hover:text-orange-600 cursor-pointer">Anasayfa</span></Link>
+            <ChevronRight className="w-4 h-4" />
+            <Link href="/ilceler"><span className="hover:text-orange-600 cursor-pointer">İlçeler</span></Link>
+            <ChevronRight className="w-4 h-4" />
+            <span className="text-orange-600 font-medium">{district.name} Kombi Servisi</span>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-14 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <div className="lg:col-span-2">
+              <h2 className="text-2xl font-bold text-gray-900 mb-5">{district.name} Kombi Servisi Hakkında</h2>
+              <div className="prose prose-gray max-w-none">
+                <p className="text-gray-600 leading-relaxed mb-4">
+                  <strong>{district.name} kombi servisi</strong> olarak İstanbul {district.name} ve çevresinde yaşayan tüm müşterilerimize 7/24 profesyonel kombi hizmeti sunuyoruz. Deneyimli ve sertifikalı teknisyen kadromuzla {district.name}'deki arızanızı en kısa sürede gideriyor, konfor ve ısınma sorunlarınıza kalıcı çözümler üretiyoruz.
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-4">
+                  {district.name} bölgesinde Bosch, Vaillant, Baymak, Demirdöküm, Ariston ve daha pek çok marka kombiye servis veriyoruz. Yıllık periyodik bakım, acil arıza giderme, sıfır kombi montajı ve petek temizleme hizmetlerimizle {district.name} sakinlerinin güvenilir kombi servis firması olarak hizmetinizdeyiz.
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-6">
+                  Kış mevsiminde aniden bozulan kombiniz için saatler beklemenize gerek yok. {district.name} kombi servis hattımızı aradığınızda en geç 2 saat içinde teknisyenimiz kapınızda olacaktır.
+                </p>
+                <h3 className="text-xl font-bold text-gray-900 mb-4">{district.name}'de Sunduğumuz Hizmetler</h3>
+                <ul className="space-y-2 mb-6">
+                  {["Kombi arıza tespiti ve onarımı", "Yıllık kombi bakımı", "Sıfır kombi montajı", "Petek temizleme", "Kalorifer sistemi servisi", "Doğalgaz tesisatı"].map(item => (
+                    <li key={item} className="flex items-center gap-2.5 text-gray-600">
+                      <CheckCircle className="w-4 h-4 text-orange-500 flex-shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="space-y-5">
+              <div className="bg-orange-50 border border-orange-200 rounded-2xl p-6">
+                <h3 className="font-bold text-gray-900 text-lg mb-4">Hemen İletişime Geçin</h3>
+                <div className="space-y-4">
+                  <a href="tel:02122126726" className="flex items-center gap-3 bg-orange-500 text-white rounded-xl p-4 font-semibold hover:bg-orange-600 transition-colors" data-testid="link-sidebar-phone">
+                    <Phone className="w-5 h-5" />
+                    <div>
+                      <div className="text-xs opacity-80">Telefon ile Ara</div>
+                      <div>0212 212 67 26</div>
+                    </div>
+                  </a>
+                  <a href="https://wa.me/905323904547" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 bg-green-500 text-white rounded-xl p-4 font-semibold hover:bg-green-600 transition-colors" data-testid="link-sidebar-whatsapp">
+                    <MessageCircle className="w-5 h-5" />
+                    <div>
+                      <div className="text-xs opacity-80">WhatsApp ile Yaz</div>
+                      <div>0532 390 45 47</div>
+                    </div>
+                  </a>
+                </div>
+                <div className="mt-4 flex items-center gap-2 text-sm text-orange-700 bg-orange-100 rounded-lg px-3 py-2">
+                  <Clock className="w-4 h-4" />
+                  <span>7/24 Acil Servis Hattı</span>
+                </div>
+              </div>
+
+              <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6">
+                <h3 className="font-bold text-gray-900 text-base mb-3">Hizmet Bölgemiz</h3>
+                <div className="flex items-start gap-2 text-sm text-gray-600">
+                  <MapPin className="w-4 h-4 text-orange-500 flex-shrink-0 mt-0.5" />
+                  <span>{district.name} ve çevresindeki tüm mahalle ve sokaklarda hizmet veriyoruz.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-8">Tüm Hizmetlerimiz</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {services.map(service => (
+              <ServiceCard key={service.slug} service={service} compact />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-6">Yakın İlçelerde de Hizmet Veriyoruz</h2>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            {nearbyDistricts.map(d => (
+              <Link href={`/${d.slug}-kombi-servisi`} key={d.slug} data-testid={`link-nearby-${d.slug}`}>
+                <div className="bg-gray-50 border border-gray-200 rounded-xl px-4 py-3 text-center hover:bg-orange-50 hover:border-orange-300 cursor-pointer transition-all">
+                  <span className="text-sm font-medium text-gray-700">{d.name} Kombi Servisi</span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-gradient-to-r from-orange-500 to-orange-600">
+        <div className="max-w-4xl mx-auto px-4 text-center text-white">
+          <h2 className="text-2xl md:text-3xl font-bold mb-3">
+            {district.name}'de Kombi Arızası mı?
+          </h2>
+          <p className="text-orange-100 mb-6">Hemen arayın, en geç 2 saat içinde kapınızda olalım.</p>
+          <div className="flex flex-wrap gap-4 justify-center">
+            <a href="tel:02122126726" data-testid="link-district-cta-phone">
+              <Button size="lg" className="bg-white text-orange-600 font-bold gap-2.5 border-0 text-base px-8">
+                <Phone className="w-5 h-5" />
+                0212 212 67 26
+              </Button>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
