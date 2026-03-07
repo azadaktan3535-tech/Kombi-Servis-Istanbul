@@ -1,11 +1,9 @@
 import { Link } from "wouter";
-import { Phone, MessageCircle, CheckCircle, Star, Clock, MapPin, Award, Users, Wrench, ArrowRight, ChevronRight } from "lucide-react";
+import { Phone, MessageCircle, CheckCircle, Star, Clock, MapPin, Award, Users, ArrowRight, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { services } from "@/data/services";
 import { districts } from "@/data/districts";
 import ServiceCard from "@/components/ServiceCard";
-
-const brands = ["Bosch", "Vaillant", "Baymak", "Demirdöküm", "Ariston", "Buderus", "Junkers", "ECA", "Ferroli", "Roca"];
 
 const faqs = [
   { q: "Kombi bakımı ne zaman yapılmalıdır?", a: "Kombinin yıllık bakımı, kış sezonu öncesi Eylül-Ekim aylarında yaptırmanızı öneririz. Düzenli bakım kombinizin ömrünü uzatır ve yakıt tasarrufu sağlar." },
@@ -139,22 +137,6 @@ export default function Home() {
               <div key={stat.label} className="text-center" data-testid={`stat-${stat.label}`}>
                 <div className="text-5xl font-bold mb-2">{stat.number}</div>
                 <div className="text-orange-100 text-lg">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-16 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">Servis Verdiğimiz Markalar</h2>
-            <p className="text-gray-500">Tüm büyük marka ve modellerde yetkili servis kalitesinde hizmet.</p>
-          </div>
-          <div className="flex flex-wrap justify-center gap-4">
-            {brands.map(brand => (
-              <div key={brand} className="bg-white border border-gray-200 rounded-xl px-6 py-3 font-bold text-gray-700 text-sm shadow-sm" data-testid={`badge-brand-${brand}`}>
-                {brand}
               </div>
             ))}
           </div>
