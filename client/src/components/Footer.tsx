@@ -16,8 +16,8 @@ export default function Footer() {
                 <Flame className="w-5 h-5 text-white" />
               </div>
               <div>
-                <div className="font-bold text-white text-base leading-tight">İstanbul Kombi</div>
-                <div className="text-xs text-orange-400 font-medium leading-tight">Servisi</div>
+                <div className="font-bold text-white text-base leading-tight">KombiServisi<span className="text-orange-400">34</span></div>
+                <div className="text-xs text-gray-400 font-medium leading-tight">kombiservisi34.com</div>
               </div>
             </div>
             <p className="text-sm text-gray-400 leading-relaxed mb-5">
@@ -92,7 +92,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-gray-500">
-              © 2014 - {new Date().getFullYear()} İstanbul Kombi Servisi. Tüm hakları saklıdır.
+              © 2014 - {new Date().getFullYear()} KombiServisi34. Tüm hakları saklıdır.
             </p>
             <div className="flex flex-wrap gap-4 text-sm text-gray-500">
               <Link href="/hakkimizda"><span className="hover:text-orange-400 cursor-pointer transition-colors">Hakkımızda</span></Link>

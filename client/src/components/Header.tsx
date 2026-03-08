@@ -21,8 +21,8 @@ export default function Header() {
                 <Flame className="w-5 h-5 text-white" />
               </div>
               <div>
-                <div className="font-bold text-gray-900 text-base leading-tight">İstanbul Kombi</div>
-                <div className="text-xs text-orange-500 font-medium leading-tight">Servisi</div>
+                <div className="font-bold text-gray-900 text-base leading-tight">KombiServisi<span className="text-orange-500">34</span></div>
+                <div className="text-xs text-gray-500 font-medium leading-tight">kombiservisi34.com</div>
               </div>
             </div>
           </Link>
