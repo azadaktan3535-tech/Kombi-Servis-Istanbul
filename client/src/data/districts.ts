@@ -287,6 +287,22 @@ export const districts: District[] = [
     description: "Çekmeköy'de 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
     metaDescription: "Çekmeköy kombi servisi - Çekmeköy'de kombi arıza, bakım, tamir, montaj ve petek temizleme hizmetleri. 7/24 acil servis: 0212 212 67 26",
     keywords: "çekmeköy kombi servisi, çekmeköy kombi tamiri, çekmeköy kombi bakımı, çekmeköy kombi montajı"
+  },
+  {
+    slug: "esenyurt",
+    name: "Esenyurt",
+    title: "Esenyurt Kombi Servisi",
+    description: "Esenyurt'ta 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
+    metaDescription: "Esenyurt kombi servisi - Esenyurt'ta kombi arıza, bakım, tamir, montaj ve petek temizleme hizmetleri. 7/24 acil servis: 0212 212 67 26",
+    keywords: "esenyurt kombi servisi, esenyurt kombi tamiri, esenyurt kombi bakımı, esenyurt kombi montajı"
+  },
+  {
+    slug: "bayrampaşa",
+    name: "Bayrampaşa",
+    title: "Bayrampaşa Kombi Servisi",
+    description: "Bayrampaşa'da 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
+    metaDescription: "Bayrampaşa kombi servisi - Bayrampaşa'da kombi arıza, bakım, tamir, montaj ve petek temizleme hizmetleri. 7/24 acil servis: 0212 212 67 26",
+    keywords: "bayrampaşa kombi servisi, bayrampaşa kombi tamiri, bayrampaşa kombi bakımı, bayrampaşa kombi montajı"
   }
 ];
 
