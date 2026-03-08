@@ -10,7 +10,7 @@ const faqs = [
   { q: "Petek temizliği ne sıklıkla yapılmalıdır?", a: "Petek temizliği genellikle 2-3 yılda bir yapılması önerilir. Ancak ısıtma verimliliğinde belirgin bir düşüş fark ederseniz daha erken yaptırabilirsiniz." },
   { q: "Kombi montajı ne kadar sürer?", a: "Standart bir kombi montajı ortalama 3-5 saat içinde tamamlanır. Baca veya boru hattı düzenlemesi gerektiren durumlarda bu süre uzayabilir." },
   { q: "7/24 acil servis verebiliyor musunuz?", a: "Evet, İstanbul'un tüm ilçelerinde 7/24 acil servis hizmeti sunuyoruz. Haftasonları ve resmi tatillerde de hizmetinizdeyiz." },
-  { q: "Hangi kombi markalarına servis veriyorsunuz?", a: "Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli, Roca başta olmak üzere tüm marka ve modellere servis veriyoruz." },
+  { q: "Hangi kombi markalarına servis veriyorsunuz?", a: "Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli başta olmak üzere tüm marka ve modellere servis veriyoruz." },
   { q: "Servis ücreti var mı?", a: "İlk keşif ziyareti ücretsizdir. Onarım veya bakım ücreti yapılacak işe göre belirlenir ve işe başlamadan önce size fiyat teklifi sunulur." }
 ];
 
@@ -97,6 +97,24 @@ export default function Home() {
       </section>
 
       <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Servis Verdiğimiz Markalar</h2>
+            <p className="text-gray-500 text-lg max-w-2xl mx-auto">
+              Tüm büyük marka ve modellerde yetkili servis kalitesinde hizmet.
+            </p>
+          </div>
+          <div className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-5 gap-4">
+            {["Bosch", "Vaillant", "Baymak", "Demirdöküm", "Ariston", "Buderus", "Junkers", "ECA", "Ferroli"].map(brand => (
+              <div key={brand} className="bg-gray-50 border border-gray-200 rounded-xl py-5 px-4 flex items-center justify-center hover:bg-orange-50 hover:border-orange-300 transition-all duration-150" data-testid={`card-brand-${brand.toLowerCase()}`}>
+                <span className="font-semibold text-gray-700 text-sm text-center">{brand}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">İstanbul İlçe Servisleri</h2>
