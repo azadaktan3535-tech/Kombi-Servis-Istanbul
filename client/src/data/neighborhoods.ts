@@ -182,5 +182,26 @@ export const neighborhoodsByDistrict: Record<string, string[]> = {
     "Çekmeköy Merkez", "Hamidiye", "Mehmet Akif",
     "Mimarsinan", "Nişantepe", "Ömerli",
     "Reşadiye", "Taşdelen"
+  ],
+  esenyurt: [
+    "Ardıçlı", "Avcılar", "Barış", "Birlik", "Cumhuriyet",
+    "Fatih", "Güneşkent", "Kıraç", "Mehterçeşme",
+    "Mutlu", "Pınar", "Selçuklu", "Sultançiftliği",
+    "Üniversite", "Yayla", "Yeşilkent"
+  ],
+  "bayrampaşa": [
+    "Altıntepsi", "Cevatpaşa", "İsmetpaşa",
+    "Kartaltepe", "Kocatepe", "Muratpaşa",
+    "Orta", "Terazidere", "Yenidoğan", "Yıldırım"
+  ],
+  beylikduzu: [
+    "Adnan Kahveci", "Barış", "Büyükşehir", "Cumhuriyet",
+    "Dereağzı", "Gürpınar", "Kavaklı",
+    "Marmara", "Sahil"
+  ],
+  sile: [
+    "Şile Merkez", "Ağva", "Balibey", "Çayırbaşı",
+    "Domalı", "Kabakoz", "Karacaköy", "Kömürcüoda",
+    "Kurna", "Meşrutiyet", "Müstakimköy", "Sahilköy"
   ]
 };

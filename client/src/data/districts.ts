@@ -289,6 +289,22 @@ export const districts: District[] = [
     keywords: "çekmeköy kombi servisi, çekmeköy kombi tamiri, çekmeköy kombi bakımı, çekmeköy kombi montajı"
   },
   {
+    slug: "beylikduzu",
+    name: "Beylikdüzü",
+    title: "Beylikdüzü Kombi Servisi",
+    description: "Beylikdüzü'nde 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
+    metaDescription: "Beylikdüzü kombi servisi - Beylikdüzü'nde kombi arıza, bakım, tamir, montaj ve petek temizleme hizmetleri. 7/24 acil servis: 0212 212 67 26",
+    keywords: "beylikdüzü kombi servisi, beylikdüzü kombi tamiri, beylikdüzü kombi bakımı, beylikdüzü kombi montajı"
+  },
+  {
+    slug: "sile",
+    name: "Şile",
+    title: "Şile Kombi Servisi",
+    description: "Şile'de 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
+    metaDescription: "Şile kombi servisi - Şile'de kombi arıza, bakım, tamir, montaj ve petek temizleme hizmetleri. 7/24 acil servis: 0212 212 67 26",
+    keywords: "şile kombi servisi, şile kombi tamiri, şile kombi bakımı, şile kombi montajı"
+  },
+  {
     slug: "esenyurt",
     name: "Esenyurt",
     title: "Esenyurt Kombi Servisi",
