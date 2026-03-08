@@ -62,7 +62,7 @@ export default function DistrictPage() {
             </a>
           </div>
           <div className="flex flex-wrap gap-5 text-sm text-gray-400">
-            {["7/24 Acil Servis", "Aynı Gün Hizmet", "Garantili Onarım", "Ücretsiz Keşif"].map(f => (
+            {["7/24 Acil Servis", "Aynı Gün Hizmet", "Garantili Onarım"].map(f => (
               <div key={f} className="flex items-center gap-2">
                 <CheckCircle className="w-4 h-4 text-orange-400" />
                 <span>{f}</span>
