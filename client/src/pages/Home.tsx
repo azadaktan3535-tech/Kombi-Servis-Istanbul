@@ -51,7 +51,7 @@ export default function Home() {
               </a>
             </div>
             <div className="flex flex-wrap gap-5 text-sm text-gray-400">
-              {["Aynı Gün Servis", "Garantili Onarım", "Ücretsiz Keşif"].map(f => (
+              {["Aynı Gün Servis", "Garantili Onarım"].map(f => (
                 <div key={f} className="flex items-center gap-2">
                   <CheckCircle className="w-4 h-4 text-orange-400" />
                   <span>{f}</span>
