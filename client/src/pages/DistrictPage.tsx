@@ -1,9 +1,10 @@
 import { useParams } from "wouter";
 import { Link } from "wouter";
-import { Phone, MessageCircle, CheckCircle, MapPin, Clock, Wrench, Star, ChevronRight, ArrowLeft } from "lucide-react";
+import { Phone, MessageCircle, CheckCircle, MapPin, Clock, ChevronRight, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getDistrictBySlug, districts } from "@/data/districts";
 import { services } from "@/data/services";
+import { neighborhoodsByDistrict } from "@/data/neighborhoods";
 import ServiceCard from "@/components/ServiceCard";
 import NotFound from "@/pages/not-found";
 
@@ -16,6 +17,7 @@ export default function DistrictPage() {
   if (!district) return <NotFound />;
 
   const nearbyDistricts = districts.filter(d => d.slug !== district.slug).slice(0, 8);
+  const neighborhoods = neighborhoodsByDistrict[districtSlug] || [];
 
   return (
     <div>
@@ -106,6 +108,26 @@ export default function DistrictPage() {
                     </li>
                   ))}
                 </ul>
+
+                {neighborhoods.length > 0 && (
+                  <>
+                    <h3 className="text-xl font-bold text-gray-900 mb-4">{district.name} Kombi Servisi Verdiğimiz Mahalleler</h3>
+                    <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                      {district.name} ilçesinin tüm mahallelerinde kombi tamir, bakım ve montaj hizmeti sunuyoruz. Bulunduğunuz mahallede en hızlı şekilde kapınıza geliyoruz.
+                    </p>
+                    <div className="flex flex-wrap gap-2" data-testid="neighborhood-list">
+                      {neighborhoods.map(n => (
+                        <span
+                          key={n}
+                          className="bg-gray-50 border border-gray-200 text-gray-700 text-sm px-3 py-1.5 rounded-lg font-medium"
+                          data-testid={`neighborhood-${n}`}
+                        >
+                          {n} Kombi Servisi
+                        </span>
+                      ))}
+                    </div>
+                  </>
+                )}
               </div>
             </div>
 
@@ -136,10 +158,19 @@ export default function DistrictPage() {
 
               <div className="bg-gray-50 border border-gray-200 rounded-2xl p-6">
                 <h3 className="font-bold text-gray-900 text-base mb-3">Hizmet Bölgemiz</h3>
-                <div className="flex items-start gap-2 text-sm text-gray-600">
+                <div className="flex items-start gap-2 text-sm text-gray-600 mb-3">
                   <MapPin className="w-4 h-4 text-orange-500 flex-shrink-0 mt-0.5" />
                   <span>{district.name} ve çevresindeki tüm mahalle ve sokaklarda hizmet veriyoruz.</span>
                 </div>
+                {neighborhoods.length > 0 && (
+                  <div className="flex flex-wrap gap-1.5 mt-3">
+                    {neighborhoods.map(n => (
+                      <span key={n} className="bg-orange-50 border border-orange-100 text-orange-700 text-xs px-2.5 py-1 rounded-full font-medium">
+                        {n}
+                      </span>
+                    ))}
+                  </div>
+                )}
               </div>
             </div>
           </div>
