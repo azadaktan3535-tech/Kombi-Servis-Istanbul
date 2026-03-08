@@ -92,7 +92,7 @@ export default function Footer() {
         <div className="mt-12 pt-8 border-t border-gray-800">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-gray-500">
-              © {new Date().getFullYear()} İstanbul Kombi Servisi. Tüm hakları saklıdır.
+              © 2014 - {new Date().getFullYear()} İstanbul Kombi Servisi. Tüm hakları saklıdır.
             </p>
             <div className="flex flex-wrap gap-4 text-sm text-gray-500">
               <Link href="/hakkimizda"><span className="hover:text-orange-400 cursor-pointer transition-colors">Hakkımızda</span></Link>
