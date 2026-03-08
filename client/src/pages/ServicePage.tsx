@@ -1,13 +1,13 @@
 import { useParams } from "wouter";
 import { Link } from "wouter";
-import { Phone, MessageCircle, CheckCircle, Clock, ChevronRight, ArrowLeft, Wrench, Settings, Package, Droplets, Thermometer, Shield, Zap, ClipboardCheck } from "lucide-react";
+import { Phone, MessageCircle, CheckCircle, Clock, ChevronRight, ArrowLeft, Wrench, Settings, Package, Droplets, Thermometer, Shield, ClipboardCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getServiceBySlug, services } from "@/data/services";
 import { districts } from "@/data/districts";
 import NotFound from "@/pages/not-found";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  Wrench, Settings, Package, Droplets, Thermometer, Shield, Zap, ClipboardCheck
+  Wrench, Settings, Package, Droplets, Thermometer, Shield, ClipboardCheck
 };
 
 export default function ServicePage() {

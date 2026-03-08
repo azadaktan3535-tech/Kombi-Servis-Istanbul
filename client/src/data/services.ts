@@ -1,4 +1,4 @@
-import { Wrench, Settings, Thermometer, Droplets, Shield, Zap, ClipboardCheck, Package } from "lucide-react";
+import { Wrench, Settings, Thermometer, Droplets, Shield, ClipboardCheck, Package } from "lucide-react";
 
 export interface Service {
   slug: string;
@@ -71,16 +71,6 @@ export const services: Service[] = [
     icon: "Shield",
     features: ["İç tesisat kurulumu", "Boru hattı değişimi", "Gaz kaçak tespiti", "Sayaç önü bağlantısı", "Emniyet kontrolü", "IGDAŞ standartları"],
     metaDescription: "İstanbul doğalgaz tesisatı - Doğalgaz iç tesisat kurulum ve onarım. Lisanslı teknisyen. 0212 212 67 26"
-  },
-  {
-    slug: "termosifon-servisi",
-    name: "Termosifon Servisi",
-    shortDesc: "Termosifon tamir, bakım ve değişim hizmetleri.",
-    description: "Her marka termosifon için hızlı servis.",
-    longDescription: "Elektrikli ve gazlı termosifon tamir, bakım ve değişim hizmetleri sunuyoruz. Rezistans değişimi, emniyet valfi tamiri, thermostat değişimi ve boyler temizliği başlıca hizmetlerimiz arasındadır.",
-    icon: "Zap",
-    features: ["Rezistans değişimi", "Thermostat tamiri", "Emniyet valfi", "Boyler temizliği", "Anode değişimi", "Sızdırmazlık kontrolü"],
-    metaDescription: "İstanbul termosifon servisi - Elektrikli ve gazlı termosifon tamir ve bakım hizmetleri. 0212 212 67 26"
   },
   {
     slug: "ariza-tespiti",

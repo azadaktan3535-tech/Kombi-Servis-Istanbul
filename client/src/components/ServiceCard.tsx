@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Wrench, Settings, Package, Droplets, Thermometer, Shield, Zap, ClipboardCheck, ArrowRight } from "lucide-react";
+import { Wrench, Settings, Package, Droplets, Thermometer, Shield, ClipboardCheck, ArrowRight } from "lucide-react";
 import { Service } from "@/data/services";
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
@@ -9,7 +9,6 @@ const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   Droplets,
   Thermometer,
   Shield,
-  Zap,
   ClipboardCheck
 };
 
