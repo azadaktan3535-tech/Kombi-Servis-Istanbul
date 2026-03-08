@@ -79,8 +79,8 @@ export const services: Service[] = [
     description: "Dijital cihazlarla her türlü ısıtma sistemi arızasını tespit ediyoruz.",
     longDescription: "Modern dijital test ekipmanları ve boru kamerası ile kombi, kalorifer, doğalgaz tesisatı ve petek sistemlerindeki arızaları hızla tespit ediyoruz. Tespiti takiben ücretsiz fiyat teklifi sunuyoruz.",
     icon: "ClipboardCheck",
-    features: ["Dijital arıza analizi", "Boru kamerası", "Gaz kaçak dedektörü", "Basınç testleri", "Ücretsiz keşif", "Detaylı rapor"],
-    metaDescription: "İstanbul kombi arıza tespiti - Dijital ekipmanlarla hızlı ve doğru arıza tespiti. Ücretsiz keşif. 0212 212 67 26"
+    features: ["Dijital arıza analizi", "Boru kamerası", "Gaz kaçak dedektörü", "Basınç testleri", "Detaylı rapor"],
+    metaDescription: "İstanbul kombi arıza tespiti - Dijital ekipmanlarla hızlı ve doğru arıza tespiti. 0212 212 67 26"
   }
 ];
 

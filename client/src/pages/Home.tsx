@@ -11,7 +11,7 @@ const faqs = [
   { q: "Kombi montajı ne kadar sürer?", a: "Standart bir kombi montajı ortalama 3-5 saat içinde tamamlanır. Baca veya boru hattı düzenlemesi gerektiren durumlarda bu süre uzayabilir." },
   { q: "7/24 acil servis verebiliyor musunuz?", a: "Evet, İstanbul'un tüm ilçelerinde 7/24 acil servis hizmeti sunuyoruz. Haftasonları ve resmi tatillerde de hizmetinizdeyiz." },
   { q: "Hangi kombi markalarına servis veriyorsunuz?", a: "Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli başta olmak üzere tüm marka ve modellere servis veriyoruz." },
-  { q: "Servis ücreti var mı?", a: "İlk keşif ziyareti ücretsizdir. Onarım veya bakım ücreti yapılacak işe göre belirlenir ve işe başlamadan önce size fiyat teklifi sunulur." }
+  { q: "Servis ücreti var mı?", a: "Onarım veya bakım ücreti yapılacak işe göre belirlenir ve işe başlamadan önce size fiyat teklifi sunulur." }
 ];
 
 export default function Home() {
