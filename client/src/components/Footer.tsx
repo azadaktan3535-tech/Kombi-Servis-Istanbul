@@ -98,6 +98,7 @@ export default function Footer() {
               <Link href="/hakkimizda"><span className="hover:text-orange-400 cursor-pointer transition-colors">Hakkımızda</span></Link>
               <Link href="/iletisim"><span className="hover:text-orange-400 cursor-pointer transition-colors">İletişim</span></Link>
               <Link href="/ilceler"><span className="hover:text-orange-400 cursor-pointer transition-colors">Tüm İlçeler</span></Link>
+              <Link href="/gizlilik-politikasi"><span className="hover:text-orange-400 cursor-pointer transition-colors">Gizlilik Politikası</span></Link>
             </div>
           </div>
         </div>

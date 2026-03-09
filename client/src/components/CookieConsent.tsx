@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { X, Cookie } from "lucide-react";
+import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 
 export default function CookieConsent() {
@@ -40,8 +41,10 @@ export default function CookieConsent() {
               </p>
               <p className="text-gray-400 text-xs leading-relaxed">
                 Web sitemizde kullanıcı deneyimini iyileştirmek, site trafiğini analiz etmek ve reklam hizmetleri sunmak amacıyla çerezler kullanılmaktadır.{" "}
-                <strong className="text-gray-300">KVKK</strong> kapsamında kişisel verileriniz işlenmektedir.
-                Çerezleri kabul ederek sitemizi kullanmaya devam edebilirsiniz.
+                <strong className="text-gray-300">KVKK</strong> kapsamında kişisel verileriniz işlenmektedir.{" "}
+                <Link href="/gizlilik-politikasi">
+                  <span className="text-orange-400 hover:text-orange-300 underline cursor-pointer">Gizlilik Politikası</span>
+                </Link>
               </p>
             </div>
           </div>

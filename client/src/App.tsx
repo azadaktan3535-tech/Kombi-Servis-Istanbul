@@ -13,6 +13,7 @@ import ServicePage from "@/pages/ServicePage";
 import AllDistricts from "@/pages/AllDistricts";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
+import Privacy from "@/pages/Privacy";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -22,6 +23,7 @@ function Router() {
       <Route path="/ilceler" component={AllDistricts} />
       <Route path="/hakkimizda" component={About} />
       <Route path="/iletisim" component={Contact} />
+      <Route path="/gizlilik-politikasi" component={Privacy} />
       <Route path="/hizmet/:slug" component={ServicePage} />
       <Route path="/:slug" component={DistrictPage} />
       <Route component={NotFound} />

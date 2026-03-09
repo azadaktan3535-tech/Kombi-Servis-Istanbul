@@ -20,6 +20,11 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://kombiservisi34.com/gizlilik-politikasi</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
 
   <!-- Hizmet Sayfaları -->
   <url>
