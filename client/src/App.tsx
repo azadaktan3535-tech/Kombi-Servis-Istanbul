@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import CookieConsent from "@/components/CookieConsent";
 import Home from "@/pages/Home";
 import DistrictPage from "@/pages/DistrictPage";
 import ServicePage from "@/pages/ServicePage";
@@ -41,6 +42,7 @@ function App() {
           <Footer />
         </div>
         <WhatsAppButton />
+        <CookieConsent />
       </TooltipProvider>
     </QueryClientProvider>
   );
