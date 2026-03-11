@@ -1,6 +1,13 @@
+import { useEffect } from "react";
 import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
+
+declare global {
+  interface Window {
+    gtag?: (...args: any[]) => void;
+  }
+}
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Header from "@/components/Header";
@@ -31,7 +38,32 @@ function Router() {
   );
 }
 
+function useTrackClicks() {
+  useEffect(() => {
+    function handleClick(e: MouseEvent) {
+      const target = (e.target as HTMLElement).closest("a");
+      if (!target) return;
+      const href = target.getAttribute("href") || "";
+      if (href.startsWith("tel:") && window.gtag) {
+        window.gtag("event", "phone_call_click", {
+          event_category: "iletisim",
+          event_label: "Telefon",
+        });
+      }
+      if (href.includes("wa.me") && window.gtag) {
+        window.gtag("event", "whatsapp_click", {
+          event_category: "iletisim",
+          event_label: "WhatsApp",
+        });
+      }
+    }
+    document.addEventListener("click", handleClick);
+    return () => document.removeEventListener("click", handleClick);
+  }, []);
+}
+
 function App() {
+  useTrackClicks();
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
