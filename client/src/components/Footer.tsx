@@ -89,7 +89,22 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-gray-800">
+        <div className="mt-10 pt-8 border-t border-gray-800 pb-6">
+          <h3 className="text-white font-semibold text-sm mb-3">Kardeş Siteler</h3>
+          <div className="flex flex-wrap gap-4">
+            <a
+              href="https://bahcelievlerkombiservis.com.tr/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+              data-testid="link-sister-bahcelievler"
+            >
+              Bahçelievler Kombi Servis
+            </a>
+          </div>
+        </div>
+
+        <div className="pt-6 border-t border-gray-800">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-gray-500">
               © 2014 - {new Date().getFullYear()} KombiServisi34. Tüm hakları saklıdır.
