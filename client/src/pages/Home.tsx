@@ -68,9 +68,10 @@ export default function Home() {
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
-          { "@type": "Question", "name": "Kombi bakımı ne zaman yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Kombinin yıllık bakımı, kış sezonu öncesi Eylül-Ekim aylarında yaptırmanızı öneririz. Düzenli bakım kombinizin ömrünü uzatır ve yakıt tasarrufu sağlar." } },
-          { "@type": "Question", "name": "Petek temizliği ne sıklıkla yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Petek temizliği genellikle 2-3 yılda bir yapılması önerilir. Ancak ısıtma verimliliğinde belirgin bir düşüş fark ederseniz daha erken yaptırabilirsiniz." } },
-          { "@type": "Question", "name": "7/24 acil servis verebiliyor musunuz?", "acceptedAnswer": { "@type": "Answer", "text": "Evet, İstanbul'un tüm ilçelerinde 7/24 acil servis hizmeti sunuyoruz. Haftasonları ve resmi tatillerde de hizmetinizdeyiz." } },
+          { "@type": "Question", "name": "Mart ayında kombi bakımı yaptırmak mantıklı mı?", "acceptedAnswer": { "@type": "Answer", "text": "Evet! Mart ayı, kış sezonu kapanmadan önce kombi bakımı için ideal dönemdir. Yoğunluğun düştüğü bu dönemde daha hızlı randevu alabilir, bir sonraki kış sezonuna hazırlıklı girebilirsiniz." } },
+          { "@type": "Question", "name": "Kombi bakımı ne zaman yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Yıllık kombi bakımını kış öncesi (Eylül-Ekim) veya kış sonrası (Mart-Nisan) yaptırabilirsiniz. Düzenli bakım kombinizin ömrünü uzatır, yakıt tüketimini azaltır ve olası arızaları önler." } },
+          { "@type": "Question", "name": "Petek temizliği ne sıklıkla yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Petek temizliği genellikle 2-3 yılda bir yapılması önerilir. Kış sonrasında peteklerde tortu birikimi olması normaldir; ilkbaharda yaptırılan temizlik bir sonraki kış dönemi için verimliliği artırır." } },
+          { "@type": "Question", "name": "7/24 acil servis verebiliyor musunuz?", "acceptedAnswer": { "@type": "Answer", "text": "Evet, İstanbul'un tüm 39 ilçesinde 7/24 acil servis hizmeti sunuyoruz. Haftasonları ve resmi tatillerde de hizmetinizdeyiz." } },
           { "@type": "Question", "name": "Hangi kombi markalarına servis veriyorsunuz?", "acceptedAnswer": { "@type": "Answer", "text": "Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli başta olmak üzere tüm marka ve modellere servis veriyoruz." } }
         ]
       })}</script>
