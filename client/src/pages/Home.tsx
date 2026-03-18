@@ -18,6 +18,61 @@ export default function Home() {
   return (
     <div>
       <title>İstanbul Kombi Servisi - 7/24 Kombi Tamir, Bakım, Montaj | 0212 212 67 26</title>
+      <meta name="description" content="İstanbul'un tüm 39 ilçesinde 7/24 kombi servisi. Kombi tamir, bakım, montaj ve petek temizleme. Aynı gün hizmet garantisi. Hemen arayın: 0212 212 67 26" />
+      <meta name="keywords" content="istanbul kombi servisi, kombi tamiri, kombi bakımı, kombi montajı, petek temizleme, 7/24 kombi servisi" />
+      <meta property="og:title" content="İstanbul Kombi Servisi - 7/24 Kombi Tamir, Bakım, Montaj" />
+      <meta property="og:description" content="İstanbul'un tüm 39 ilçesinde 7/24 kombi servisi. Aynı gün hizmet garantisi. 0212 212 67 26" />
+      <meta property="og:url" content="https://kombiservisi34.com/" />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="tr_TR" />
+      <link rel="canonical" href="https://kombiservisi34.com/" />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "KombiServisi34",
+        "url": "https://kombiservisi34.com",
+        "telephone": "+902122126726",
+        "description": "İstanbul'un tüm 39 ilçesinde 7/24 kombi tamir, bakım, montaj ve petek temizleme hizmetleri.",
+        "areaServed": {
+          "@type": "City",
+          "name": "İstanbul"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "İstanbul",
+          "addressCountry": "TR"
+        },
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "₺₺",
+        "serviceType": ["Kombi Tamiri", "Kombi Bakımı", "Kombi Montajı", "Petek Temizleme"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Kombi Servisi Hizmetleri",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kombi Tamiri" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kombi Bakımı" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Kombi Montajı" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Petek Temizleme" } }
+          ]
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+902122126726",
+          "contactType": "customer service",
+          "availableLanguage": "Turkish",
+          "hoursAvailable": "Mo-Su 00:00-23:59"
+        }
+      })}</script>
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Kombi bakımı ne zaman yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Kombinin yıllık bakımı, kış sezonu öncesi Eylül-Ekim aylarında yaptırmanızı öneririz. Düzenli bakım kombinizin ömrünü uzatır ve yakıt tasarrufu sağlar." } },
+          { "@type": "Question", "name": "Petek temizliği ne sıklıkla yapılmalıdır?", "acceptedAnswer": { "@type": "Answer", "text": "Petek temizliği genellikle 2-3 yılda bir yapılması önerilir. Ancak ısıtma verimliliğinde belirgin bir düşüş fark ederseniz daha erken yaptırabilirsiniz." } },
+          { "@type": "Question", "name": "7/24 acil servis verebiliyor musunuz?", "acceptedAnswer": { "@type": "Answer", "text": "Evet, İstanbul'un tüm ilçelerinde 7/24 acil servis hizmeti sunuyoruz. Haftasonları ve resmi tatillerde de hizmetinizdeyiz." } },
+          { "@type": "Question", "name": "Hangi kombi markalarına servis veriyorsunuz?", "acceptedAnswer": { "@type": "Answer", "text": "Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli başta olmak üzere tüm marka ve modellere servis veriyoruz." } }
+        ]
+      })}</script>
 
       <section className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-orange-950 text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">

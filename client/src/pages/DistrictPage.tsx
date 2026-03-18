@@ -19,11 +19,54 @@ export default function DistrictPage() {
   const nearbyDistricts = districts.filter(d => d.slug !== district.slug).slice(0, 8);
   const neighborhoods = neighborhoodsByDistrict[districtSlug] || [];
 
+  const pageUrl = `https://kombiservisi34.com/${district.slug}-kombi-servisi`;
+  const districtFaqs = [
+    { q: `${district.name}'de kombi tamiri ne kadar sürer?`, a: `${district.name} bölgesinde basit arızalar genellikle 1-2 saat içinde giderilir. Parça değişimi gerektiren işlemlerde parçanın temin süresine bağlı olarak bu süre uzayabilir.` },
+    { q: `${district.name}'de kombi bakımı fiyatı nedir?`, a: `Kombi bakım fiyatı kombinin marka, model ve durumuna göre değişmektedir. ${district.name} için kesin fiyat almak üzere 0212 212 67 26 numaralı hattımızı arayabilirsiniz.` },
+    { q: `${district.name}'de acil kombi servisi var mı?`, a: `Evet, ${district.name} dahil İstanbul'un tüm ilçelerinde 7/24 acil kombi servisi sunuyoruz. Arama yapmanız durumunda en geç 2 saat içinde teknisyenimiz kapınızda olur.` },
+    { q: `${district.name}'de hangi kombi markaları için servis veriyorsunuz?`, a: `${district.name}'de Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA ve Ferroli başta olmak üzere tüm marka kombilere servis veriyoruz.` },
+  ];
+
   return (
     <div>
       <title>{district.title} - 7/24 Kombi Tamir, Bakım, Montaj | 0212 212 67 26</title>
       <meta name="description" content={district.metaDescription} />
       <meta name="keywords" content={district.keywords} />
+      <meta property="og:title" content={`${district.title} - 7/24 Kombi Servisi`} />
+      <meta property="og:description" content={district.metaDescription} />
+      <meta property="og:url" content={pageUrl} />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="tr_TR" />
+      <link rel="canonical" href={pageUrl} />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": `KombiServisi34 - ${district.name}`,
+        "url": pageUrl,
+        "telephone": "+902122126726",
+        "description": district.metaDescription,
+        "areaServed": { "@type": "City", "name": `${district.name}, İstanbul` },
+        "address": { "@type": "PostalAddress", "addressLocality": district.name, "addressRegion": "İstanbul", "addressCountry": "TR" },
+        "openingHours": "Mo-Su 00:00-23:59"
+      })}</script>
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Anasayfa", "item": "https://kombiservisi34.com/" },
+          { "@type": "ListItem", "position": 2, "name": "İlçeler", "item": "https://kombiservisi34.com/ilceler" },
+          { "@type": "ListItem", "position": 3, "name": `${district.name} Kombi Servisi`, "item": pageUrl }
+        ]
+      })}</script>
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": districtFaqs.map(f => ({
+          "@type": "Question",
+          "name": f.q,
+          "acceptedAnswer": { "@type": "Answer", "text": f.a }
+        }))
+      })}</script>
 
       <section className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-orange-950 text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
@@ -198,6 +241,20 @@ export default function DistrictPage() {
                   <span className="text-sm font-medium text-gray-700">{d.name} Kombi Servisi</span>
                 </div>
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-white border-t border-gray-100">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-8">{district.name} Kombi Servisi - Sıkça Sorulan Sorular</h2>
+          <div className="max-w-3xl space-y-4">
+            {districtFaqs.map((faq, i) => (
+              <div key={i} className="bg-gray-50 border border-gray-200 rounded-xl p-6">
+                <h3 className="font-semibold text-gray-900 mb-2">{faq.q}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{faq.a}</p>
+              </div>
             ))}
           </div>
         </div>

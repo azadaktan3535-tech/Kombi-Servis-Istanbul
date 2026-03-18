@@ -23,6 +23,34 @@ export default function ServicePage() {
     <div>
       <title>{service.name} İstanbul - Profesyonel Servis | 0212 212 67 26</title>
       <meta name="description" content={service.metaDescription} />
+      <meta property="og:title" content={`${service.name} İstanbul - Profesyonel Servis`} />
+      <meta property="og:description" content={service.metaDescription} />
+      <meta property="og:url" content={`https://kombiservisi34.com/hizmet/${service.slug}`} />
+      <meta property="og:type" content="website" />
+      <meta property="og:locale" content="tr_TR" />
+      <link rel="canonical" href={`https://kombiservisi34.com/hizmet/${service.slug}`} />
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": service.name,
+        "description": service.metaDescription,
+        "provider": {
+          "@type": "LocalBusiness",
+          "name": "KombiServisi34",
+          "telephone": "+902122126726",
+          "url": "https://kombiservisi34.com"
+        },
+        "areaServed": { "@type": "City", "name": "İstanbul" },
+        "url": `https://kombiservisi34.com/hizmet/${service.slug}`
+      })}</script>
+      <script type="application/ld+json">{JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Anasayfa", "item": "https://kombiservisi34.com/" },
+          { "@type": "ListItem", "position": 2, "name": service.name, "item": `https://kombiservisi34.com/hizmet/${service.slug}` }
+        ]
+      })}</script>
 
       <section className="relative bg-gradient-to-br from-gray-900 via-gray-800 to-orange-950 text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
