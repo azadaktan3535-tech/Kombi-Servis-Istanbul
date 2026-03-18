@@ -21,8 +21,9 @@ export default function DistrictPage() {
 
   const pageUrl = `https://kombiservisi34.com/${district.slug}-kombi-servisi`;
   const districtFaqs = [
+    { q: `${district.name}'de ilkbahar kombi bakımı yaptırmalı mıyım?`, a: `Mart-Nisan dönemi ${district.name} için kombi bakımı yaptırmanın en uygun zamanıdır. Kış yükü biten kombinizin bakımını şimdi yaptırarak olası arızaları önleyebilir ve gelecek kış sezonuna hazır olabilirsiniz.` },
     { q: `${district.name}'de kombi tamiri ne kadar sürer?`, a: `${district.name} bölgesinde basit arızalar genellikle 1-2 saat içinde giderilir. Parça değişimi gerektiren işlemlerde parçanın temin süresine bağlı olarak bu süre uzayabilir.` },
-    { q: `${district.name}'de kombi bakımı fiyatı nedir?`, a: `Kombi bakım fiyatı kombinin marka, model ve durumuna göre değişmektedir. ${district.name} için kesin fiyat almak üzere 0212 212 67 26 numaralı hattımızı arayabilirsiniz.` },
+    { q: `${district.name}'de kombi bakımı fiyatı nedir?`, a: `Kombi bakım fiyatı kombinin marka, model ve durumuna göre değişmektedir. ${district.name} için kesin fiyat almak üzere 0212 212 67 26 numaralı hattımızı arayabilirsiniz. İşe başlamadan önce fiyat teklifi sunulur.` },
     { q: `${district.name}'de acil kombi servisi var mı?`, a: `Evet, ${district.name} dahil İstanbul'un tüm ilçelerinde 7/24 acil kombi servisi sunuyoruz. Arama yapmanız durumunda en geç 2 saat içinde teknisyenimiz kapınızda olur.` },
     { q: `${district.name}'de hangi kombi markaları için servis veriyorsunuz?`, a: `${district.name}'de Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA ve Ferroli başta olmak üzere tüm marka kombilere servis veriyoruz.` },
   ];
