@@ -101,16 +101,6 @@ export default function Footer() {
             >
               Bahçelievler Kombi Servis
             </a>
-            <a
-              href="https://www.sislikombiservis.com.tr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
-              data-testid="link-sister-sisli"
-              title="Şişli Kombi Servisi"
-            >
-              Şişli Kombi Servisi
-            </a>
           </div>
         </div>
 
