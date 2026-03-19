@@ -110,6 +110,15 @@ export default function Footer() {
             >
               Şişli Kombi Servis
             </a>
+            <a
+              href="https://besiktaskombiservis.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+              data-testid="link-sister-besiktas"
+            >
+              Beşiktaş Kombi Servis
+            </a>
           </div>
         </div>
 
