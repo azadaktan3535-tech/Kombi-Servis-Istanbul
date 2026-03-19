@@ -1,22 +1,7 @@
-import { defineConfig, type Plugin } from "vite";
+import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
-
-function asyncCssPlugin(): Plugin {
-  return {
-    name: "async-css",
-    enforce: "post",
-    transformIndexHtml(html) {
-      return html.replace(
-        /<link rel="stylesheet" crossorigin href="([^"]+)">/g,
-        (_match, href) =>
-          `<link rel="preload" as="style" crossorigin href="${href}" onload="this.onload=null;this.rel='stylesheet'">` +
-          `<noscript><link rel="stylesheet" crossorigin href="${href}"></noscript>`,
-      );
-    },
-  };
-}
 
 export default defineConfig({
   plugins: [
@@ -33,7 +18,6 @@ export default defineConfig({
           ),
         ]
       : []),
-    asyncCssPlugin(),
   ],
   resolve: {
     alias: {
