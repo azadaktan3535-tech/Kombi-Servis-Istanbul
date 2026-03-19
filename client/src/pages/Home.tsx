@@ -224,7 +224,7 @@ export default function Home() {
                   </div>
                   <div>
                     <div className="font-semibold text-gray-900 text-sm">{r.name}</div>
-                    <div className="text-gray-400 text-xs">{r.district}</div>
+                    <div className="text-gray-500 text-xs">{r.district}</div>
                   </div>
                 </div>
               </div>

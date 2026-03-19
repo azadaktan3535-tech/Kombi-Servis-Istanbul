@@ -68,10 +68,11 @@ export default function CookieConsent() {
             </Button>
             <button
               onClick={reject}
-              className="text-gray-500 hover:text-gray-300 transition-colors ml-1"
+              className="text-gray-500 hover:text-gray-300 transition-colors ml-1 p-1"
               data-testid="button-cookie-close"
+              aria-label="Çerez bildirimini kapat"
             >
-              <X className="w-4 h-4" />
+              <X className="w-4 h-4" aria-hidden="true" />
             </button>
           </div>
         </div>
