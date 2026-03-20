@@ -6,14 +6,14 @@
     <link rel="icon" type="image/png" href="/favicon.png" />
     <style>
       *{box-sizing:border-box;margin:0;padding:0}
-      body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#fff}
-      #skeleton{display:block}
-      .sk-header{background:#111827;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+      body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:#111827}
+      #skeleton{display:block;position:fixed;top:0;left:0;right:0;bottom:0;z-index:9999;background:#111827}
+      .sk-header{background:#111827;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #1f2937}
       .sk-logo{display:flex;align-items:center;gap:10px}
       .sk-logo-icon{width:36px;height:36px;background:#f97316;border-radius:6px;flex-shrink:0}
       .sk-logo-text{width:100px;height:18px;background:#374151;border-radius:4px}
       .sk-phone{width:140px;height:36px;background:#f97316;border-radius:6px;opacity:.9}
-      .sk-hero{background:linear-gradient(135deg,#111827 0%,#1f2937 60%,#431407 100%);padding:72px 20px 64px;min-height:320px}
+      .sk-hero{background:linear-gradient(135deg,#111827 0%,#1f2937 60%,#431407 100%);padding:72px 20px 64px;min-height:calc(100vh - 65px)}
       .sk-hero-inner{max-width:760px;margin:0 auto}
       .sk-badge{width:160px;height:28px;background:rgba(249,115,22,.15);border-radius:999px;margin-bottom:20px}
       .sk-h1{width:85%;height:52px;background:rgba(255,255,255,.08);border-radius:8px;margin-bottom:14px}
@@ -51,22 +51,36 @@
       </div>
     </div>
     <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
     <script>
       (function(){
         var s=document.getElementById('skeleton');
         if(!s)return;
-        var obs=new MutationObserver(function(){
-          var r=document.getElementById('root');
-          if(r&&r.children.length>0){s.style.display='none';obs.disconnect();}
-        });
-        obs.observe(document.getElementById('root'),{childList:true});
+        var _cssOk=false,_reactOk=false;
+        function _tryHide(){
+          if(_cssOk&&_reactOk){
+            requestAnimationFrame(function(){
+              s.style.transition='opacity 0.15s';
+              s.style.opacity='0';
+              setTimeout(function(){s.style.display='none';},150);
+            });
+          }
+        }
+        window._onCssLoad=function(){_cssOk=true;_tryHide();};
+        var root=document.getElementById('root');
+        if(root){
+          var obs=new MutationObserver(function(){
+            if(root.children.length>0){_reactOk=true;obs.disconnect();_tryHide();}
+          });
+          obs.observe(root,{childList:true});
+        }
+        setTimeout(function(){if(!_cssOk){_cssOk=true;_tryHide();}},4000);
       })();
       window.dataLayer=window.dataLayer||[];
       function gtag(){dataLayer.push(arguments);}
       gtag('js',new Date());
       gtag('config','AW-17659493336');
     </script>
+    <script type="module" src="/src/main.tsx"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17659493336"></script>
   </body>
 </html>
