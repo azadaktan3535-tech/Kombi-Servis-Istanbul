@@ -21,7 +21,7 @@ export default function ServicePage() {
 
   return (
     <div>
-      <title>{service.name} İstanbul - Profesyonel Servis | 0212 212 67 26</title>
+      <title>{`${service.name} İstanbul - Profesyonel Servis | 0212 212 67 26`}</title>
       <meta name="description" content={service.metaDescription} />
       <meta property="og:title" content={`${service.name} İstanbul - Profesyonel Servis`} />
       <meta property="og:description" content={service.metaDescription} />

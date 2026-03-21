@@ -50,21 +50,25 @@
         </div>
       </div>
     </div>
-    <div id="root"></div>
+    <div id="root"><!--ssr-outlet--></div>
     <script>
       (function(){
         var s=document.getElementById('skeleton');
-        if(!s)return;
-        var obs=new MutationObserver(function(){
-          var r=document.getElementById('root');
-          if(r&&r.children.length>0){s.style.display='none';obs.disconnect();}
-        });
-        obs.observe(document.getElementById('root'),{childList:true});
+        var r=document.getElementById('root');
+        if(!s||!r)return;
+        if(r.children.length>0){
+          s.style.display='none';
+        } else {
+          var obs=new MutationObserver(function(){
+            if(r.children.length>0){s.style.display='none';obs.disconnect();}
+          });
+          obs.observe(r,{childList:true});
+        }
+        window.dataLayer=window.dataLayer||[];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js',new Date());
+        gtag('config','AW-17659493336');
       })();
-      window.dataLayer=window.dataLayer||[];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js',new Date());
-      gtag('config','AW-17659493336');
     </script>
     <script type="module" src="/src/main.tsx"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17659493336"></script>

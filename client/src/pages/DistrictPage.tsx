@@ -30,7 +30,7 @@ export default function DistrictPage() {
 
   return (
     <div>
-      <title>{district.title} - 7/24 Kombi Tamir, Bakım, Montaj | 0212 212 67 26</title>
+      <title>{`${district.title} - 7/24 Kombi Tamir, Bakım, Montaj | 0212 212 67 26`}</title>
       <meta name="description" content={district.metaDescription} />
       <meta name="keywords" content={district.keywords} />
       <meta property="og:title" content={`${district.title} - 7/24 Kombi Servisi`} />

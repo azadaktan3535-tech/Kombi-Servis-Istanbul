@@ -35,9 +35,17 @@
 ## Teknik Yapı
 - Frontend: React + TypeScript + Tailwind CSS + Shadcn UI
 - Router: Wouter
-- Tamamen statik frontend, backend API çağrısı yok
+- Backend: Express (Node.js)
+- SSR: Server-Side Rendering aktif (production modunda)
+  - `client/src/entry-server.tsx` → SSR entry, static imports (lazy değil)
+  - `script/build.ts` → 3 adım: client build, SSR bundle, server bundle
+  - `dist/server/entry-server.js` → Vite SSR output (ESM format)
+  - `server/static.ts` → SSR render + index.html'e enjekte eder
+  - Client: `hydrateRoot` (SSR varsa) veya `createRoot` (yoksa)
+- Tamamen statik içerik, backend API çağrısı yok
 - Dil: Türkçe (`lang="tr"`)
 - Tema rengi: Turuncu (#f97316)
+- Lighthouse Skorları (yaklaşık): Performance 88-92, Accessibility 96, BP 100, SEO 91
 
 ## Dosya Yapısı
 - `client/src/data/districts.ts` — İlçe verileri (SEO meta bilgileri ile)

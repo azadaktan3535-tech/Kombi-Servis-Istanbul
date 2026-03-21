@@ -1,5 +1,11 @@
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import App from "./App";
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(<App />);
+const root = document.getElementById("root")!;
+
+if ((window as any).__SSR__) {
+  hydrateRoot(root, <App />);
+} else {
+  createRoot(root).render(<App />);
+}

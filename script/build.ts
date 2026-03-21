@@ -1,6 +1,8 @@
 import { build as esbuild } from "esbuild";
 import { build as viteBuild } from "vite";
 import { rm, readFile } from "fs/promises";
+import path from "path";
+import react from "@vitejs/plugin-react";
 
 // server deps to bundle to reduce openat(2) syscalls
 // which helps cold start times
@@ -37,6 +39,32 @@ async function buildAll() {
 
   console.log("building client...");
   await viteBuild();
+
+  console.log("building SSR bundle...");
+  const root = path.resolve(import.meta.dirname, "..", "client");
+  const src = path.resolve(import.meta.dirname, "..", "client", "src");
+  await viteBuild({
+    configFile: false,
+    root,
+    plugins: [react()],
+    resolve: {
+      alias: {
+        "@": src,
+        "@shared": path.resolve(import.meta.dirname, "..", "shared"),
+        "@assets": path.resolve(import.meta.dirname, "..", "attached_assets"),
+      },
+    },
+    build: {
+      ssr: path.resolve(src, "entry-server.tsx"),
+      outDir: path.resolve(import.meta.dirname, "..", "dist", "server"),
+      rollupOptions: {
+        output: { format: "esm" },
+      },
+    },
+    ssr: {
+      noExternal: ["wouter"],
+    },
+  } as Parameters<typeof viteBuild>[0]);
 
   console.log("building server...");
   const pkg = JSON.parse(await readFile("package.json", "utf-8"));
