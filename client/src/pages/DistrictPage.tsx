@@ -26,6 +26,9 @@ export default function DistrictPage() {
     { q: `${district.name}'de kombi bakımı fiyatı nedir?`, a: `Kombi bakım fiyatı kombinin marka, model ve durumuna göre değişmektedir. ${district.name} için kesin fiyat almak üzere 0212 212 67 26 numaralı hattımızı arayabilirsiniz. İşe başlamadan önce fiyat teklifi sunulur.` },
     { q: `${district.name}'de acil kombi servisi var mı?`, a: `Evet, ${district.name} dahil İstanbul'un tüm ilçelerinde 7/24 acil kombi servisi sunuyoruz. Arama yapmanız durumunda en geç 2 saat içinde teknisyenimiz kapınızda olur.` },
     { q: `${district.name}'de hangi kombi markaları için servis veriyorsunuz?`, a: `${district.name}'de Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA ve Ferroli başta olmak üzere tüm marka kombilere servis veriyoruz.` },
+    { q: `${district.name}'de kombi montajı ne kadar sürer?`, a: `${district.name}'de standart bir kombi montajı 3-5 saat arasında tamamlanmaktadır. Montaj öncesinde doğalgaz tesisatı ve baca kontrolü yapılır; eski kombi sökülerek yerine yeni cihaz takılır ve çalışır şekilde teslim edilir.` },
+    { q: `${district.name}'de petek temizleme ne zaman yapılmalı?`, a: `${district.name}'deki apartman ve dairelerde petek temizliğinin her 2-3 yılda bir yaptırılması önerilir. Peteğiniz ısınmıyorsa veya alt kısımları üst kısımlarına göre daha soğuksa hemen temizleme yapılması gerekmektedir.` },
+    { q: `${district.name}'de garantili kombi tamiri yapıyor musunuz?`, a: `Evet, ${district.name}'de yaptığımız tüm kombi tamir ve bakım işlemleri için işçilik garantisi veriyoruz. Kullandığımız yedek parçalar orijinal veya OEM standartlarında olup parça garantisi üretici firmaya aittir.` },
   ];
 
   return (
@@ -140,8 +143,14 @@ export default function DistrictPage() {
                 <p className="text-gray-600 leading-relaxed mb-4">
                   {district.name} bölgesinde Bosch, Vaillant, Baymak, Demirdöküm, Ariston ve daha pek çok marka kombiye servis veriyoruz. Yıllık periyodik bakım, acil arıza giderme, sıfır kombi montajı ve petek temizleme hizmetlerimizle {district.name} sakinlerinin güvenilir kombi servis firması olarak hizmetinizdeyiz.
                 </p>
-                <p className="text-gray-600 leading-relaxed mb-6">
+                <p className="text-gray-600 leading-relaxed mb-4">
                   Kış mevsiminde aniden bozulan kombiniz için saatler beklemenize gerek yok. {district.name} kombi servis hattımızı aradığınızda en geç 2 saat içinde teknisyenimiz kapınızda olacaktır.
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-4">
+                  Ekim-Kasım döneminde kış öncesi {district.name} kombi bakımı yaptırmak hem enerji tasarrufu sağlar hem de olası acil arıza riskini büyük ölçüde azaltır. Yaz aylarında ise Mart-Nisan döneminde yapılacak ilkbahar bakımı, kombinizin bir sonraki ısınma sezonuna hazır olmasını garantiler.
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-6">
+                  {district.name}'de verdiğimiz tüm kombi tamir ve bakım hizmetlerinde <strong>işçilik garantisi</strong> uyguluyoruz. Orijinal ve OEM standartlarındaki yedek parçalarla yapılan onarımlar, güvenilir ve uzun ömürlü bir ısınma sistemi sağlar. İşe başlamadan önce kesin fiyat teklifi sunulur; sürpriz fatura yoktur.
                 </p>
                 <h3 className="text-xl font-bold text-gray-900 mb-4">{district.name}'de Sunduğumuz Hizmetler</h3>
                 <ul className="space-y-2 mb-6">
@@ -227,6 +236,26 @@ export default function DistrictPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {services.map(service => (
               <ServiceCard key={service.slug} service={service} compact />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 bg-orange-50 border-y border-orange-100">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="text-2xl font-bold text-gray-900 mb-3 text-center">{district.name} Kombi Servisi Nasıl Çalışır?</h2>
+          <p className="text-gray-500 text-center mb-10 max-w-xl mx-auto">Tek bir aramayla sorununuzu çözmek için 3 adımda hizmetinizdeyiz.</p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            {[
+              { step: "1", title: "Bizi Arayın", desc: `0212 212 67 26 numaralı hattı arayın. ${district.name} bölgeniz için müsait teknisyenimiz bilgilendirilir.` },
+              { step: "2", title: "Teknisyen Gelsin", desc: `En geç 2 saat içinde sertifikalı teknisyenimiz ${district.name} adresinize ulaşır, arızayı tespit eder ve fiyat teklifi sunar.` },
+              { step: "3", title: "Sorun Çözülsün", desc: "Onay vermeniz durumunda tamir veya bakım aynı gün tamamlanır. İşçilik garantimiz ile gönül rahatlığıyla kullanmaya devam edin." },
+            ].map(({ step, title, desc }) => (
+              <div key={step} className="bg-white rounded-2xl p-6 shadow-sm border border-orange-100 text-center">
+                <div className="w-12 h-12 bg-orange-500 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4">{step}</div>
+                <h3 className="font-bold text-gray-900 mb-2">{title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+              </div>
             ))}
           </div>
         </div>
