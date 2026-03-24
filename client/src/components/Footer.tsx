@@ -119,6 +119,15 @@ export default function Footer() {
             >
               Beşiktaş Kombi Servis
             </a>
+            <a
+              href="https://kombiarızakodu.com.tr/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-gray-400 hover:text-orange-400 transition-colors"
+              data-testid="link-sister-kombiarizakodu"
+            >
+              Kombi Arıza Kodu
+            </a>
           </div>
         </div>
 
