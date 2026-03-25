@@ -141,6 +141,9 @@ export default function DistrictPage() {
                   <strong>{district.name} kombi servisi</strong> olarak İstanbul {district.name} ve çevresinde yaşayan tüm müşterilerimize 7/24 profesyonel kombi hizmeti sunuyoruz. Deneyimli ve sertifikalı teknisyen kadromuzla {district.name}'deki arızanızı en kısa sürede gideriyor, konfor ve ısınma sorunlarınıza kalıcı çözümler üretiyoruz.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-4">
+                  {district.uniqueContent}
+                </p>
+                <p className="text-gray-600 leading-relaxed mb-4">
                   {district.name} bölgesinde Bosch, Vaillant, Baymak, Demirdöküm, Ariston ve daha pek çok marka kombiye servis veriyoruz. Yıllık periyodik bakım, acil arıza giderme, sıfır kombi montajı ve petek temizleme hizmetlerimizle {district.name} sakinlerinin güvenilir kombi servis firması olarak hizmetinizdeyiz.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-4">
