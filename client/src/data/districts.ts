@@ -316,7 +316,7 @@ export const districts: District[] = [
     uniqueContent: "İstanbul'un Marmara Denizi'ndeki adalarından oluşan bu ilçede yoğun deniz nemi, kombi ve ısıtma sistemleri üzerinde ciddi bir korozyon riski oluşturmaktadır. Büyükada, Heybeliada ve Burgazada'daki tarihi ahşap yapılarda kombi bakımı, baca izolasyonu ve gaz tesisatının özel koşullarla planlanmasını gerektirmektedir. Adalara tekne ile ulaşım sağlayan teknisyenlerimiz, olası gecikmeleri en aza indirmek için öncelikli randevu planlaması yaparak hizmet vermektedir."
   },
   {
-    slug: "cekmeköy",
+    slug: "cekmekoy",
     name: "Çekmeköy",
     title: "Çekmeköy Kombi Servisi",
     description: "Çekmeköy'de 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",
@@ -352,7 +352,7 @@ export const districts: District[] = [
     uniqueContent: "Esenyurt, İstanbul'un en kalabalık ilçelerinden biri olup son yıllarda hızla artan göç ve yoğun konut yapılaşmasıyla şekillenmektedir. İlçedeki yüksek katlı apartman bloklarında ECA ve Baymak marka kombiler yoğun olarak kullanılmakta; bu markaların periyodik bakımı ve yedek parça temini konusunda kapsamlı hizmet sunmaktayız. Esenyurt'un büyük nüfusuna hizmet edebilmek için bölgeye özgü hızlı randevu sistemi oluşturmuş ve ortalama bekleme süresini minimize etmiş bulunmaktayız."
   },
   {
-    slug: "bayrampaşa",
+    slug: "bayrampasa",
     name: "Bayrampaşa",
     title: "Bayrampaşa Kombi Servisi",
     description: "Bayrampaşa'da 7/24 kombi servisi, bakım, tamir ve montaj hizmetleri.",

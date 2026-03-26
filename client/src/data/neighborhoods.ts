@@ -178,7 +178,7 @@ export const neighborhoodsByDistrict: Record<string, string[]> = {
   adalar: [
     "Büyükada", "Burgazada", "Heybeliada", "Kınalıada"
   ],
-  "cekmeköy": [
+  cekmekoy: [
     "Çekmeköy Merkez", "Hamidiye", "Mehmet Akif",
     "Mimarsinan", "Nişantepe", "Ömerli",
     "Reşadiye", "Taşdelen"
@@ -189,7 +189,7 @@ export const neighborhoodsByDistrict: Record<string, string[]> = {
     "Mutlu", "Pınar", "Selçuklu", "Sultançiftliği",
     "Üniversite", "Yayla", "Yeşilkent"
   ],
-  "bayrampaşa": [
+  bayrampasa: [
     "Altıntepsi", "Cevatpaşa", "İsmetpaşa",
     "Kartaltepe", "Kocatepe", "Muratpaşa",
     "Orta", "Terazidere", "Yenidoğan", "Yıldırım"
