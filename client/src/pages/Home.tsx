@@ -89,7 +89,7 @@ export default function Home() {
               İstanbul <span className="text-orange-400">Kombi Servisi</span>
             </h1>
             <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-8 max-w-2xl">
-              İstanbul'un tüm 39 ilçesinde kombi tamir, bakım, montaj ve petek temizleme hizmetleri. Deneyimli teknisyenlerimiz kapınızda.
+              İstanbul genelinde kombi tamir, bakım, montaj ve petek temizleme hizmetleri. Deneyimli teknisyenlerimiz kapınızda.
             </p>
             <div className="flex flex-wrap gap-4 mb-10">
               <a href="tel:02122126726" data-testid="link-hero-phone">
@@ -122,7 +122,7 @@ export default function Home() {
           <div className="flex flex-wrap items-center justify-center gap-8 md:gap-16">
             {[
               { icon: Clock, label: "7/24 Acil Servis" },
-              { icon: MapPin, label: "İstanbul 39 İlçe" },
+              { icon: MapPin, label: "İstanbul Geneli" },
               { icon: Award, label: "15 Yıl Deneyim" },
               { icon: Users, label: "10.000+ Müşteri" },
             ].map(item => (
