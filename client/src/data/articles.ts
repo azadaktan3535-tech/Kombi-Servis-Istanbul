@@ -477,6 +477,284 @@ Eğer tamir maliyeti yeni bir kombi fiyatının %50'sini aşıyorsa, tamir yerin
 Bazı kayıt dışı teknisyenler düşük fiyat teklif etse de; garanti vermeme, kalitesiz ya da sahte parça kullanma ve iş güvencesinin olmaması ciddi riskler taşır. Her zaman fatura düzenleyen, kayıtlı servis firmalarıyla çalışmanızı tavsiye ederiz.
 
 Ücretsiz keşif ve net fiyat teklifi için **0212 212 67 26** numaralı hattı arayabilirsiniz. İşe başlamadan önce yazılı fiyat teklifi sunulur; sürpriz fatura yoktur.`
+  },
+  {
+    slug: "kombi-markalari-karsilastirmasi",
+    title: "2026 Kombi Markaları Karşılaştırması: Hangisi Daha İyi?",
+    summary: "Vaillant, Bosch, Baymak, Demirdöküm ve diğer popüler kombi markalarını fiyat, verimlilik ve servis kolaylığı açısından karşılaştırıyoruz.",
+    metaDescription: "2026 kombi markaları karşılaştırması. Vaillant, Bosch, Baymak, Demirdöküm hangisi daha iyi? Fiyat, verimlilik ve servis puanları ile objektif rehber.",
+    keywords: "kombi markaları karşılaştırması 2026, en iyi kombi markası, vaillant mı bosch mu, baymak mı demirdöküm mü",
+    publishDate: "2026-04-01",
+    readTime: 6,
+    category: "Satın Alma",
+    content: `Yeni kombi alacaklar için en çok sorulan sorulardan biri "Hangi marka daha iyi?" sorusudur. Her markanın güçlü ve zayıf yönleri vardır; doğru seçim ihtiyacınıza ve bütçenize göre değişir. 2026 yılı verilerine göre kapsamlı bir marka karşılaştırması yapıyoruz.
+
+## Değerlendirme Kriterleri
+
+Aşağıdaki karşılaştırma şu kriterlere göre yapılmıştır:
+- **Verimlilik:** Enerji sınıfı ve gerçek kullanım yakıt tüketimi
+- **Güvenilirlik:** Ortalama arıza oranı ve kullanıcı şikâyetleri
+- **Servis Ağı:** Türkiye genelinde yetkili servis erişilebilirliği
+- **Yedek Parça:** Fiyat ve bulunabilirlik
+- **Fiyat/Performans:** Satın alma maliyeti ve uzun vadeli toplam sahip olma maliyeti
+
+## 1. Vaillant
+
+**Menşei:** Almanya | **Segment:** Premium
+
+Vaillant, Türkiye pazarında onlarca yıldır güçlü konumunu koruyan Alman markaların başında gelir. Yoğuşmalı modelleri ile %109'a varan verimlilik değerlerine ulaşabilmektedir.
+
+**Güçlü yönleri:**
+- Üstün mühendislik kalitesi
+- Uzun ömürlü bileşenler (10-15 yıl kesintisiz kullanım)
+- Kapsamlı yetkili servis ağı
+- Akıllı termostat (vSMART) uyumluluğu
+
+**Zayıf yönleri:**
+- Diğer markalara göre yüksek yedek parça maliyeti
+- Yüksek ilk alım fiyatı
+
+**İdeal Kullanıcı:** Uzun vadeli yatırım yapmak isteyen, kaliteden ödün vermeyecek kullanıcılar.
+
+## 2. Bosch (Buderus/Junkers)
+
+**Menşei:** Almanya | **Segment:** Premium
+
+Bosch, Buderus ve Junkers markalarıyla pazarda üç farklı isimle bulunmaktadır. Tüm üçü aslında aynı Bosch Termoteknik çatısı altındadır.
+
+**Güçlü yönleri:**
+- Yüksek güvenilirlik puanı
+- Modüler tasarım — bakım kolaylığı
+- Güçlü garanti koşulları
+
+**Zayıf yönleri:**
+- Yüksek fiyat aralığı
+- Bazı modellerde yedek parça temininde gecikme
+
+**İdeal Kullanıcı:** Kurumsal ve otel gibi yoğun kullanım alanları; kalite odaklı bireysel müşteriler.
+
+## 3. Baymak
+
+**Menşei:** Türkiye (Bosch lisansı) | **Segment:** Orta
+
+Bosch lisansıyla üretilen Baymak, Türkiye'nin en geniş servis ağına sahip markalarından biridir. Hem Almanca mühendisliğin avantajını hem de yerli üretim ve servis kolaylığını sunar.
+
+**Güçlü yönleri:**
+- Geniş yetkili servis ağı (tüm Türkiye)
+- Uygun yedek parça fiyatları
+- Yerli üretim — kolay parça temini
+- İyi fiyat/performans oranı
+
+**Zayıf yönleri:**
+- Bazı modellerde elektronik kart arızaları rapor edilmektedir
+- Premium markalara göre daha kısa beklenen ömür
+
+**İdeal Kullanıcı:** Geniş bütçeye sahip olmayan ama güvenilir bir markayı tercih eden kullanıcılar.
+
+## 4. Demirdöküm (Arçelik-LG)
+
+**Menşei:** Türkiye | **Segment:** Orta
+
+Demirdöküm, Arçelik ve LG'nin ortak yatırımıyla üretilmekte olup yerli markaların en köklüsü sayılır.
+
+**Güçlü yönleri:**
+- Çok geniş servis ağı
+- Güçlü Arçelik yedek parça altyapısı
+- Rekabetçi fiyatlar
+
+**Zayıf yönleri:**
+- Yoğuşmalı modellerde diğer premium markalara kıyasla sınırlı seçenek
+- Bazı model serilerinde eşanjör sorunları raporlanmıştır
+
+**İdeal Kullanıcı:** Yerli marka güvencesi arayan, geniş servis ağına değer veren kullanıcılar.
+
+## 5. Ariston
+
+**Menşei:** İtalya | **Segment:** Orta-Giriş
+
+İtalyan tasarımıyla öne çıkan Ariston, kombinin yanı sıra şofben ve ısıtma sistemlerinde de güçlü bir marka.
+
+**Güçlü yönleri:**
+- Estetik tasarım
+- Uygun fiyatlı modeller
+- Dijital kontrol ekranı
+
+**Zayıf yönleri:**
+- Türkiye'de servis ağı diğer markalara göre daha dar
+- Yedek parça temininde zaman zaman gecikme
+
+**İdeal Kullanıcı:** Bütçe odaklı, orta segment kombi arayanlar.
+
+## Genel Puan Tablosu (10 üzerinden)
+
+| Marka | Verimlilik | Güvenilirlik | Servis | Yedek Parça | F/P |
+|-------|-----------|--------------|--------|-------------|-----|
+| Vaillant | 9 | 9 | 8 | 6 | 7 |
+| Bosch/Buderus | 9 | 9 | 7 | 6 | 7 |
+| Baymak | 8 | 8 | 9 | 9 | 9 |
+| Demirdöküm | 7 | 8 | 9 | 8 | 8 |
+| Ariston | 7 | 7 | 6 | 7 | 8 |
+
+## Sonuç: Hangi Markayı Seçmeli?
+
+- **Bütçe geniş, kalite önceliğiniz varsa:** Vaillant veya Bosch/Buderus
+- **Orta bütçe, geniş servis ağı istiyorsanız:** Baymak veya Demirdöküm
+- **En düşük ilk maliyet arıyorsanız:** Ariston veya Ferroli
+
+Her marka için ücretsiz danışmanlık ve montaj hizmeti için **0212 212 67 26** numaralı hattı arayabilirsiniz.`
+  },
+  {
+    slug: "kombi-hata-kodlari-rehberi",
+    title: "Kombi Hata Kodları Rehberi: E1, F28, EA ve Diğerleri",
+    summary: "Kombi ekranında görünen hata kodlarının anlamları ve yapmanız gerekenler. Vaillant, Baymak, Bosch ve Demirdöküm hata kodu tablosu.",
+    metaDescription: "Kombi hata kodları rehberi. Vaillant F28, Baymak E5, Bosch EA, Demirdöküm E1 gibi yaygın hata kodlarının anlamları ve çözümleri.",
+    keywords: "kombi hata kodları, vaillant f28, baymak e5, bosch ea hatası, demirdöküm e1, kombi arıza kodu",
+    publishDate: "2026-04-05",
+    readTime: 5,
+    category: "Arıza",
+    content: `Modern kombiler arıza durumlarında ekranlarında hata kodları gösterir. Bu kodlar, hem sizin hem de teknisyenin sorunu hızlı tespit etmesini sağlar. En sık karşılaşılan hata kodlarını ve ne anlama geldiklerini açıklıyoruz.
+
+## Vaillant Kombi Hata Kodları
+
+| Kod | Anlam | Yapılacaklar |
+|-----|-------|--------------|
+| F.0 | Alev sensörü arızası | Servis çağır |
+| F.28 | Ateşleme hatası — gaz yok veya ateşleyici arızası | Gaz vanasını kontrol et, servis çağır |
+| F.29 | Alev tespiti hatası | Servis çağır |
+| F.62 | Baca güvenlik termostatı açık | Baca kontrolü, servis çağır |
+| F.75 | Pompa veya basınç sensörü arızası | Basıncı kontrol et, servis çağır |
+
+**F.28 en yaygın Vaillant hatasıdır.** Çoğunlukla gaz vanasının kapalı olmasından ya da ateşleyici arızasından kaynaklanır. Gaz vanasını açık olduğunu kontrol edin; sorun devam ederse servis çağırın.
+
+## Baymak Kombi Hata Kodları
+
+| Kod | Anlam | Yapılacaklar |
+|-----|-------|--------------|
+| E0 | Aşırı ısınma | Basıncı kontrol et, servis çağır |
+| E1 | Gaz basınç düşüklüğü | Gaz vanasını kontrol et |
+| E3 | Termostat açık konumda kaldı | Servis çağır |
+| E5 | NTC sensör arızası | Servis çağır |
+| E9 | Güvenlik termostatı devreye girdi | Soğumasını bekle, servis çağır |
+
+## Bosch / Junkers Hata Kodları
+
+| Kod | Anlam | Yapılacaklar |
+|-----|-------|--------------|
+| EA | Ateşleme hatası | Gaz kontrolü, servis çağır |
+| A1 | Sirkülasyon pompası arızası | Servis çağır |
+| C6 | Fan arızası | Servis çağır |
+| F4 | Baca aşırı ısı termostatı | Servis çağır |
+| H07 | Su basınç düşüklüğü | Sisteme su doldur |
+
+**H07 hatasında** kombi ekranındaki basınç göstergesine bakın. 1 barın altındaysa sisteme su doldurun. Kombinin yanındaki dolum vanasını yavaşça açıp basınç 1.5 bara ulaşınca kapatın.
+
+## Demirdöküm Hata Kodları
+
+| Kod | Anlam | Yapılacaklar |
+|-----|-------|--------------|
+| E1 | Aşırı ısınma güvenliği devreye girdi | Soğumasını bekle, servis çağır |
+| E2 | NTC sensör arızası | Servis çağır |
+| E4 | Alev tespiti hatası | Servis çağır |
+| E5 | Baca termostatı hatası | Baca kontrolü |
+| E9 | Su basınç düşüklüğü | Sisteme su doldur |
+
+## Ariston Hata Kodları
+
+| Kod | Anlam | Yapılacaklar |
+|-----|-------|--------------|
+| 1.01 | Ateşleme hatası | Servis çağır |
+| 1.02 | Alev kontrolü hatası | Servis çağır |
+| 1.05 | Su sirkülasyonu düşük | Servis çağır |
+| 2.01 | Aşırı ısınma | Soğumasını bekle |
+| 5.05 | Su basınç düşüklüğü | Sisteme su doldur |
+
+## Genel Uyarılar
+
+Hata kodu gördüğünüzde önce şunları kontrol edin:
+
+1. **Gaz vanası açık mı?** (Sayaç başındaki ve kombi arkasındaki vana)
+2. **Su basıncı 1-1.5 bar arasında mı?**
+3. **Kombinin elektriğini kapatıp 30 saniye bekleyip tekrar açın** (basit reset işlemi)
+
+Yukarıdaki adımlar sonucunda kod tekrar beliriyorsa mutlaka teknisyen çağırın. Hata kodunu görmezden gelerek kombinizi çalıştırmaya devam etmek daha büyük arızalara yol açabilir.
+
+Hata kodunuzu çözmek için **0212 212 67 26** numaralı hattı arayabilirsiniz. Telefonda kodu söylemeniz yeterlidir; teknisyenimiz ne yapılması gerektiğini size tarif eder.`
+  },
+  {
+    slug: "istanbul-kombi-servisi-secerken-dikkat",
+    title: "İstanbul'da Kombi Servisi Seçerken Dikkat Edilmesi Gerekenler",
+    summary: "Güvenilir bir kombi servisi nasıl seçilir? Faturasız işçilerin riskleri, sormanız gereken sorular ve doğru servis firması kriterleri.",
+    metaDescription: "İstanbul kombi servisi seçimi. Güvenilir servis firması nasıl anlaşılır? Dikkat edilmesi gereken 7 kriter ve kaçınılması gereken hatalar.",
+    keywords: "istanbul kombi servisi seçimi, güvenilir kombi servisi nasıl bulunur, kombi servis firması kriterleri",
+    publishDate: "2026-04-10",
+    readTime: 4,
+    category: "Rehber",
+    content: `İstanbul'da onlarca kombi servis firması faaliyet göstermektedir. Doğru firmayı seçmek hem işin kalitesi hem de güvenliğiniz açısından son derece önemlidir. İşte güvenilir bir kombi servisini diğerlerinden ayıran 7 temel kriter:
+
+## 1. Fatura Kesiyor mu?
+
+Bu, bir servis firmasının profesyonelliğini ölçen en temel göstergedir. Fatura kesen firmalar:
+- Kayıt altında çalışır
+- Vergi öder
+- Yasal sorumluluk taşır
+- Garanti söz verebilir
+
+Faturasız çalışan teknisyenler düşük fiyat teklif etse de yapılan işçiliği yazılı olarak garantileyemezler. Kullandıkları parçaların orijinal olup olmadığını kontrol etme imkânınız da yoktur.
+
+## 2. Telefonda Net Fiyat Teklifi Sunuyor mu?
+
+Güvenilir servis firmaları telefonda ya da yerinde inceleme sonrasında yazılı fiyat teklifi sunar. "Bakalım, ne çıkarsa" diyen firmalardan uzak durmanızı öneririz.
+
+Dikkat: Kapıya geldikten sonra sunulan fiyat teklifleri bazen başlangıçta söylenenden çok farklı olabilir. Bu durumda baskıya maruz kalmamanız için önceden yazılı teklif talep edin.
+
+## 3. Teknisyen Sertifikalı mı?
+
+Doğalgaz cihazlarına müdahale edecek teknisyenlerin **Enerji ve Tabii Kaynaklar Bakanlığı onaylı sertifikaya** sahip olması gereklidir. Yetkisiz kişilerin doğalgaz tesisatına müdahalesi hem yasadışıdır hem de ölümlü kazalara neden olabilir.
+
+Tereddüt ettiğinizde teknisyenden sertifikasını göstermesini isteyebilirsiniz.
+
+## 4. Yedek Parça Konusunda Şeffaf mı?
+
+Güvenilir servis firmaları:
+- Hangi parçanın değiştirileceğini açıkça söyler
+- Parça orijinal mi yoksa muadil mi, bunu belirtir
+- Parça üzerindeki markalamayı gösterir
+
+Aksini yapan, değiştirilen parçayı göstermeyen veya faturada parça ayrıntısı yazmayan firmalardan kaçının.
+
+## 5. İletişim Kanalları Açık ve Erişilebilir mi?
+
+Güvenilir firmalar:
+- Web sitesi veya dijital varlığa sahiptir
+- Sabit hat ve/veya kayıtlı cep hattı kullanır
+- Hizmet sonrası iletişime açık kalır
+
+Yalnızca bir cep hattıyla faaliyet gösteren, tanımlanabilir kurumsal kimliği olmayan firmalarla çalışmak risklidir.
+
+## 6. Müşteri Yorumları Neler Diyor?
+
+Google, Facebook veya diğer platformlardaki yorumlar, bir firma hakkında değerli bilgi sunar. Aşağıdakilere dikkat edin:
+- Yorumlar gerçek görünüyor mu? (Aşırı genel ve abartılı yorumlar sahte olabilir)
+- Olumsuz yorumlara firmanın yanıtı nasıl?
+- Fiyat, hız ve kalite hakkında yorum var mı?
+
+## 7. Garanti Veriyor mu?
+
+Güvenilir servis firmaları yaptıkları işçilik için en az 1 ay, genellikle 3-6 ay garanti verir. Parçalar için üretici garantisi geçerlidir.
+
+## Sormanız Gereken 5 Soru
+
+Servis firmalarını değerlendirirken şu soruları sorun:
+
+1. "Fatura kesiyor musunuz?"
+2. "İşçilik garantiniz ne kadar?"
+3. "Orijinal mi, muadil mi parça kullanıyorsunuz?"
+4. "Teknisyen sertifikalı mı?"
+5. "İşe başlamadan fiyat teklifi verir misiniz?"
+
+Bu sorulara net ve rahat yanıt veren firmalar güvenilirdir. Sorulardan kaçan veya belirsiz yanıtlar veren firmalarla çalışmamayı tercih edin.
+
+İstanbul genelinde faturalı, garantili ve sertifikalı kombi servisi için **0212 212 67 26** numaralı hattı arayabilirsiniz.`
   }
 ];
 
