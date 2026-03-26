@@ -86,6 +86,12 @@ export default function Header() {
               )}
             </div>
 
+            <Link href="/makaleler" data-testid="link-nav-articles">
+              <span className={`px-3 py-2 rounded-md text-sm font-medium cursor-pointer transition-colors ${location === "/makaleler" || location.startsWith("/makale/") ? "text-orange-600 bg-orange-50" : "text-gray-700 hover:text-orange-600 hover:bg-orange-50"}`}>
+                Makaleler
+              </span>
+            </Link>
+
             <Link href="/hakkimizda" data-testid="link-nav-about">
               <span className={`px-3 py-2 rounded-md text-sm font-medium cursor-pointer transition-colors ${location === "/hakkimizda" ? "text-orange-600 bg-orange-50" : "text-gray-700 hover:text-orange-600 hover:bg-orange-50"}`}>
                 Hakkımızda
@@ -139,6 +145,11 @@ export default function Header() {
                 ))}
               </div>
             </div>
+            <Link href="/makaleler">
+              <span className="block px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600 rounded-md cursor-pointer" onClick={() => setMenuOpen(false)}>
+                Makaleler
+              </span>
+            </Link>
             <Link href="/hakkimizda">
               <span className="block px-4 py-2.5 text-sm font-medium text-gray-700 hover:bg-orange-50 hover:text-orange-600 rounded-md cursor-pointer" onClick={() => setMenuOpen(false)}>
                 Hakkımızda

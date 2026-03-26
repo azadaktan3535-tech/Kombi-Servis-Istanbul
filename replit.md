@@ -17,6 +17,7 @@
 - İletişim sayfası
 - Tüm ilçeler listesi (`/ilceler`)
 - WhatsApp floating butonu (sabit)
+- Makaleler bölümü (9 SEO makalesi) — URL: `/makaleler` ve `/makale/{slug}`
 - Header ve Footer navigasyon
 
 ## Hizmetler

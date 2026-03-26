@@ -22,6 +22,8 @@ const AllDistricts = lazy(() => import("@/pages/AllDistricts"));
 const About = lazy(() => import("@/pages/About"));
 const Contact = lazy(() => import("@/pages/Contact"));
 const Privacy = lazy(() => import("@/pages/Privacy"));
+const ArticlesPage = lazy(() => import("@/pages/ArticlesPage"));
+const ArticlePage = lazy(() => import("@/pages/ArticlePage"));
 const NotFound = lazy(() => import("@/pages/not-found"));
 
 function Router() {
@@ -33,6 +35,8 @@ function Router() {
         <Route path="/hakkimizda" component={About} />
         <Route path="/iletisim" component={Contact} />
         <Route path="/gizlilik-politikasi" component={Privacy} />
+        <Route path="/makaleler" component={ArticlesPage} />
+        <Route path="/makale/:slug" component={ArticlePage} />
         <Route path="/hizmet/:slug" component={ServicePage} />
         <Route path="/:slug" component={DistrictPage} />
         <Route component={NotFound} />
