@@ -23,6 +23,33 @@ function isCacheable(url: string): boolean {
   return false;
 }
 
+function extractAndInjectMeta(appHtml: string, baseHtml: string): string {
+  const titleMatch = appHtml.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+  const descMatch = appHtml.match(/<meta[^>]*name=["']description["'][^>]*>/i);
+  const canonicalMatch = appHtml.match(/<link[^>]*rel=["']canonical["'][^>]*>/i);
+  const ogTitleMatch = appHtml.match(/<meta[^>]*property=["']og:title["'][^>]*>/i);
+  const ogDescMatch = appHtml.match(/<meta[^>]*property=["']og:description["'][^>]*>/i);
+  const ogUrlMatch = appHtml.match(/<meta[^>]*property=["']og:url["'][^>]*>/i);
+  const ogTypeMatch = appHtml.match(/<meta[^>]*property=["']og:type["'][^>]*>/i);
+  const keywordsMatch = appHtml.match(/<meta[^>]*name=["']keywords["'][^>]*>/i);
+
+  let headTags = "";
+  if (titleMatch) headTags += titleMatch[0] + "\n  ";
+  if (descMatch) headTags += descMatch[0] + "\n  ";
+  if (keywordsMatch) headTags += keywordsMatch[0] + "\n  ";
+  if (canonicalMatch) headTags += canonicalMatch[0] + "\n  ";
+  if (ogTitleMatch) headTags += ogTitleMatch[0] + "\n  ";
+  if (ogDescMatch) headTags += ogDescMatch[0] + "\n  ";
+  if (ogUrlMatch) headTags += ogUrlMatch[0] + "\n  ";
+  if (ogTypeMatch) headTags += ogTypeMatch[0] + "\n  ";
+
+  let result = baseHtml;
+  if (headTags) {
+    result = result.replace("</head>", `  ${headTags.trim()}\n</head>`);
+  }
+  return result;
+}
+
 async function getSsrRender(): Promise<RenderFn | null> {
   if (ssrLoadAttempted) return ssrRender;
   ssrLoadAttempted = true;
@@ -95,13 +122,16 @@ export function serveStatic(app: Express) {
     if (render) {
       try {
         const appHtml = render(url);
-        const html = indexHtml
+
+        let base = indexHtml
           .replace("<!--ssr-outlet-->", appHtml)
           .replace("</style>", "#skeleton{display:none!important}</style>")
           .replace(
             "window.dataLayer=window.dataLayer||[];",
             "window.__SSR__=true;window.dataLayer=window.dataLayer||[];",
           );
+
+        const html = extractAndInjectMeta(appHtml, base);
 
         if (cacheable) {
           htmlCache.set(url, { html, ts: Date.now() });
