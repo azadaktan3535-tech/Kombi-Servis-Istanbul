@@ -7,6 +7,22 @@ type RenderFn = (url: string) => string;
 let ssrRender: RenderFn | null = null;
 let ssrLoadAttempted = false;
 
+const htmlCache = new Map<string, { html: string; ts: number }>();
+const CACHE_TTL_MS = 20 * 60 * 1000;
+
+function isCacheable(url: string): boolean {
+  const p = url.split("?")[0];
+  if (p === "/" || p === "") return true;
+  if (p.endsWith("-kombi-servisi")) return true;
+  if (p.startsWith("/hizmet/")) return true;
+  if (p.startsWith("/makale/")) return true;
+  if (p === "/makaleler") return true;
+  if (p === "/ilceler") return true;
+  if (p === "/hakkimizda") return true;
+  if (p === "/iletisim") return true;
+  return false;
+}
+
 async function getSsrRender(): Promise<RenderFn | null> {
   if (ssrLoadAttempted) return ssrRender;
   ssrLoadAttempted = true;
@@ -57,11 +73,28 @@ export function serveStatic(app: Express) {
   );
 
   app.use("/{*path}", async (req, res) => {
+    const url = req.originalUrl || "/";
+    const cacheable = isCacheable(url);
+
+    if (cacheable) {
+      const cached = htmlCache.get(url);
+      if (cached && Date.now() - cached.ts < CACHE_TTL_MS) {
+        return res
+          .status(200)
+          .set({
+            "Content-Type": "text/html",
+            "Cache-Control": "public, max-age=600, stale-while-revalidate=1200",
+            "X-Cache": "HIT",
+          })
+          .send(cached.html);
+      }
+    }
+
     const render = await getSsrRender();
 
     if (render) {
       try {
-        const appHtml = render(req.originalUrl || "/");
+        const appHtml = render(url);
         const html = indexHtml
           .replace("<!--ssr-outlet-->", appHtml)
           .replace("</style>", "#skeleton{display:none!important}</style>")
@@ -69,18 +102,29 @@ export function serveStatic(app: Express) {
             "window.dataLayer=window.dataLayer||[];",
             "window.__SSR__=true;window.dataLayer=window.dataLayer||[];",
           );
-        res
+
+        if (cacheable) {
+          htmlCache.set(url, { html, ts: Date.now() });
+        }
+
+        return res
           .status(200)
-          .set({ "Content-Type": "text/html", "Cache-Control": "no-cache, no-store, must-revalidate" })
+          .set({
+            "Content-Type": "text/html",
+            "Cache-Control": cacheable
+              ? "public, max-age=600, stale-while-revalidate=1200"
+              : "no-cache, no-store, must-revalidate",
+            "X-Cache": "MISS",
+          })
           .send(html);
       } catch (e) {
-        console.error("SSR render error for", req.originalUrl, e);
-        res
+        console.error("SSR render error for", url, e);
+        return res
           .set("Cache-Control", "no-cache, no-store, must-revalidate")
           .sendFile(indexHtmlPath);
       }
     } else {
-      res
+      return res
         .set("Cache-Control", "no-cache, no-store, must-revalidate")
         .sendFile(indexHtmlPath);
     }

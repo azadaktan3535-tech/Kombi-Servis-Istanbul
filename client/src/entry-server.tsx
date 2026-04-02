@@ -14,6 +14,8 @@ import AllDistricts from "@/pages/AllDistricts";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Privacy from "@/pages/Privacy";
+import ArticlesPage from "@/pages/ArticlesPage";
+import ArticlePage from "@/pages/ArticlePage";
 import NotFound from "@/pages/not-found";
 
 export function render(url: string): string {
@@ -36,6 +38,8 @@ export function render(url: string): string {
                 <Route path="/hakkimizda" component={About} />
                 <Route path="/iletisim" component={Contact} />
                 <Route path="/gizlilik-politikasi" component={Privacy} />
+                <Route path="/makaleler" component={ArticlesPage} />
+                <Route path="/makale/:slug" component={ArticlePage} />
                 <Route path="/hizmet/:slug" component={ServicePage} />
                 <Route path="/:slug" component={DistrictPage} />
                 <Route component={NotFound} />
