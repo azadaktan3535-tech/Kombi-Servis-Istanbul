@@ -74,12 +74,15 @@
       window.dataLayer=window.dataLayer||[];
       function gtag(){dataLayer.push(arguments);}
       gtag('js',new Date());
+      gtag('config','G-EN6YPTYXKJ',{send_page_view:false});
       gtag('config','AW-17659493336',{send_page_view:false});
       window.addEventListener('load',function(){
         var s=document.createElement('script');
-        s.src='https://www.googletagmanager.com/gtag/js?id=AW-17659493336';
+        s.src='https://www.googletagmanager.com/gtag/js?id=G-EN6YPTYXKJ';
         s.async=true;
-        s.onload=function(){gtag('event','page_view');};
+        s.onload=function(){
+          gtag('event','page_view');
+        };
         document.head.appendChild(s);
       });
     </script>

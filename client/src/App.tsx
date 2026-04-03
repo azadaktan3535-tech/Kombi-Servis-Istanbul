@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from "react";
-import { Switch, Route } from "wouter";
+import { Switch, Route, useLocation } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 
@@ -69,8 +69,21 @@ function useTrackClicks() {
   }, []);
 }
 
+function usePageViewTracking() {
+  const [location] = useLocation();
+  useEffect(() => {
+    if (window.gtag) {
+      window.gtag("event", "page_view", {
+        page_path: location,
+        page_title: document.title,
+      });
+    }
+  }, [location]);
+}
+
 function App() {
   useTrackClicks();
+  usePageViewTracking();
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
