@@ -113,6 +113,9 @@ export default function Home() {
                 </div>
               ))}
             </div>
+            <p className="mt-6 text-xs text-gray-500 border-t border-gray-700/50 pt-4">
+              Özel teknik servis hizmeti verilmektedir. Herhangi bir kombi markasının yetkili servisi değildir.
+            </p>
           </div>
         </div>
       </section>

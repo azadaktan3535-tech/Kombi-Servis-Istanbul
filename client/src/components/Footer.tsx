@@ -132,6 +132,9 @@ export default function Footer() {
         </div>
 
         <div className="pt-6 border-t border-gray-800">
+          <p className="text-xs text-gray-600 text-center mb-4 leading-relaxed">
+            KombiServisi34, özel teknik servis hizmeti vermektedir. Herhangi bir kombi markasının yetkili servisi değildir.
+          </p>
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-gray-500">
               © 2014 - {new Date().getFullYear()} KombiServisi34. Tüm hakları saklıdır.
