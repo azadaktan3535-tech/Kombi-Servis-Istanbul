@@ -93,7 +93,7 @@ Radyatörlerinizin tamamı ısınmıyorsa ya da beklenen sıcaklığa ulaşamıy
 
 ## 5. Ekranda Hata Kodu
 
-Modern kombilerin dijital ekranları arıza durumunda hata kodu gösterir. Örneğin Vaillant'ta F28, Bosch'ta EA ya da Baymak'ta E5 gibi kodlar spesifik sorunlara işaret eder. Bu kodları kombinizin kullanım kılavuzunda bulabilir ya da bize danışabilirsiniz.
+Modern kombilerin dijital ekranları arıza durumunda hata kodu gösterir. Her marka farklı kodlar kullanır; bu kodlar spesifik sorunlara işaret eder. Kodu kombinizin kullanım kılavuzunda arayabilir ya da doğrudan bize danışabilirsiniz.
 
 ## 6. Sıcak Su Gelmemesi
 
@@ -116,9 +116,9 @@ Yukarıdaki belirtilerden herhangi birini fark ettiğinizde beklemeden servis ç
   {
     slug: "kombi-secimi-nasil-yapilir",
     title: "Kombi Seçimi Nasıl Yapılır? Hangi Kombi Almalıyım?",
-    summary: "Yeni kombi alacaklar için marka, kapasite ve tip seçiminde dikkat edilmesi gereken tüm kriterler.",
-    metaDescription: "Yeni kombi seçimi nasıl yapılır? Kapasite hesaplama, kombi tipleri, en iyi kombi markaları ve İstanbul için uygun model önerileri.",
-    keywords: "kombi seçimi, hangi kombi almalıyım, kombi kapasitesi nasıl hesaplanır, en iyi kombi markaları",
+    summary: "Yeni kombi alacaklar için kapasite, tip ve özellik seçiminde dikkat edilmesi gereken tüm kriterler.",
+    metaDescription: "Yeni kombi seçimi nasıl yapılır? Kapasite hesaplama, kombi tipleri ve İstanbul için uygun model önerileri.",
+    keywords: "kombi seçimi, hangi kombi almalıyım, kombi kapasitesi nasıl hesaplanır, kombi tipi seçimi",
     publishDate: "2026-03-08",
     readTime: 6,
     category: "Satın Alma",
@@ -145,23 +145,16 @@ Eski binalarda mevcut baca ile çalışır. Ancak artık üretimden kalkmaktadı
 ### Yoğuşmalı Kombiler
 Baca gazındaki enerjiyi geri kazanan yüksek verimli modellerdir. Standart kombilere göre %15-30 daha az yakıt tüketir. İlk alım maliyeti yüksek olsa da uzun vadede yakıt tasarrufu sağlar.
 
-## Adım 3: Marka Seçimi
+## Adım 3: Güvenilir Bir Servis Ağı Olan Model Seçin
 
-İstanbul'da en yaygın ve servis ağı en güçlü markalar şunlardır:
+Kombi alırken sadece fiyata değil, seçeceğiniz modelin **Türkiye'de yetkili servis ağına** ve **yedek parça bulunabilirliğine** dikkat edin. Servis ağı dar olan modellerde arıza durumunda uzun bekleme süreleri ve yüksek parça maliyetleriyle karşılaşabilirsiniz.
 
-**Premium Segment:**
-- **Vaillant** – Alman kalitesi, uzun ömürlü, yedek parça bulunabilirliği yüksek
-- **Buderus** – Bosch Grubu'na ait, yüksek verimli modelleri ile öne çıkıyor
-- **Junkers** – Vaillant Grubu markası, güvenilir performans
+Şu sorulara yanıt arayın:
+- Bulunduğunuz ilçede yetkili servis noktası var mı?
+- Yedek parçaları piyasada kolayca bulunabiliyor mu?
+- Garanti koşulları neler? Garanti kapsamı neyi içeriyor?
 
-**Orta Segment:**
-- **Baymak** – Yerli üretim, yaygın servis ağı, uygun fiyatlı yedek parça
-- **Demirdöküm** – Arçelik-LG ortak üretimi, iyi fiyat-performans oranı
-- **ECA** – Yerli üretim, geniş servis ağı
-
-**Giriş Segment:**
-- **Ariston** – İtalyan markası, uygun fiyatlı modeller
-- **Ferroli** – İtalyan markası, geniş model yelpazesi
+Genel olarak yerli üretim veya Türkiye'de uzun süredir faaliyet gösteren markaların servis ağı ve yedek parça erişimi daha kolaydır. Premium ithal markalarda kalite yüksek olsa da parça maliyetleri ve bekleme süreleri artabilir.
 
 ## Adım 4: Ek Özellikler
 
@@ -480,203 +473,142 @@ Bazı kayıt dışı teknisyenler düşük fiyat teklif etse de; garanti vermeme
   },
   {
     slug: "kombi-markalari-karsilastirmasi",
-    title: "2026 Kombi Markaları Karşılaştırması: Hangisi Daha İyi?",
-    summary: "Vaillant, Bosch, Baymak, Demirdöküm ve diğer popüler kombi markalarını fiyat, verimlilik ve servis kolaylığı açısından karşılaştırıyoruz.",
-    metaDescription: "2026 kombi markaları karşılaştırması. Vaillant, Bosch, Baymak, Demirdöküm hangisi daha iyi? Fiyat, verimlilik ve servis puanları ile objektif rehber.",
-    keywords: "kombi markaları karşılaştırması 2026, en iyi kombi markası, vaillant mı bosch mu, baymak mı demirdöküm mü",
+    title: "Kombi Alırken Dikkat Edilmesi Gereken 5 Temel Kriter",
+    summary: "Yeni kombi alacaklar için doğru seçim kriterleri: verimlilik sınıfı, servis ağı, yedek parça erişimi, garanti ve fiyat/performans dengesi.",
+    metaDescription: "Kombi alırken nelere dikkat edilmeli? Verimlilik sınıfı, servis ağı, yedek parça bulunabilirliği, garanti koşulları ve fiyat/performans dengesi rehberi.",
+    keywords: "kombi alırken dikkat edilecekler, kombi seçim kriterleri, kombi verimlilik sınıfı, kombi garanti koşulları",
     publishDate: "2026-04-01",
     readTime: 6,
     category: "Satın Alma",
-    content: `Yeni kombi alacaklar için en çok sorulan sorulardan biri "Hangi marka daha iyi?" sorusudur. Her markanın güçlü ve zayıf yönleri vardır; doğru seçim ihtiyacınıza ve bütçenize göre değişir. 2026 yılı verilerine göre kapsamlı bir marka karşılaştırması yapıyoruz.
+    content: `Yeni kombi alacaklar için en önemli soru "Neye bakarak seçmeliyim?" sorusudur. Piyasada çok sayıda model bulunmaktadır; doğru tercih ihtiyacınıza, binanızın özelliklerine ve bütçenize göre şekillenir. İşte yönlendirici 5 temel kriter:
 
-## Değerlendirme Kriterleri
+## 1. Verimlilik Sınıfı
 
-Aşağıdaki karşılaştırma şu kriterlere göre yapılmıştır:
-- **Verimlilik:** Enerji sınıfı ve gerçek kullanım yakıt tüketimi
-- **Güvenilirlik:** Ortalama arıza oranı ve kullanıcı şikâyetleri
-- **Servis Ağı:** Türkiye genelinde yetkili servis erişilebilirliği
-- **Yedek Parça:** Fiyat ve bulunabilirlik
-- **Fiyat/Performans:** Satın alma maliyeti ve uzun vadeli toplam sahip olma maliyeti
+Kombiler enerji verimliliğine göre sınıflandırılır. En verimli modeller **A+ veya ErP A sınıfı** olarak etiketlenir; bu modeller standart kombilere göre %15-30 daha az yakıt tüketir.
 
-## 1. Vaillant
+Yoğuşmalı (kondansasyonlu) kombiler baca gazındaki enerjiyi geri kazanarak en yüksek verimi sunar. İlk alım maliyeti daha yüksek olsa da uzun vadede yakıt tasarrufu farkı kapatır.
 
-**Menşei:** Almanya | **Segment:** Premium
+**İpucu:** Etiket üzerindeki enerji sınıfını mutlaka kontrol edin. Düşük fiyatlı ancak düşük verimli bir kombi, uzun vadede daha pahalıya mal olabilir.
 
-Vaillant, Türkiye pazarında onlarca yıldır güçlü konumunu koruyan Alman markaların başında gelir. Yoğuşmalı modelleri ile %109'a varan verimlilik değerlerine ulaşabilmektedir.
+## 2. Servis Ağı ve Yedek Parça Erişimi
 
-**Güçlü yönleri:**
-- Üstün mühendislik kalitesi
-- Uzun ömürlü bileşenler (10-15 yıl kesintisiz kullanım)
-- Kapsamlı yetkili servis ağı
-- Akıllı termostat (vSMART) uyumluluğu
+Seçeceğiniz modelin Türkiye'de — özellikle İstanbul'da — **geniş bir yetkili servis ağı** olması kritiktir. Servis ağı dar olan modellerde:
+- Arıza durumunda teknisyen bulmak zorlaşır
+- Yedek parça temininde gecikme yaşanabilir
+- Parça maliyetleri yükselebilir
 
-**Zayıf yönleri:**
-- Diğer markalara göre yüksek yedek parça maliyeti
-- Yüksek ilk alım fiyatı
+Alım öncesinde satıcıya "Bu model için ilçemde yetkili servis var mı?" sorusunu sormayı unutmayın.
 
-**İdeal Kullanıcı:** Uzun vadeli yatırım yapmak isteyen, kaliteden ödün vermeyecek kullanıcılar.
+## 3. Garanti Koşulları
 
-## 2. Bosch (Buderus/Junkers)
+Yeni bir kombide üretici garantisi genellikle 2 yıl olmakla birlikte bazı modellerde kayıt yaptırıldığında bu süre uzatılabilir. Garanti kapsamını incelerken şunlara dikkat edin:
 
-**Menşei:** Almanya | **Segment:** Premium
+- **Yıllık yetkili servis bakımı zorunlu mu?** Bakım yaptırılmazsa garanti düşebilir.
+- **Garanti hangi parçaları kapsıyor?** Ana ısı eşanjörü ve elektronik kart kapsama alınmalıdır.
+- **Garanti belgesini kimin düzenleyeceğini** netleştirin.
 
-Bosch, Buderus ve Junkers markalarıyla pazarda üç farklı isimle bulunmaktadır. Tüm üçü aslında aynı Bosch Termoteknik çatısı altındadır.
+## 4. Kapasiteyi Doğru Hesaplayın
 
-**Güçlü yönleri:**
-- Yüksek güvenilirlik puanı
-- Modüler tasarım — bakım kolaylığı
-- Güçlü garanti koşulları
+Yanlış kapasitede kombi seçmek hem verimliliği düşürür hem de arıza riskini artırır.
 
-**Zayıf yönleri:**
-- Yüksek fiyat aralığı
-- Bazı modellerde yedek parça temininde gecikme
+Genel kural:
+- Her **10 m² için yaklaşık 1 kW** (orta yalıtımlı bina)
+- 100 m² → minimum 10 kW
+- 150 m² → minimum 15 kW
 
-**İdeal Kullanıcı:** Kurumsal ve otel gibi yoğun kullanım alanları; kalite odaklı bireysel müşteriler.
+Eski ve yalıtımsız binalarda bu değeri %20-30 artırmanız gerekebilir. Aşırı kapasiteli kombi seçmek de sakıncalıdır; sık açılıp kapanma sorunu yaratır.
 
-## 3. Baymak
+## 5. Montaj Kalitesi
 
-**Menşei:** Türkiye (Bosch lisansı) | **Segment:** Orta
+En iyi kombi bile yanlış monte edilirse sorun çıkarır. Doğalgaz tesisatı ve baca bağlantısı **sertifikalı bir teknisyen** tarafından yapılmalıdır. Montaj sırasında şunlar kontrol edilmelidir:
 
-Bosch lisansıyla üretilen Baymak, Türkiye'nin en geniş servis ağına sahip markalarından biridir. Hem Almanca mühendisliğin avantajını hem de yerli üretim ve servis kolaylığını sunar.
+- Baca gazı çıkışı ve hava girişi
+- Su basıncı ve dolum işlemi
+- Genleşme tankı ayarı
+- Güvenlik ventilleri
 
-**Güçlü yönleri:**
-- Geniş yetkili servis ağı (tüm Türkiye)
-- Uygun yedek parça fiyatları
-- Yerli üretim — kolay parça temini
-- İyi fiyat/performans oranı
+## Genel Değerlendirme Tablosu
 
-**Zayıf yönleri:**
-- Bazı modellerde elektronik kart arızaları rapor edilmektedir
-- Premium markalara göre daha kısa beklenen ömür
+| Kriter | Düşük Öncelik | Orta Öncelik | Yüksek Öncelik |
+|--------|--------------|-------------|----------------|
+| Verimlilik | Geçici konut | Uzun vadeli kiracı | Ev sahibi |
+| Servis ağı | Büyük şehir merkezi | Tüm yerleşimler | Uzak semtler |
+| Garanti süresi | Kısa dönem kullanım | 3-5 yıl | 10+ yıl plan |
+| Kapasite hassasiyeti | Küçük daire | Orta daire | Büyük ev/villa |
 
-**İdeal Kullanıcı:** Geniş bütçeye sahip olmayan ama güvenilir bir markayı tercih eden kullanıcılar.
+## Sonuç
 
-## 4. Demirdöküm (Arçelik-LG)
-
-**Menşei:** Türkiye | **Segment:** Orta
-
-Demirdöküm, Arçelik ve LG'nin ortak yatırımıyla üretilmekte olup yerli markaların en köklüsü sayılır.
-
-**Güçlü yönleri:**
-- Çok geniş servis ağı
-- Güçlü Arçelik yedek parça altyapısı
-- Rekabetçi fiyatlar
-
-**Zayıf yönleri:**
-- Yoğuşmalı modellerde diğer premium markalara kıyasla sınırlı seçenek
-- Bazı model serilerinde eşanjör sorunları raporlanmıştır
-
-**İdeal Kullanıcı:** Yerli marka güvencesi arayan, geniş servis ağına değer veren kullanıcılar.
-
-## 5. Ariston
-
-**Menşei:** İtalya | **Segment:** Orta-Giriş
-
-İtalyan tasarımıyla öne çıkan Ariston, kombinin yanı sıra şofben ve ısıtma sistemlerinde de güçlü bir marka.
-
-**Güçlü yönleri:**
-- Estetik tasarım
-- Uygun fiyatlı modeller
-- Dijital kontrol ekranı
-
-**Zayıf yönleri:**
-- Türkiye'de servis ağı diğer markalara göre daha dar
-- Yedek parça temininde zaman zaman gecikme
-
-**İdeal Kullanıcı:** Bütçe odaklı, orta segment kombi arayanlar.
-
-## Genel Puan Tablosu (10 üzerinden)
-
-| Marka | Verimlilik | Güvenilirlik | Servis | Yedek Parça | F/P |
-|-------|-----------|--------------|--------|-------------|-----|
-| Vaillant | 9 | 9 | 8 | 6 | 7 |
-| Bosch/Buderus | 9 | 9 | 7 | 6 | 7 |
-| Baymak | 8 | 8 | 9 | 9 | 9 |
-| Demirdöküm | 7 | 8 | 9 | 8 | 8 |
-| Ariston | 7 | 7 | 6 | 7 | 8 |
-
-## Sonuç: Hangi Markayı Seçmeli?
-
-- **Bütçe geniş, kalite önceliğiniz varsa:** Vaillant veya Bosch/Buderus
-- **Orta bütçe, geniş servis ağı istiyorsanız:** Baymak veya Demirdöküm
-- **En düşük ilk maliyet arıyorsanız:** Ariston veya Ferroli
-
-Her marka için ücretsiz danışmanlık ve montaj hizmeti için **0212 212 67 26** numaralı hattı arayabilirsiniz.`
+Kombi seçiminde fiyat tek başına belirleyici olmamalıdır. Verimlilik, servis erişimi ve montaj kalitesi uzun vadede toplam maliyeti doğrudan etkiler. Ücretsiz danışmanlık ve montaj hizmeti için **0212 212 67 26** numaralı hattı arayabilirsiniz.`
   },
   {
     slug: "kombi-hata-kodlari-rehberi",
-    title: "Kombi Hata Kodları Rehberi: E1, F28, EA ve Diğerleri",
-    summary: "Kombi ekranında görünen hata kodlarının anlamları ve yapmanız gerekenler. Vaillant, Baymak, Bosch ve Demirdöküm hata kodu tablosu.",
-    metaDescription: "Kombi hata kodları rehberi. Vaillant F28, Baymak E5, Bosch EA, Demirdöküm E1 gibi yaygın hata kodlarının anlamları ve çözümleri.",
-    keywords: "kombi hata kodları, vaillant f28, baymak e5, bosch ea hatası, demirdöküm e1, kombi arıza kodu",
+    title: "Kombi Hata Kodları Rehberi: Yaygın Arıza Kodları ve Çözümleri",
+    summary: "Kombi ekranında görünen hata kodlarının anlamları ve yapmanız gerekenler. Kendiniz neler yapabilirsiniz, ne zaman servis çağırmalısınız?",
+    metaDescription: "Kombi hata kodları rehberi. Yaygın arıza kodlarının anlamları, kendiniz yapabilecekleriniz ve ne zaman teknisyen çağırmanız gerektiği.",
+    keywords: "kombi hata kodları, kombi arıza kodu anlamları, kombi ekran kodu, kombi reset nasıl yapılır, kombi servis",
     publishDate: "2026-04-05",
     readTime: 5,
     category: "Arıza",
-    content: `Modern kombiler arıza durumlarında ekranlarında hata kodları gösterir. Bu kodlar, hem sizin hem de teknisyenin sorunu hızlı tespit etmesini sağlar. En sık karşılaşılan hata kodlarını ve ne anlama geldiklerini açıklıyoruz.
+    content: `Modern kombiler arıza durumlarında ekranlarında hata kodları gösterir. Bu kodlar, hem sizin hem de teknisyenin sorunu hızlı tespit etmesini sağlar. Kodların anlamları ve doğru adımları açıklıyoruz.
 
-## Vaillant Kombi Hata Kodları
+## Hata Kodu Gördüğünüzde İlk Yapılacaklar
 
-| Kod | Anlam | Yapılacaklar |
-|-----|-------|--------------|
-| F.0 | Alev sensörü arızası | Servis çağır |
-| F.28 | Ateşleme hatası — gaz yok veya ateşleyici arızası | Gaz vanasını kontrol et, servis çağır |
-| F.29 | Alev tespiti hatası | Servis çağır |
-| F.62 | Baca güvenlik termostatı açık | Baca kontrolü, servis çağır |
-| F.75 | Pompa veya basınç sensörü arızası | Basıncı kontrol et, servis çağır |
+Kombinizin ekranında bir kod belirdiğinde paniklemeden önce şu 3 adımı uygulayın:
 
-**F.28 en yaygın Vaillant hatasıdır.** Çoğunlukla gaz vanasının kapalı olmasından ya da ateşleyici arızasından kaynaklanır. Gaz vanasını açık olduğunu kontrol edin; sorun devam ederse servis çağırın.
+1. **Gaz vanasını kontrol edin** — Sayaç başındaki ve kombi arkasındaki vanaların açık olduğundan emin olun
+2. **Su basıncını kontrol edin** — Manometre 1-1.5 bar arasında olmalıdır; düşükse sisteme su doldurun
+3. **Reset yapın** — Kombinin elektriğini kapatıp 30 saniye bekleyin, sonra tekrar açın
 
-## Baymak Kombi Hata Kodları
+Bu 3 adım, karşılaşılan hata kodlarının önemli bir kısmını çözer.
 
-| Kod | Anlam | Yapılacaklar |
-|-----|-------|--------------|
-| E0 | Aşırı ısınma | Basıncı kontrol et, servis çağır |
-| E1 | Gaz basınç düşüklüğü | Gaz vanasını kontrol et |
-| E3 | Termostat açık konumda kaldı | Servis çağır |
-| E5 | NTC sensör arızası | Servis çağır |
-| E9 | Güvenlik termostatı devreye girdi | Soğumasını bekle, servis çağır |
+## Yaygın Hata Kodu Kategorileri
 
-## Bosch / Junkers Hata Kodları
+### Ateşleme Hataları
 
-| Kod | Anlam | Yapılacaklar |
-|-----|-------|--------------|
-| EA | Ateşleme hatası | Gaz kontrolü, servis çağır |
-| A1 | Sirkülasyon pompası arızası | Servis çağır |
-| C6 | Fan arızası | Servis çağır |
-| F4 | Baca aşırı ısı termostatı | Servis çağır |
-| H07 | Su basınç düşüklüğü | Sisteme su doldur |
+Kombi yanmaya çalışıyor ama alev oluşmuyor anlamına gelir. Neredeyse her kombinin kendine özgü bir kodu vardır.
 
-**H07 hatasında** kombi ekranındaki basınç göstergesine bakın. 1 barın altındaysa sisteme su doldurun. Kombinin yanındaki dolum vanasını yavaşça açıp basınç 1.5 bara ulaşınca kapatın.
+**Olası nedenler:**
+- Gaz vanası kapalı veya gaz basıncı düşük
+- Ateşleyici elektrotlarının kirlenmesi veya aşınması
+- Gaz valf arızası
 
-## Demirdöküm Hata Kodları
+**Ne yapmalısınız:** Önce gaz vanasını kontrol edin ve reset deneyin. Sorun devam ederse servis çağırın.
 
-| Kod | Anlam | Yapılacaklar |
-|-----|-------|--------------|
-| E1 | Aşırı ısınma güvenliği devreye girdi | Soğumasını bekle, servis çağır |
-| E2 | NTC sensör arızası | Servis çağır |
-| E4 | Alev tespiti hatası | Servis çağır |
-| E5 | Baca termostatı hatası | Baca kontrolü |
-| E9 | Su basınç düşüklüğü | Sisteme su doldur |
+### Basınç Hataları
 
-## Ariston Hata Kodları
+Sistemdeki su basıncının çok düşük olduğunu bildiren koddur. Çözümü genellikle basittir.
 
-| Kod | Anlam | Yapılacaklar |
-|-----|-------|--------------|
-| 1.01 | Ateşleme hatası | Servis çağır |
-| 1.02 | Alev kontrolü hatası | Servis çağır |
-| 1.05 | Su sirkülasyonu düşük | Servis çağır |
-| 2.01 | Aşırı ısınma | Soğumasını bekle |
-| 5.05 | Su basınç düşüklüğü | Sisteme su doldur |
+**Ne yapmalısınız:** Kombinin yanındaki dolum vanasını yavaşça açın. Manometre 1.5 bara ulaşınca vanayı kapatın. Basınç sık düşüyorsa kaçak olabilir; servis çağırın.
 
-## Genel Uyarılar
+### Aşırı Isınma Hataları
 
-Hata kodu gördüğünüzde önce şunları kontrol edin:
+Kombi iç sıcaklığı güvenli sınırı aştığında güvenlik termostatı devreye girer ve cihazı kapatır.
 
-1. **Gaz vanası açık mı?** (Sayaç başındaki ve kombi arkasındaki vana)
-2. **Su basıncı 1-1.5 bar arasında mı?**
-3. **Kombinin elektriğini kapatıp 30 saniye bekleyip tekrar açın** (basit reset işlemi)
+**Ne yapmalısınız:** Kombinin soğumasını bekleyin (15-20 dakika), ardından reset deneyin. Tekrar ederse su sirkülasyonunu ve filtreyi kontrol ettirin.
 
-Yukarıdaki adımlar sonucunda kod tekrar beliriyorsa mutlaka teknisyen çağırın. Hata kodunu görmezden gelerek kombinizi çalıştırmaya devam etmek daha büyük arızalara yol açabilir.
+### NTC / Sensör Hataları
+
+Sıcaklık sensörünün arızalandığını gösterir. Bu hataları kendiniz çözemezsiniz.
+
+**Ne yapmalısınız:** Doğrudan servis çağırın.
+
+### Baca ve Fan Hataları
+
+Baca gazının doğru şekilde dışarı atılamadığını veya fan çalışmadığını gösterir. Ciddi bir güvenlik sorunudur.
+
+**Ne yapmalısınız:** Kombinizi kapatın ve servis çağırın. Baca önünde tıkanıklık olup olmadığını kontrol edin.
+
+## Hangi Durumlarda Hemen Servis Çağırmalısınız?
+
+- Reset sonrası aynı kod tekrar beliriyorsa
+- Gaz kokusu varsa
+- Kombiden olağandışı ses geliyorsa
+- Su kaçağı fark ederseniz
+- Baca ile ilgili bir uyarı kodu görüyorsanız
+
+## Kullanım Kılavuzunu Saklayın
+
+Her kombi modeli farklı kod sistemi kullanır. Kombinizin kullanım kılavuzunun son sayfasında genellikle hata kodu tablosu bulunur. Bu tabloyu kesip kombinin yanına yapıştırmanız, acil bir durumda zaman kazandırır.
 
 Hata kodunuzu çözmek için **0212 212 67 26** numaralı hattı arayabilirsiniz. Telefonda kodu söylemeniz yeterlidir; teknisyenimiz ne yapılması gerektiğini size tarif eder.`
   },
