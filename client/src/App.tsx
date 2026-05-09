@@ -24,6 +24,7 @@ const Contact = lazy(() => import("@/pages/Contact"));
 const Privacy = lazy(() => import("@/pages/Privacy"));
 const ArticlesPage = lazy(() => import("@/pages/ArticlesPage"));
 const ArticlePage = lazy(() => import("@/pages/ArticlePage"));
+const NeighborhoodPage = lazy(() => import("@/pages/NeighborhoodPage"));
 const NotFound = lazy(() => import("@/pages/not-found"));
 
 function Router() {
@@ -38,6 +39,7 @@ function Router() {
         <Route path="/makaleler" component={ArticlesPage} />
         <Route path="/makale/:slug" component={ArticlePage} />
         <Route path="/hizmet/:slug" component={ServicePage} />
+        <Route path="/:districtSlug/:neighborhoodSlug" component={NeighborhoodPage} />
         <Route path="/:slug" component={DistrictPage} />
         <Route component={NotFound} />
       </Switch>

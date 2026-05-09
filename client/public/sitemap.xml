@@ -390,4 +390,81 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- Şişli Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/sisli/fulya-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/mecidiyekoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/nisantasi-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/harbiye-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/bozkurt-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/ferikoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/osmanbey-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sisli/tesvikiye-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Beşiktaş Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/besiktas/ortakoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/bebek-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/levent-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/etiler-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/arnavutkoy-besiktas-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/gayrettepe-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/besiktas/balmumcu-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Sarıyer Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/sariyer/maslak-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/tarabya-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/istinye-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/emirgan-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/yenikos-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/zekeriyakoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/sariyer/bahcekoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Kağıthane Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/kagithane/caglayan-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/kagithane/seyrantepe-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/kagithane/hamidiye-kagithane-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/kagithane/nurtepe-kagithane-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/kagithane/talatpasa-kagithane-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/kagithane/yahya-kemal-kagithane-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Beyoğlu Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/beyoglu/cihangir-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/beyoglu/galata-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/beyoglu/taksim-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/beyoglu/asmalimescit-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/beyoglu/kasimpasa-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/beyoglu/piyalepasa-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Fatih Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/fatih/sultanahmet-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/carsamba-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/samatya-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/capa-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/karagumruk-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/cerrahpasa-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/fatih/yedikule-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Bakırköy Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/bakirkoy/florya-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/bakirkoy/yesilkoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/bakirkoy/atakoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/bakirkoy/senlik-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/bakirkoy/kartaltepe-bakirkoy-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/bakirkoy/yesilyurt-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Esenyurt Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/esenyurt/ardicli-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/esenyurt/cumhuriyet-esenyurt-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/esenyurt/kirac-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/esenyurt/mehtercessme-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/esenyurt/fatih-esenyurt-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
+  <!-- Başakşehir Mahalleleri -->
+  <url><loc>https://kombiservisi34.com/basaksehir/kayabasi-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/basaksehir/ikitelli-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/basaksehir/sahintepe-basaksehir-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/basaksehir/guvercintepe-basaksehir-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/basaksehir/basak-basaksehir-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://kombiservisi34.com/basaksehir/onurkent-kombi-servisi</loc><lastmod>2026-05-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+
 </urlset>

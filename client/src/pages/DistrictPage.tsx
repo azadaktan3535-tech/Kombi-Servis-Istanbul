@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { getDistrictBySlug, districts } from "@/data/districts";
 import { services } from "@/data/services";
 import { neighborhoodsByDistrict } from "@/data/neighborhoods";
+import { getNeighborhoodsByDistrict } from "@/data/neighborhoodDetails";
 import ServiceCard from "@/components/ServiceCard";
 import NotFound from "@/pages/not-found";
 
@@ -18,6 +19,7 @@ export default function DistrictPage() {
 
   const nearbyDistricts = districts.filter(d => d.slug !== district.slug).slice(0, 8);
   const neighborhoods = neighborhoodsByDistrict[districtSlug] || [];
+  const neighborhoodDetails = getNeighborhoodsByDistrict(districtSlug);
 
   const pageUrl = `https://kombiservisi34.com/${district.slug}-kombi-servisi`;
   const districtFaqs = [
@@ -220,11 +222,23 @@ export default function DistrictPage() {
                 </div>
                 {neighborhoods.length > 0 && (
                   <div className="flex flex-wrap gap-1.5 mt-3">
-                    {neighborhoods.map(n => (
-                      <span key={n} className="bg-orange-50 border border-orange-100 text-orange-700 text-xs px-2.5 py-1 rounded-full font-medium">
-                        {n}
-                      </span>
-                    ))}
+                    {neighborhoods.map(n => {
+                      const detail = neighborhoodDetails.find(d => d.name === n);
+                      if (detail) {
+                        return (
+                          <Link key={n} href={`/${districtSlug}/${detail.slug}-kombi-servisi`} data-testid={`link-neighborhood-${detail.slug}`}>
+                            <span className="bg-orange-50 border border-orange-200 text-orange-700 text-xs px-2.5 py-1 rounded-full font-medium hover:bg-orange-100 cursor-pointer transition-colors">
+                              {n}
+                            </span>
+                          </Link>
+                        );
+                      }
+                      return (
+                        <span key={n} className="bg-orange-50 border border-orange-100 text-orange-700 text-xs px-2.5 py-1 rounded-full font-medium">
+                          {n}
+                        </span>
+                      );
+                    })}
                   </div>
                 )}
               </div>

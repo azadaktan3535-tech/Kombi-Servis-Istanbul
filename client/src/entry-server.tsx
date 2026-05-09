@@ -16,6 +16,7 @@ import Contact from "@/pages/Contact";
 import Privacy from "@/pages/Privacy";
 import ArticlesPage from "@/pages/ArticlesPage";
 import ArticlePage from "@/pages/ArticlePage";
+import NeighborhoodPage from "@/pages/NeighborhoodPage";
 import NotFound from "@/pages/not-found";
 
 export function render(url: string): string {
@@ -41,6 +42,7 @@ export function render(url: string): string {
                 <Route path="/makaleler" component={ArticlesPage} />
                 <Route path="/makale/:slug" component={ArticlePage} />
                 <Route path="/hizmet/:slug" component={ServicePage} />
+                <Route path="/:districtSlug/:neighborhoodSlug" component={NeighborhoodPage} />
                 <Route path="/:slug" component={DistrictPage} />
                 <Route component={NotFound} />
               </Switch>
