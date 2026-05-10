@@ -27,7 +27,7 @@ export default function DistrictPage() {
     { q: `${district.name}'de kombi tamiri ne kadar sürer?`, a: `${district.name} bölgesinde basit arızalar genellikle 1-2 saat içinde giderilir. Parça değişimi gerektiren işlemlerde parçanın temin süresine bağlı olarak bu süre uzayabilir.` },
     { q: `${district.name}'de kombi bakımı fiyatı nedir?`, a: `Kombi bakım fiyatı kombinin marka, model ve durumuna göre değişmektedir. ${district.name} için kesin fiyat almak üzere 0212 212 67 26 numaralı hattımızı arayabilirsiniz. İşe başlamadan önce fiyat teklifi sunulur.` },
     { q: `${district.name}'de acil kombi servisi var mı?`, a: `Evet, ${district.name} dahil İstanbul'un tüm ilçelerinde 7/24 acil kombi servisi sunuyoruz. Arama yapmanız durumunda en geç 2 saat içinde teknisyenimiz kapınızda olur.` },
-    { q: `${district.name}'de hangi kombi markaları için servis veriyorsunuz?`, a: `${district.name}'de Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA ve Ferroli başta olmak üzere tüm marka kombilere servis veriyoruz.` },
+    { q: `${district.name}'de hangi kombilere servis veriyorsunuz?`, a: `${district.name}'de piyasadaki tüm marka ve model kombilere servis veriyoruz. Teknisyenlerimiz geniş cihaz yelpazesinde deneyimlidir; yedek parça temininde de destek sağlanmaktadır.` },
     { q: `${district.name}'de kombi montajı ne kadar sürer?`, a: `${district.name}'de standart bir kombi montajı 3-5 saat arasında tamamlanmaktadır. Montaj öncesinde doğalgaz tesisatı ve baca kontrolü yapılır; eski kombi sökülerek yerine yeni cihaz takılır ve çalışır şekilde teslim edilir.` },
     { q: `${district.name}'de petek temizleme ne zaman yapılmalı?`, a: `${district.name}'deki apartman ve dairelerde petek temizliğinin her 2-3 yılda bir yaptırılması önerilir. Peteğiniz ısınmıyorsa veya alt kısımları üst kısımlarına göre daha soğuksa hemen temizleme yapılması gerekmektedir.` },
     { q: `${district.name}'de garantili kombi tamiri yapıyor musunuz?`, a: `Evet, ${district.name}'de yaptığımız tüm kombi tamir ve bakım işlemleri için işçilik garantisi veriyoruz. Kullandığımız yedek parçalar orijinal veya OEM standartlarında olup parça garantisi üretici firmaya aittir.` },
@@ -146,7 +146,7 @@ export default function DistrictPage() {
                   {district.uniqueContent}
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-4">
-                  {district.name} bölgesinde Bosch, Vaillant, Baymak, Demirdöküm, Ariston ve daha pek çok marka kombiye servis veriyoruz. Yıllık periyodik bakım, acil arıza giderme, sıfır kombi montajı ve petek temizleme hizmetlerimizle {district.name} sakinlerinin güvenilir kombi servis firması olarak hizmetinizdeyiz.
+                  Yıllık periyodik bakım, acil arıza giderme, sıfır kombi montajı ve petek temizleme hizmetlerimizle {district.name} sakinlerinin güvenilir kombi servis firması olarak hizmetinizdeyiz.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-4">
                   Kış mevsiminde aniden bozulan kombiniz için saatler beklemenize gerek yok. {district.name} kombi servis hattımızı aradığınızda en geç 2 saat içinde teknisyenimiz kapınızda olacaktır.
