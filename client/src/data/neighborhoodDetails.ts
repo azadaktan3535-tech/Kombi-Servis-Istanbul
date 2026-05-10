@@ -606,6 +606,424 @@ const details: NeighborhoodDetail[] = [
     intro: "Onurkent, Başakşehir'in köklü mahallelerinden biri olup planlı kentleşmenin izlerini taşıyan, bakımlı konut bloklarıyla çevrili sakin bir yerleşim alanıdır. Bölge sakinlerinin büyük çoğunluğunun uzun süredir ikamet etmesi, kombilerin yaşlanmasını ve kapsamlı yenileme gereksinimini beraberinde getirmektedir. Onurkent'te 10 yaşını geçen kombiler için kombi değişim danışmanlığı ve en ekonomik yenileme seçenekleri sunulmaktadır.",
     serviceContext: "Onurkent'te eski kombi sahiplerine yeni nesil A sınıfı enerji verimli cihazlara geçiş için karşılaştırmalı maliyet analizi yapılmaktadır.",
     keywords: "onurkent kombi servisi, onurkent kombi tamiri, başakşehir onurkent kombi bakımı"
+  },
+
+  // ── KADIKÖy ──────────────────────────────────────────────────────────────
+  {
+    slug: "moda",
+    name: "Moda",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Moda kombi servisi - Kadıköy Moda'da kombi tamir, bakım ve montaj. 7/24 acil servis: 0212 212 67 26",
+    intro: "Moda, Kadıköy'ün deniz kıyısında konumlanan, tarihi köşkleri ve Boğaz manzaralı apartmanlarıyla İstanbul'un en gözde semtlerinden biridir. Bölgedeki eski yapılar genellikle bacalı ya da hermetik dönüşüm geçirmiş kombi sistemlerine sahip olup düzenli bakım gerektirmektedir. Moda'nın dar sokaklarına hakim teknisyenlerimiz, arama yapılmasının ardından en kısa sürede adresinizde olur.",
+    serviceContext: "Moda'daki tarihi apartmanlarda baca dönüşüm danışmanlığı ve eski sistem kombilerin modern hermetik cihazlarla değişimi konusunda ücretsiz keşif sunulmaktadır.",
+    keywords: "moda kombi servisi, kadıköy moda kombi tamiri, moda kombi bakımı"
+  },
+  {
+    slug: "goztepe",
+    name: "Göztepe",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Göztepe kombi servisi - Kadıköy Göztepe'de kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
+    intro: "Göztepe, Kadıköy'ün iç kesimlerinde yoğun bir konut dokusuna sahip, çarşı ve sokak pazarlarıyla hareketli bir semttir. Bölgedeki orta ve büyük ölçekli apartmanlarda kombilere yoğun biçimde başvurulmakta; özellikle kış aylarında arıza çağrıları artış göstermektedir. Göztepe'de sabah erken saatlerden akşam geç saatlere kadar teknisyen ekibimiz hizmet vermektedir.",
+    serviceContext: "Göztepe'de yoğun kış sezonunda kısa randevu bekleme süresi ve öncelikli servis ile aynı gün müdahale garantisi sunulmaktadır.",
+    keywords: "göztepe kombi servisi, kadıköy göztepe kombi tamiri, göztepe kombi bakımı"
+  },
+  {
+    slug: "fenerbahce",
+    name: "Fenerbahçe",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Fenerbahçe kombi servisi - Kadıköy Fenerbahçe'de kombi tamir, bakım ve montaj. 0212 212 67 26",
+    intro: "Fenerbahçe, Marmara kıyısında villa ve lüks residansların sıralandığı, yeşil dokusuyla İstanbul'un prestijli mahallelerinden biridir. Bu bölgedeki yüksek kaliteli konutlarda yerden ısıtma ve yoğuşmalı kombi sistemleri yaygın olup bakım ve kalibrasyon hassasiyeti önem taşımaktadır. Fenerbahçe'de özel randevu sistemi ile müşteri uygunluğuna göre esnek servis zamanlaması yapılmaktadır.",
+    serviceContext: "Fenerbahçe'de villa ve rezidanslardaki yerden ısıtma entegre kombi sistemleri için özel bakım paketi ve yıllık periyodik kontrat seçeneği sunulmaktadır.",
+    keywords: "fenerbahçe kombi servisi, kadıköy fenerbahçe kombi tamiri, fenerbahçe kombi bakımı"
+  },
+  {
+    slug: "acibadem",
+    name: "Acıbadem",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Acıbadem kombi servisi - Kadıköy Acıbadem'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Acıbadem, Kadıköy ile Üsküdar sınırında, yüksek yapı yoğunluğuyla dikkat çeken bir konut bölgesidir. Eğimli arazi üzerine kurulmuş yapılarda ısıtma verimliliği önem kazanmakta; düzensiz basınç kayıpları ve eşanjör kirliliği en sık karşılaşılan sorunların başında gelmektedir. Acıbadem'de merdiven altı kombilerden büyük merkezi sistemlere kadar her ölçekte servisi yapılmaktadır.",
+    serviceContext: "Acıbadem'deki çok katlı binalarda kat başına basınç dengeleme ve petek havalandırma hizmetleri, kombi bakımıyla birlikte sunulmaktadır.",
+    keywords: "acıbadem kombi servisi, kadıköy acıbadem kombi tamiri, acıbadem kombi bakımı"
+  },
+  {
+    slug: "kosuyolu",
+    name: "Koşuyolu",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Koşuyolu kombi servisi - Kadıköy Koşuyolu'nda kombi tamir, bakım ve montaj. 0212 212 67 26",
+    intro: "Koşuyolu, Kadıköy'ün yeşil ve sakin konutlardan oluşan, müstakil ev ile bahçeli villların yer aldığı köklü bir semtidir. Bu tür yapılarda kombi seçimi ve kurulumu kritik önem taşıdığından montaj öncesi ücretsiz kapasite hesaplama danışmanlığı sunulmaktadır. Koşuyolu'nun sessiz sokak yapısı sayesinde teknisyenlerimiz park sorunu yaşamadan her adrese kolayca erişmektedir.",
+    serviceContext: "Koşuyolu'nda müstakil ev ve villa sahiplerine yönelik kombili ve merkezi sistem uyum analizi, montaj öncesi ücretsiz keşifle gerçekleştirilmektedir.",
+    keywords: "koşuyolu kombi servisi, kadıköy koşuyolu kombi tamiri, koşuyolu kombi bakımı"
+  },
+  {
+    slug: "bostanci",
+    name: "Bostancı",
+    districtSlug: "kadikoy",
+    districtName: "Kadıköy",
+    metaDescription: "Bostancı kombi servisi - Kadıköy Bostancı'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Bostancı, Kadıköy'ün sahil şeridindeki vapur iskele noktasına yakın konumuyla ticaret ve konutun iç içe geçtiği canlı bir semttir. Bölgedeki hem eski apartmanlar hem de yeni konut projeleri kombi çeşitliliği açısından zengin bir yelpazeye sahiptir. Bostancı'da deniz rutubetinin etkisiyle hızlanan korozyon nedeniyle eşanjör ve baca sistemleri daha sık kontrol gerektirmektedir.",
+    serviceContext: "Bostancı'da deniz iklimine yakın konumun getirdiği kireç ve nem sorunlarına yönelik koruyucu kombi bakımı ile iç bileşen temizliği hizmeti sunulmaktadır.",
+    keywords: "bostancı kombi servisi, kadıköy bostancı kombi tamiri, bostancı kombi bakımı"
+  },
+
+  // ── ÜSKÜDAR ──────────────────────────────────────────────────────────────
+  {
+    slug: "altunizade",
+    name: "Altunizade",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Altunizade kombi servisi - Üsküdar Altunizade'de kombi tamir, bakım ve montaj. 7/24 servis: 0212 212 67 26",
+    intro: "Altunizade, Üsküdar'ın en modern ve kurumsal kimliğe sahip mahallesidir; ofis kuleleri, alışveriş merkezi ve yüksek standartlı rezidanslarıyla bölgenin gelişim odağı konumundadır. Büyük rezidans ve ofis komplekslerinde merkezi ısıtma ile bireysel kombi sistemleri bir arada kullanılmakta, profesyonel bakım hizmeti talebi yüksek kalmaktadır. Altunizade'de kurumsal müşteriler için bakım sözleşmesi ve öncelikli servis hattı seçenekleri sunulmaktadır.",
+    serviceContext: "Altunizade'deki rezidans ve ofis binalarına yönelik periyodik bakım sözleşmesi ile öncelikli müdahale garantisi sağlanmaktadır.",
+    keywords: "altunizade kombi servisi, üsküdar altunizade kombi tamiri, altunizade kombi bakımı"
+  },
+  {
+    slug: "beylerbeyi",
+    name: "Beylerbeyi",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Beylerbeyi kombi servisi - Üsküdar Beylerbeyi'nde kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Beylerbeyi, Boğaz kıyısında tarihi yalıları ve saraya komşu sokaklarıyla İstanbul'un özgün dokusunu en canlı biçimde koruyan mahallelerden biridir. Yalı ve köşklerdeki ısıtma sistemleri genellikle eski tip olup dönüşüm ve modernizasyon hizmetlerine sıkça ihtiyaç duyulmaktadır. Beylerbeyi'nin kıyı şeridindeki yapılarda deniz rutubeti nedeniyle baca ve hava kanallarının periyodik kontrolü özellikle önerilmektedir.",
+    serviceContext: "Beylerbeyi'ndeki yalı ve tarihi yapılarda orijinal mimariyle uyumlu kombi kurulumu ve baca entegrasyonu için özel mühendislik danışmanlığı sunulmaktadır.",
+    keywords: "beylerbeyi kombi servisi, üsküdar beylerbeyi kombi tamiri, beylerbeyi kombi bakımı"
+  },
+  {
+    slug: "cengelkoy",
+    name: "Çengelköy",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Çengelköy kombi servisi - Üsküdar Çengelköy'de kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
+    intro: "Çengelköy, Boğaz'ın Anadolu yakasında yer alan, yemyeşil tepeleri ve tarihi çınarlarıyla İstanbul'un en sakin semtlerinden biridir. Bölgenin büyük bölümü müstakil yapılardan oluştuğundan kombi seçimi ve kapasite belirleme süreci kritik önem taşımaktadır. Çengelköy'ün ulaşım açısından görece uzak konumuna rağmen teknisyenlerimiz belirlenen randevu saatine tam zamanında yetişmektedir.",
+    serviceContext: "Çengelköy'deki müstakil evlerde uygun kapasite kombi seçimi ve doğalgaz tesisatı yenileme hizmetleri ücretsiz keşif ile başlamaktadır.",
+    keywords: "çengelköy kombi servisi, üsküdar çengelköy kombi tamiri, çengelköy kombi bakımı"
+  },
+  {
+    slug: "kandilli",
+    name: "Kandilli",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Kandilli kombi servisi - Üsküdar Kandilli'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kandilli, Boğaz manzaralı konumu ve sakin yaşam tarzıyla tercih edilen, lüks konutların yoğunlaştığı bir Üsküdar mahallesidir. Bölgedeki büyük villalarda yerden ısıtma ve yüksek kapasiteli kombi sistemleri yaygın olup teknisyenlerimiz bu sistem türlerinde özel uzmanlığa sahiptir. Kandilli'de kombi arızası yaşandığında 7/24 acil hattımızı arayarak en geç 2 saat içinde müdahale sağlayabilirsiniz.",
+    serviceContext: "Kandilli'deki villa ve büyük konutlarda yerden ısıtma entegre kombi sistemleri için yıllık bakım ve optimizasyon paketi sunulmaktadır.",
+    keywords: "kandilli kombi servisi, üsküdar kandilli kombi tamiri, kandilli kombi bakımı"
+  },
+  {
+    slug: "kisikli",
+    name: "Kısıklı",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Kısıklı kombi servisi - Üsküdar Kısıklı'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kısıklı, Üsküdar'ın iç kesimlerinde Çamlıca tepeleri eteklerinde kurulu, bahçeli konutların yaygın olduğu sakin bir mahalledir. Yüksek rakım ve kışın daha sert yaşanan hava koşulları donma riskini artırdığından donma koruma sistemlerinin periyodik testi bu bölgede önem kazanmaktadır. Kısıklı'da tatil öncesi kombi donma hazırlığı ve uzaktan izleme çözümleri için arayabilirsiniz.",
+    serviceContext: "Kısıklı'da yüksek kesimlerde yaşayan müşterilere tatil dönemi öncesi donma koruma testi ve sistemi devreye alma hizmeti sunulmaktadır.",
+    keywords: "kısıklı kombi servisi, üsküdar kısıklı kombi tamiri, kısıklı kombi bakımı"
+  },
+  {
+    slug: "kucukcamlica",
+    name: "Küçükçamlıca",
+    districtSlug: "uskudar",
+    districtName: "Üsküdar",
+    metaDescription: "Küçükçamlıca kombi servisi - Üsküdar Küçükçamlıca'da kombi tamir ve bakım. 0212 212 67 26",
+    intro: "Küçükçamlıca, Üsküdar'ın Çamlıca semtine bağlı, yeşil dokusu ve sakin konut yapısıyla huzurlu bir yaşam alanı sunan mahallerden biridir. Bölgede ağırlıklı olarak site ve müstakil konutlar yer almakta; hem bireysel hem de ortak ısıtma sistemleri kullanılmaktadır. Küçükçamlıca'da site yönetimleriyle anlaşmalı toplu bakım programları uygulanmaktadır.",
+    serviceContext: "Küçükçamlıca'daki sitelerde toplu kombi bakımı ile kat malikleri kuruluna sunulmak üzere teknik rapor ve maliyet analizi hazırlanmaktadır.",
+    keywords: "küçükçamlıca kombi servisi, üsküdar küçükçamlıca kombi tamiri, küçükçamlıca kombi bakımı"
+  },
+
+  // ── ATAŞEHİR ──────────────────────────────────────────────────────────────
+  {
+    slug: "icerenkoy",
+    name: "İçerenköy",
+    districtSlug: "atasehir",
+    districtName: "Ataşehir",
+    metaDescription: "İçerenköy kombi servisi - Ataşehir İçerenköy'de kombi tamir, bakım ve montaj. 0212 212 67 26",
+    intro: "İçerenköy, Ataşehir'in Kadıköy sınırına yakın, karma kullanım yapısıyla dikkat çeken dinamik bir semtidir. Bölgede hem eski siteler hem de yeni konut projeleri yer almakta; farklı nesil kombi sistemleri için kapsamlı servis imkânı sunulmaktadır. İçerenköy'de tüm marka ve model kombilere yedek parça temin ve tamiri yapılmaktadır.",
+    serviceContext: "İçerenköy'deki karma yapı stoğunda eski nesil kombilerin bakımı ve yeni nesil cihazlara dönüşüm danışmanlığı birlikte sunulmaktadır.",
+    keywords: "içerenköy kombi servisi, ataşehir içerenköy kombi tamiri, içerenköy kombi bakımı"
+  },
+  {
+    slug: "unalan",
+    name: "Ünalan",
+    districtSlug: "atasehir",
+    districtName: "Ataşehir",
+    metaDescription: "Ünalan kombi servisi - Ataşehir Ünalan'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Ünalan, Ataşehir'in Üsküdar ilçesiyle kesişen sınırında, Bağdat Caddesi'ne yakın konumuyla ulaşım avantajına sahip gelişmiş bir mahalledir. Yeni yapı projelerinin yoğunlaştığı bu bölgede montaj hizmetleri ön plana çıkmakta; inşaat bitim aşamasındaki binalara yönelik kombi montaj paketleri sunulmaktadır. Ünalan'da müteahhit ve yapı yöneticileriyle toplu kurulum sözleşmeleri yapılabilmektedir.",
+    serviceContext: "Ünalan'da yeni yapı teslim sürecindeki dairelere yönelik kombi montaj, devreye alma ve kullanıcı eğitimi paketi sunulmaktadır.",
+    keywords: "ünalan kombi servisi, ataşehir ünalan kombi tamiri, ünalan kombi bakımı"
+  },
+  {
+    slug: "kayisdagi",
+    name: "Kayışdağı",
+    districtSlug: "atasehir",
+    districtName: "Ataşehir",
+    metaDescription: "Kayışdağı kombi servisi - Ataşehir Kayışdağı'nda kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kayışdağı, Ataşehir'in doğusunda Kadıköy ve Ümraniye arasında konumlanan, son yıllarda hızla gelişen karma yapılı bir mahalledir. Bölgede yeni inşaat dönemlerinde tercih edilen yoğuşmalı kombilerin yaygınlaşması, verimlilik odaklı bakım talebini artırmaktadır. Kayışdağı'nda cihaz devreye alımından yıllık bakıma kadar tüm süreçler tek servis firmasından yönetilebilir.",
+    serviceContext: "Kayışdağı'nda yoğuşmalı kombi sahipleri için verimlilik bazlı yıllık bakım ve baca gazı analiz raporu hizmeti sunulmaktadır.",
+    keywords: "kayışdağı kombi servisi, ataşehir kayışdağı kombi tamiri, kayışdağı kombi bakımı"
+  },
+  {
+    slug: "bati-atasehir",
+    name: "Batı",
+    districtSlug: "atasehir",
+    districtName: "Ataşehir",
+    metaDescription: "Ataşehir Batı kombi servisi - Ataşehir merkezi bölgede kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Ataşehir Batı, ilçenin finans merkezi ile konut dokusunun iç içe geçtiği en dinamik bölgesini oluşturmaktadır. Plaza, residence ve alışveriş merkezlerini barındıran bu alanda kurumsal kombi bakımı ve acil servis talepleri yüksek seyretmektedir. Ataşehir Batı'da iş günleri 7.00-22.00, hafta sonları 9.00-18.00 saatleri arasında kesintisiz servis sunulmaktadır.",
+    serviceContext: "Ataşehir Batı'daki plaza ve rezidanslara yönelik kurumsal bakım sözleşmesi ve SLA garantili öncelikli servis paketi mevcuttur.",
+    keywords: "ataşehir kombi servisi, ataşehir batı kombi tamiri, ataşehir merkez kombi bakımı"
+  },
+  {
+    slug: "kucukbakkalkoyu",
+    name: "Küçükbakkalköy",
+    districtSlug: "atasehir",
+    districtName: "Ataşehir",
+    metaDescription: "Küçükbakkalköy kombi servisi - Ataşehir Küçükbakkalköy'de kombi tamir ve bakım. 0212 212 67 26",
+    intro: "Küçükbakkalköy, Ataşehir'in E-5 karayolu yakınında yer alan, hızlı dönüşüm geçiren bir konut ve ticaret alanıdır. Bölgedeki yeni yapılaşmayla birlikte modern kombi sistemleri yaygınlaşmış; montaj ve devreye alma hizmetlerine yoğun talep oluşmaktadır. Küçükbakkalköy'de kombi montajı sonrası kullanım eğitimi ve ilk bakım hatırlatma servisi ücretsiz olarak sağlanmaktadır.",
+    serviceContext: "Küçükbakkalköy'de yeni taşınan daire sahiplerine kombi kontrolü, basınç ayarı ve kullanım eğitimi içeren hoşgeldin bakım paketi uygulanmaktadır.",
+    keywords: "küçükbakkalköy kombi servisi, ataşehir küçükbakkalköy kombi tamiri, küçükbakkalköy kombi bakımı"
+  },
+
+  // ── MALTEPE ──────────────────────────────────────────────────────────────
+  {
+    slug: "baglarbasi-maltepe",
+    name: "Bağlarbaşı",
+    districtSlug: "maltepe",
+    districtName: "Maltepe",
+    metaDescription: "Maltepe Bağlarbaşı kombi servisi - Maltepe Bağlarbaşı'nda kombi tamir, bakım ve montaj. 0212 212 67 26",
+    intro: "Bağlarbaşı, Maltepe'nin Üsküdar sınırına yakın, köklü konut dokusunun hâkim olduğu sakin bir semtidir. Bölgedeki apartman yapısı 1980-2000 yılları arasında inşa edilmiş olup kombilerin önemli bir kısmı bakım ve ömür sonu değerlendirmesi aşamasına yaklaşmıştır. Bağlarbaşı'nda eski kombi sahiplerine yıllık bakım ile birlikte ücretsiz yaşam süresi değerlendirmesi yapılmaktadır.",
+    serviceContext: "Bağlarbaşı'nda 10 yılı geçmiş kombiler için ücretsiz teknik değerlendirme ve yenileme senaryoları karşılaştırması sunulmaktadır.",
+    keywords: "bağlarbaşı kombi servisi, maltepe bağlarbaşı kombi tamiri, bağlarbaşı kombi bakımı"
+  },
+  {
+    slug: "cevizli-maltepe",
+    name: "Cevizli",
+    districtSlug: "maltepe",
+    districtName: "Maltepe",
+    metaDescription: "Maltepe Cevizli kombi servisi - Maltepe Cevizli'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Cevizli, Maltepe'nin Bağdat Caddesi aksına bağlanan semtlerinden biri olup güçlü bir orta gelirli konut dokusuna sahiptir. Bölgedeki geniş aile konutlarında ısınma ihtiyacı yüksek olduğundan doğru kapasite ile çalışan kombinin verimliliği maddi tasarrufa doğrudan yansımaktadır. Cevizli'de teknisyenlerimiz kombi bakımı sırasında enerji tüketimini etkileyen tüm parametreleri raporlamaktadır.",
+    serviceContext: "Cevizli'de geniş daire sakinlerine yönelik kombi verimlilik raporu ve enerji tasarrufu hesaplama hizmeti bakımla birlikte sunulmaktadır.",
+    keywords: "cevizli maltepe kombi servisi, maltepe cevizli kombi tamiri, cevizli kombi bakımı"
+  },
+  {
+    slug: "altintepe",
+    name: "Altıntepe",
+    districtSlug: "maltepe",
+    districtName: "Maltepe",
+    metaDescription: "Altıntepe kombi servisi - Maltepe Altıntepe'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Altıntepe, Maltepe'nin sahil şeridine yakın, yerleşik mahalle kültürüyle tanınan bir semtidir. Bölgede yoğun bir apartman dokusu hâkim olup kombi arızalarında hızlı müdahale talebi en öncelikli beklentiler arasındadır. Altıntepe'de arama yapıldıktan sonra en geç 2 saatte kapıda olma hedefi tüm iş günleri için geçerlidir.",
+    serviceContext: "Altıntepe'de yoğun yerleşim düzeninde arıza gün içi çözüm garantisi ve tamir sonrası 30 gün işçilik güvencesi sunulmaktadır.",
+    keywords: "altıntepe kombi servisi, maltepe altıntepe kombi tamiri, altıntepe kombi bakımı"
+  },
+  {
+    slug: "kucukyali",
+    name: "Küçükyalı",
+    districtSlug: "maltepe",
+    districtName: "Maltepe",
+    metaDescription: "Küçükyalı kombi servisi - Maltepe Küçükyalı'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Küçükyalı, Maltepe'nin sahil kesiminde, plaj ve marina tesislerine yakın, deniz manzaralı konutlarıyla tercih edilen bir semttir. Sahile yakın yapılarda tuz ve nem içerikli hava, baca sistemlerinin daha hızlı korozyona uğramasına neden olmaktadır. Küçükyalı'da her yıl baca ve hava girişi kontrolü yapılması, olası karbonmonoksit riskini minimize etmek açısından kritik önem taşımaktadır.",
+    serviceContext: "Küçükyalı'daki sahile yakın konutlarda korozyon kaynaklı baca hasarı ve eşanjör aşınmasına yönelik yıllık koruyucu bakım paketi sunulmaktadır.",
+    keywords: "küçükyalı kombi servisi, maltepe küçükyalı kombi tamiri, küçükyalı kombi bakımı"
+  },
+  {
+    slug: "aydinevler",
+    name: "Aydınevler",
+    districtSlug: "maltepe",
+    districtName: "Maltepe",
+    metaDescription: "Aydınevler kombi servisi - Maltepe Aydınevler'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Aydınevler, Maltepe'nin iç kesimlerinde, TEM otoyoluna yakın, orta ölçekli apartman sitelerinin yoğunlaştığı bir mahalledir. Bölgedeki konutlarda kombi arızalarının büyük çoğunluğu kış başlangıcında tespit edilmektedir; bu nedenle Eylül-Ekim döneminde bakım yaptırmak hem ekonomik hem de pratik bir önlem sunmaktadır. Aydınevler'de kış öncesi erken bakım rezervasyonu yapanlara öncelikli servis ve indirim uygulanmaktadır.",
+    serviceContext: "Aydınevler'de kış öncesi bakım kampanyası kapsamında Eylül-Ekim aylarında rezervasyon yaptıran müşterilere öncelikli slot ve indirimli bakım fiyatı sunulmaktadır.",
+    keywords: "aydınevler kombi servisi, maltepe aydınevler kombi tamiri, aydınevler kombi bakımı"
+  },
+
+  // ── ÜMRANİYE ──────────────────────────────────────────────────────────────
+  {
+    slug: "atakent",
+    name: "Atakent",
+    districtSlug: "umraniye",
+    districtName: "Ümraniye",
+    metaDescription: "Atakent kombi servisi - Ümraniye Atakent'te kombi tamir, bakım ve montaj. 0212 212 67 26",
+    intro: "Atakent, Ümraniye'nin planlı kentleşmenin en başarılı örneklerinden birini sunan büyük ölçekli site mahallesinde yer almaktadır. Kapsamlı altyapısı ve yeşil alanlarıyla ailelerin yoğun olarak tercih ettiği bu bölgede site yönetimleri ile anlaşmalı toplu bakım programları uygulanmaktadır. Atakent'te site sakinlerine yönelik indirimli sezonluk bakım paketleri mevcuttur.",
+    serviceContext: "Atakent'teki büyük sitelerde site yönetimi koordinasyonuyla toplu kombi bakımı ve arıza takip sistemi uygulanmaktadır.",
+    keywords: "atakent kombi servisi, ümraniye atakent kombi tamiri, atakent kombi bakımı"
+  },
+  {
+    slug: "cakmak-umraniye",
+    name: "Çakmak",
+    districtSlug: "umraniye",
+    districtName: "Ümraniye",
+    metaDescription: "Ümraniye Çakmak kombi servisi - Ümraniye Çakmak Mahallesi'nde kombi tamir ve bakım. 0212 212 67 26",
+    intro: "Çakmak, Ümraniye'nin yoğun konut dokusuna sahip, farklı gelir gruplarından ailelerin bir arada yaşadığı köklü bir mahallesidir. Bölgede büyük çoğunluğu 15 yılı aşkın kombiler hizmet vermekte olup hem bakım hem de yenileme taleplerinde artış gözlemlenmektedir. Çakmak'ta saha teknisyenlerimiz mahallenin her köşesine tam vakitinde ulaşacak şekilde rotalandırılmaktadır.",
+    serviceContext: "Çakmak'ta eski kombi stoğu için hem onarım hem de değişim seçenekleri maliyet karşılaştırmalı olarak müşteriye sunulmaktadır.",
+    keywords: "çakmak ümraniye kombi servisi, ümraniye çakmak kombi tamiri, çakmak kombi bakımı"
+  },
+  {
+    slug: "idealtepe",
+    name: "İdealtepe",
+    districtSlug: "umraniye",
+    districtName: "Ümraniye",
+    metaDescription: "İdealtepe kombi servisi - Ümraniye İdealtepe'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "İdealtepe, Ümraniye'nin güneybatısında, TEM bağlantı yollarına yakın konumuyla erişim kolaylığı sağlayan bir konut bölgesidir. Bölgedeki orta ölçekli apartmanlar yoğun kullanım altında olup ısıtma sezonunda arıza oranları diğer dönemlere kıyasla belirgin şekilde artmaktadır. İdealtepe'de sezon başında kapsamlı bakım yaptıranlar, acil arıza durumlarında öncelikli müdahale hakkı kazanmaktadır.",
+    serviceContext: "İdealtepe'de ısıtma sezonu öncesi yapılan bakımlar için iş garantisi bir sonraki yıl bakım tarihine kadar uzatılmaktadır.",
+    keywords: "idealtepe kombi servisi, ümraniye idealtepe kombi tamiri, idealtepe kombi bakımı"
+  },
+  {
+    slug: "alemdag",
+    name: "Alemdağ",
+    districtSlug: "umraniye",
+    districtName: "Ümraniye",
+    metaDescription: "Alemdağ kombi servisi - Ümraniye Alemdağ'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Alemdağ, Ümraniye'nin orman alanlarına yakın kuzey kesiminde yer alan, müstakil ev ve bahçeli yapıların hâkim olduğu sakin bir bölgedir. Yüksek kotlu bu alanda kış aylarında donma riski daha fazla hissedilmekte; kombilerin donma koruma modunun düzgün çalışıp çalışmadığının yıllık kontrolü kritik önem taşımaktadır. Alemdağ'da kış öncesi müdahale ekibi bölgeye özel rotasyon planlamasıyla görevlendirilmektedir.",
+    serviceContext: "Alemdağ'ın yüksek kesimlerinde yaşayan sakinlere yönelik donma koruma testi ve boru izolasyon değerlendirmesi servis kapsamına dahildir.",
+    keywords: "alemdağ kombi servisi, ümraniye alemdağ kombi tamiri, alemdağ kombi bakımı"
+  },
+  {
+    slug: "parseller",
+    name: "Parseller",
+    districtSlug: "umraniye",
+    districtName: "Ümraniye",
+    metaDescription: "Parseller kombi servisi - Ümraniye Parseller'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Parseller, Ümraniye'nin doğusunda kentsel dönüşümün sürdüğü, yeni konutların yanı sıra eski yapıların da yer aldığı karma bir mahalledir. Dönüşüm sürecindeki binalarda eski kombi sistemleri ile yeni kurulumlar bir arada bulunmaktadır; bu durum kapsamlı servis uzmanlığı gerektirmektedir. Parseller'de kombi değişimini düşünenler için demo ziyareti ve yeni cihaz öneri hizmeti ücretsiz olarak sunulmaktadır.",
+    serviceContext: "Parseller'de kentsel dönüşüm kapsamındaki binalarda eski kombinin sökümü, yeni cihaz montajı ve gaz tesisatı revizyonu tek seferde gerçekleştirilmektedir.",
+    keywords: "parseller kombi servisi, ümraniye parseller kombi tamiri, parseller kombi bakımı"
+  },
+
+  // ── KARTAL ──────────────────────────────────────────────────────────────
+  {
+    slug: "soganlik",
+    name: "Soğanlık",
+    districtSlug: "kartal",
+    districtName: "Kartal",
+    metaDescription: "Soğanlık kombi servisi - Kartal Soğanlık'ta kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
+    intro: "Soğanlık, Kartal'ın en kalabalık mahallelerinden biri olup geniş konut blokları ve cadde üzeri ticaret alanlarıyla yoğun bir kentsel dokuya sahiptir. Yüksek nüfus yoğunluğu ile birlikte kombi servis talebi de sürekli artış göstermekte; bölgeye ayrılmış sabit teknisyen rotamız sayesinde müdahale süreleri kısa tutulmaktadır. Soğanlık'ta hafta içi 08.00-20.00, hafta sonu 09.00-17.00 arası kesintisiz servis sunulmaktadır.",
+    serviceContext: "Soğanlık'ta yoğun konut bölgesi avantajıyla gün içi birden fazla adrese hizmet verilebilmekte; bu durum randevu esnekliğini artırmaktadır.",
+    keywords: "soğanlık kombi servisi, kartal soğanlık kombi tamiri, soğanlık kombi bakımı"
+  },
+  {
+    slug: "yakacik",
+    name: "Yakacık",
+    districtSlug: "kartal",
+    districtName: "Kartal",
+    metaDescription: "Yakacık kombi servisi - Kartal Yakacık'ta kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Yakacık, Kartal'ın sanayi ve konut alanlarının iç içe geçtiği, çeşitli büyüklüklerde yapıların bulunduğu köklü bir mahallesidir. Sanayi tesislerinde çalışan aileler yoğun saatlerde eve döndüğünde acil servis talebinde bulunmakta; bu nedenle bölgeye yönelik akşam saati servisi planlaması özenle yapılmaktadır. Yakacık'ta 19.00-22.00 saatleri arasında mesai sonrası servis taleplerine karşılık verilmektedir.",
+    serviceContext: "Yakacık'ta mesai saatleri dışı acil kombi tamiri için özel gece servis planlaması uygulanmakta; ek ücret öncesinde bilgilendirme yapılmaktadır.",
+    keywords: "yakacık kombi servisi, kartal yakacık kombi tamiri, yakacık kombi bakımı"
+  },
+  {
+    slug: "kordonboyu",
+    name: "Kordonboyu",
+    districtSlug: "kartal",
+    districtName: "Kartal",
+    metaDescription: "Kordonboyu kombi servisi - Kartal Kordonboyu'nda kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kordonboyu, Kartal sahil şeridinde deniz manzaralı konumu ile konut ve ticaretin iç içe yaşandığı bir bölgedir. Sahil hattına yakın yapılarda nem ve tuzlu hava baca sistemlerini ve dış panelleri olumsuz etkilemekte; bu nedenle yıllık bakımlarda dış bileşen kontrolü özellikle önerilmektedir. Kordonboyu'nda sahil kesimindeki binalara hizmet veren teknisyenlerimiz bu bölgenin özelliklerini iyi bilmektedir.",
+    serviceContext: "Kordonboyu'ndaki sahile yakın binalarda yıllık bakımda baca çıkışı, hava girişi ve dış panel korozyon kontrolü standart olarak yapılmaktadır.",
+    keywords: "kordonboyu kombi servisi, kartal kordonboyu kombi tamiri, kordonboyu kombi bakımı"
+  },
+  {
+    slug: "atalar",
+    name: "Atalar",
+    districtSlug: "kartal",
+    districtName: "Kartal",
+    metaDescription: "Atalar kombi servisi - Kartal Atalar'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Atalar, Kartal ile Maltepe sınırında yer alan, yerleşik aile mahallesi özelliğiyle sakin ve köklü bir yapıya sahiptir. Bölgede apartman yoğunluğu yüksek olup kış aylarında ısınma sorunu yaşayan sakinlerin arama yoğunluğu belirgin biçimde artmaktadır. Atalar'da kış sezonunda oluşabilecek yoğun talebe hazırlıklı olabilmek için Ekim ayında erken randevu oluşturmanızı öneririz.",
+    serviceContext: "Atalar'da sezon başında erken bakım yaptıran sakinlere kış boyunca geçerli öncelikli arıza müdahale hakkı tanınmaktadır.",
+    keywords: "atalar kombi servisi, kartal atalar kombi tamiri, atalar kombi bakımı"
+  },
+
+  // ── PENDİK ──────────────────────────────────────────────────────────────
+  {
+    slug: "kaynarca",
+    name: "Kaynarca",
+    districtSlug: "pendik",
+    districtName: "Pendik",
+    metaDescription: "Kaynarca kombi servisi - Pendik Kaynarca'da kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
+    intro: "Kaynarca, Pendik'in merkez mahallelerinden biri olup köklü konut yapısı ve geniş nüfusuyla ilçenin en yaşlı semtlerinden biridir. Bölgedeki yapı stoğunun önemli bir kısmı 20+ yaşında olup kombi yenileme talebi sürekli artmaktadır. Kaynarca'da yeni kombi montajı için eski cihazın söküm ve bertarafı da hizmet kapsamına dahildir.",
+    serviceContext: "Kaynarca'da eski yapılardaki kombi değişiminde doğalgaz tesisatı revizyonu ve yeni montaj aynı ekip tarafından tek seferlik ziyarette tamamlanmaktadır.",
+    keywords: "kaynarca kombi servisi, pendik kaynarca kombi tamiri, kaynarca kombi bakımı"
+  },
+  {
+    slug: "kurtkoy",
+    name: "Kurtköy",
+    districtSlug: "pendik",
+    districtName: "Pendik",
+    metaDescription: "Kurtköy kombi servisi - Pendik Kurtköy'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kurtköy, Sabiha Gökçen Havalimanı'na yakın konumuyla Pendik'in gelişen ticaret ve lojistik merkezine dönüşmekte olan semtidir. Bölgede yeni konut projelerinin artmasıyla birlikte kombi montaj hizmetleri ön plana çıkmakta; inşaat bitim aşamasındaki binalara yönelik hızlı montaj kapasitesi sunulmaktadır. Kurtköy'de konut projesi müteahhitleriyle toplu montaj anlaşmaları yapılabilmektedir.",
+    serviceContext: "Kurtköy'de yeni yapı stoğu için kombi montaj, baca bağlantısı ve doğalgaz hattı entegrasyonu kapsamlı kurulum paketiyle sunulmaktadır.",
+    keywords: "kurtköy kombi servisi, pendik kurtköy kombi tamiri, kurtköy kombi bakımı"
+  },
+  {
+    slug: "guzelyali-pendik",
+    name: "Güzelyalı",
+    districtSlug: "pendik",
+    districtName: "Pendik",
+    metaDescription: "Güzelyalı kombi servisi - Pendik Güzelyalı'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Güzelyalı, Pendik'in Marmara kıyısındaki sahil mahallesi olup deniz manzaralı site ve rezidanslarıyla öne çıkmaktadır. Sahil hattındaki yapılarda tuzlu hava bileşeni baca gazı çıkışlarını ve dış panelleri olumsuz etkilemekte; korozyon riski standart binalara göre daha yüksek seyretmektedir. Güzelyalı'da sahil konumlu binalara yönelik yıllık koruyucu bakım planlama rehberi ücretsiz paylaşılmaktadır.",
+    serviceContext: "Güzelyalı'daki sahil sitelerinde yıllık bakımda tuzlu hava hasarlarına odaklı baca ve panel kontrolü standart servis kapsamındadır.",
+    keywords: "güzelyalı kombi servisi, pendik güzelyalı kombi tamiri, güzelyalı kombi bakımı"
+  },
+  {
+    slug: "yenimahalle-pendik",
+    name: "Yenimahalle",
+    districtSlug: "pendik",
+    districtName: "Pendik",
+    metaDescription: "Pendik Yenimahalle kombi servisi - Pendik Yenimahalle'de kombi tamir ve bakım. 0212 212 67 26",
+    intro: "Yenimahalle, Pendik'in iç kesimlerinde hızlı büyüyen konut stoğuyla dikkat çeken, genç aile nüfusunun yoğunlaştığı bir mahalledir. Bölgede yeni yapılaşmalar devam ettiğinden hem montaj hem de devreye alma talepleri yüksek kalmaktadır. Yenimahalle'de yeni taşınan ailelere kombi kullanım kılavuzu eğitimi ve bakım takvimi hatırlatma hizmeti ücretsiz olarak sunulmaktadır.",
+    serviceContext: "Pendik Yenimahalle'de yeni taşınan konut sahiplerine kombi kontrolü, kullanım eğitimi ve ilk yıl bakım planlama paketi uygulanmaktadır.",
+    keywords: "pendik yenimahalle kombi servisi, pendik kombi tamiri, yenimahalle kombi bakımı"
+  },
+
+  // ── BEYKOZ ──────────────────────────────────────────────────────────────
+  {
+    slug: "pasabahce",
+    name: "Paşabahçe",
+    districtSlug: "beykoz",
+    districtName: "Beykoz",
+    metaDescription: "Paşabahçe kombi servisi - Beykoz Paşabahçe'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Paşabahçe, Beykoz'un Boğaz kıyısında tarihi cam fabrikasının miras alanına komşu, sakin ve köklü bir mahallesidir. Bölgedeki yapıların büyük bölümü eski olmakla birlikte son yıllarda modernizasyon çalışmaları hız kazanmış ve hermetik kombi sistemlerine geçiş artmıştır. Paşabahçe'de eski bacalı kombilerden hermetik sisteme dönüşüm için ücretsiz teknik fizibilite yapılmaktadır.",
+    serviceContext: "Paşabahçe'de bacalı-hermetik sistem dönüşümünde baca mühendislik hesabı ve gerekli tadilat tahmini ücretsiz keşifle sunulmaktadır.",
+    keywords: "paşabahçe kombi servisi, beykoz paşabahçe kombi tamiri, paşabahçe kombi bakımı"
+  },
+  {
+    slug: "kavacik",
+    name: "Kavacık",
+    districtSlug: "beykoz",
+    districtName: "Beykoz",
+    metaDescription: "Kavacık kombi servisi - Beykoz Kavacık'ta kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Kavacık, TEM otoyolunun Anadolu yakasındaki çıkışına yakın konumuyla Beykoz'un en gelişmiş ticaret ve konut bölgelerinden biridir. Bölgedeki plaza ve lüks konut projelerinde yoğuşmalı ve yerden ısıtmalı sistemler tercih edilmekte; bu sistemlerin bakımı özel teknik bilgi gerektirmektedir. Kavacık'ta kurumsal ofis ve rezidanslara yönelik SLA bazlı periyodik bakım sözleşmesi sunulmaktadır.",
+    serviceContext: "Kavacık'taki ofis ve rezidanslarda yıllık bakım sözleşmesiyle tüm arızalar belirlenmiş yanıt süresi içinde giderilmekte ve rapor düzenlenmektedir.",
+    keywords: "kavacık kombi servisi, beykoz kavacık kombi tamiri, kavacık kombi bakımı"
+  },
+
+  // ── SANCAKTEPE ──────────────────────────────────────────────────────────────
+  {
+    slug: "samandira",
+    name: "Samandıra",
+    districtSlug: "sancaktepe",
+    districtName: "Sancaktepe",
+    metaDescription: "Samandıra kombi servisi - Sancaktepe Samandıra'da kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Samandıra, Sancaktepe'nin en kalabalık ve köklü mahallesi olup geniş konut sitelerinden müstakil evlere kadar çeşitli yapı türlerini barındırmaktadır. Bölge sakinlerinin büyük çoğunluğu uzun yıllardır burada ikamet etmekte; bu durum kombinlerin yaşlanmasını ve yoğun servis ihtiyacını beraberinde getirmektedir. Samandıra'da geniş coğrafi kapsam nedeniyle iki teknisyen rotası eş zamanlı olarak görevlendirilmektedir.",
+    serviceContext: "Samandıra'da konut yoğunluğuna karşılık verebilmek için çift teknisyen rotası ile gün içi müdahale kapasitesi artırılmıştır.",
+    keywords: "samandıra kombi servisi, sancaktepe samandıra kombi tamiri, samandıra kombi bakımı"
+  },
+  {
+    slug: "sarigazi",
+    name: "Sarıgazi",
+    districtSlug: "sancaktepe",
+    districtName: "Sancaktepe",
+    metaDescription: "Sarıgazi kombi servisi - Sancaktepe Sarıgazi'de kombi tamir ve bakım hizmetleri. 0212 212 67 26",
+    intro: "Sarıgazi, Sancaktepe'nin E-5 otoyoluna yakın, karma konut ve küçük sanayi alanlarından oluşan hareketli bir mahallesidir. Bölgede farklı gelir gruplarından sakinler ikamet etmekte; uygun fiyatlı ve hızlı müdahale kombine hizmetine olan talep yüksek kalmaktadır. Sarıgazi'de her bütçeye uygun tamir ve bakım seçenekleri sunulmakta; kredi kartıyla taksitli ödeme imkânı sağlanmaktadır.",
+    serviceContext: "Sarıgazi'de ekonomik bakım paketleri ve taksitli ödeme seçeneği ile kombi servisinin erişilebilirliği artırılmaktadır.",
+    keywords: "sarıgazi kombi servisi, sancaktepe sarıgazi kombi tamiri, sarıgazi kombi bakımı"
+  },
+  {
+    slug: "fatih-sancaktepe",
+    name: "Fatih",
+    districtSlug: "sancaktepe",
+    districtName: "Sancaktepe",
+    metaDescription: "Sancaktepe Fatih kombi servisi - Sancaktepe Fatih Mahallesi'nde kombi tamir ve bakım. 0212 212 67 26",
+    intro: "Sancaktepe Fatih Mahallesi, ilçenin yeni yerleşim alanlarından biri olup son on yılda hız kazanan konut üretimiyle büyük büyüme göstermiştir. Yeni yapıların ağırlıklı olduğu bu bölgede montaj ve devreye alma hizmetlerine yoğun talep yaşanmakta; garanti kapsamındaki ilk bakımlar da servis ekibimizce yürütülmektedir.",
+    serviceContext: "Sancaktepe Fatih'te yeni teslim konutlarda devreye alma, ilk bakım ve kullanıcı eğitimi birlikte sunulmaktadır.",
+    keywords: "sancaktepe fatih kombi servisi, sancaktepe kombi tamiri, fatih mahalle kombi bakımı"
   }
 ];
 
