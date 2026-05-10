@@ -38,10 +38,6 @@ export default function NeighborhoodPage() {
       a: `Evet, ${detail.name} ve ${detail.districtName} genelinde haftanın 7 günü 24 saat kombi tamir ve bakım hizmetleri sunmaktayız. Gece ve tatil günlerinde de aynı kalitede servis sağlıyoruz.`
     },
     {
-      q: `${detail.name}'de hangi kombi markaları servis edilir?`,
-      a: `${detail.name}'de piyasadaki tüm marka ve model kombilere servis veriyoruz. Teknisyenlerimiz geniş marka yelpazesinde deneyimlidir; yedek parça temininde de destek sağlanmaktadır.`
-    },
-    {
       q: `${detail.name}'de kombi bakım ücreti nedir?`,
       a: `${detail.name}'deki kombi bakım ücreti kombinizin markasına, modeline ve bakım kapsamına göre değişmektedir. Sabit gizli ücret uygulamıyoruz; işe başlamadan önce net fiyat teklifi sunulur.`
     },
