@@ -26,7 +26,7 @@ export default function NeighborhoodPage() {
   if (!detail || !district) return <NotFound />;
 
   const pageUrl = `https://kombiservisi34.com/${districtSlug}/${rawNeighborhoodSlug}-kombi-servisi`;
-  const pageTitle = `${detail.name} Kombi Servisi | 7/24 Acil Tamir & Bakım`;
+  const pageTitle = `${detail.name} Kombi Servisi 7/24 | Tamir, Bakım, Petek Temizliği`;
   const h1 = `${detail.name} Kombi Servisi`;
 
   const faqs = [
