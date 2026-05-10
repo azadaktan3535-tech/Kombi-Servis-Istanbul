@@ -1,12 +1,10 @@
 import { useParams } from "wouter";
 import { Link } from "wouter";
-import { Phone, MessageCircle, CheckCircle, MapPin, Clock, ChevronRight, ArrowLeft, Wrench, Shield, Star, Zap } from "lucide-react";
+import { Phone, MessageCircle, CheckCircle, MapPin, Clock, ChevronRight, ArrowLeft, Wrench, Shield, Zap, Timer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getNeighborhoodDetail } from "@/data/neighborhoodDetails";
 import { getDistrictBySlug } from "@/data/districts";
 import NotFound from "@/pages/not-found";
-
-const BRANDS = ["Bosch", "Vaillant", "Baymak", "Demirdöküm", "Ariston", "Buderus", "Junkers", "ECA", "Ferroli", "Viessmann", "Protherm", "Saunier Duval"];
 
 const SERVICES = [
   { icon: Wrench, title: "Kombi Tamiri", desc: "Tüm marka ve modellerde arıza tespiti ve onarım" },
@@ -28,6 +26,7 @@ export default function NeighborhoodPage() {
   const pageUrl = `https://kombiservisi34.com/${districtSlug}/${rawNeighborhoodSlug}-kombi-servisi`;
   const pageTitle = `${detail.name} Kombi Servisi 7/24 | Tamir, Bakım, Petek Temizliği`;
   const h1 = `${detail.name} Kombi Servisi`;
+  const mapQuery = encodeURIComponent(`${detail.name} ${detail.districtName} İstanbul`);
 
   const faqs = [
     {
@@ -74,8 +73,7 @@ export default function NeighborhoodPage() {
           "addressCountry": "TR"
         },
         "openingHours": "Mo-Su 00:00-23:59",
-        "priceRange": "₺₺",
-        "telephone": "+902122126726"
+        "priceRange": "₺₺"
       })}</script>
       <script type="application/ld+json">{JSON.stringify({
         "@context": "https://schema.org",
@@ -143,13 +141,11 @@ export default function NeighborhoodPage() {
             </a>
           </div>
 
-          <div className="flex flex-wrap gap-4 text-sm text-gray-400">
-            {["Aynı Gün Servis", "Garantili Onarım", "Tüm Markalar", "Orijinal Yedek Parça"].map(f => (
-              <div key={f} className="flex items-center gap-2">
-                <CheckCircle className="w-4 h-4 text-orange-400" />
-                <span>{f}</span>
-              </div>
-            ))}
+          {/* Lokal vaat bandı */}
+          <div className="flex flex-wrap items-center gap-3 bg-white/10 border border-white/20 rounded-xl px-5 py-3 w-fit">
+            <Timer className="w-5 h-5 text-orange-300 flex-shrink-0" />
+            <span className="text-white font-semibold text-sm">{detail.name}'e en geç <span className="text-orange-300">1-2 saat</span> içinde geliyoruz</span>
+            <span className="hidden sm:block text-gray-400 text-xs">· Gece, hafta sonu ve tatil günleri dahil</span>
           </div>
         </div>
       </section>
@@ -175,6 +171,19 @@ export default function NeighborhoodPage() {
                 </p>
               </div>
 
+              {/* Sokak isimleri - varsa göster */}
+              {detail.streets && detail.streets.length > 0 && (
+                <div className="bg-orange-50 border border-orange-100 rounded-xl p-5">
+                  <h3 className="text-base font-bold text-gray-900 mb-2 flex items-center gap-2">
+                    <MapPin className="w-4 h-4 text-orange-500" />
+                    {detail.name}'de Hizmet Verdiğimiz Başlıca Sokak ve Caddeler
+                  </h3>
+                  <p className="text-gray-600 text-sm leading-relaxed">
+                    {detail.streets.join(", ")} ve çevre sokaklardaki tüm adreslere hizmet vermekteyiz.
+                  </p>
+                </div>
+              )}
+
               <div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">
                   {detail.name}'de Kombi Arızaları ve Çözümleri
@@ -183,7 +192,7 @@ export default function NeighborhoodPage() {
                   Kombi arızaları beklenmedik anlarda ortaya çıkabilmektedir. {detail.name} Mahallesi'nde en sık karşılaştığımız sorunlar şunlardır: ateşleme problemi, düşük sistem basıncı, eşanjör kirlenmesi, genleşme tankı arızası ve elektronik kart hatası. Bu arızaların büyük çoğunluğu aynı ziyarette giderilmekte; nadir durumlarda özel parça temini gerekmektedir.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Acil çağrılarınızda teknisyenimiz ortalama 90-120 dakika içinde {detail.name}'deki adresinize ulaşmaktadır. Gece, hafta sonu ve resmi tatillerde de ek ücret talep etmeksizin acil servis garantisi veriyoruz.
+                  Acil çağrılarınızda teknisyenimiz <strong>en geç 1-2 saat içinde</strong> {detail.name}'deki adresinize ulaşmaktadır. Gece, hafta sonu ve resmi tatillerde de ek ücret talep etmeksizin acil servis garantisi veriyoruz.
                 </p>
               </div>
 
@@ -200,7 +209,8 @@ export default function NeighborhoodPage() {
             {/* Sağ: CTA kartı */}
             <div className="space-y-5">
               <div className="bg-orange-500 rounded-2xl p-6 text-white shadow-lg">
-                <h3 className="text-lg font-bold mb-2">{detail.name} için Hemen Ara</h3>
+                <h3 className="text-lg font-bold mb-1">{detail.name} için Hemen Ara</h3>
+                <p className="text-orange-200 text-xs mb-1 font-medium">⚡ En geç 1-2 saatte adresinizde</p>
                 <p className="text-orange-100 text-sm mb-4 leading-relaxed">
                   7/24 acil kombi servisi için bizi arayın veya WhatsApp'tan yazın.
                 </p>
@@ -271,6 +281,26 @@ export default function NeighborhoodPage() {
         </div>
       </section>
 
+      {/* HARİTA */}
+      <section className="py-10 bg-white">
+        <div className="max-w-7xl mx-auto px-4">
+          <h2 className="text-xl font-bold text-gray-900 mb-4 text-center">
+            {detail.name} Mahallesi — Hizmet Bölgemiz
+          </h2>
+          <div className="rounded-2xl overflow-hidden border border-gray-200 shadow-sm" style={{ height: 340 }}>
+            <iframe
+              title={`${detail.name} kombi servisi harita`}
+              src={`https://maps.google.com/maps?q=${mapQuery}&t=&z=15&ie=UTF8&iwloc=&output=embed`}
+              width="100%"
+              height="340"
+              style={{ border: 0 }}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* SSS */}
       <section className="py-12 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
@@ -294,9 +324,11 @@ export default function NeighborhoodPage() {
           <h2 className="text-2xl md:text-3xl font-bold mb-3">
             {detail.name} Kombi Servis için Hemen Arayın
           </h2>
-          <p className="text-orange-100 mb-7 leading-relaxed">
+          <p className="text-orange-100 mb-2 leading-relaxed">
             {detail.districtName}/{detail.name} bölgesinde 7/24 kombi tamir, bakım ve montaj hizmetleri.
-            Özel teknik servis hizmeti verilmektedir; yetkili servis değildir.
+          </p>
+          <p className="text-orange-200 text-sm mb-7">
+            ⚡ En geç 1-2 saatte kapınızdayız · Özel teknik servis; yetkili servis değildir.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a href="tel:02122126726" data-testid="link-bottom-phone">

@@ -7,6 +7,7 @@ export interface NeighborhoodDetail {
   intro: string;
   serviceContext: string;
   keywords: string;
+  streets?: string[];
 }
 
 const details: NeighborhoodDetail[] = [
@@ -19,7 +20,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Fulya kombi servisi - Şişli Fulya'da kombi tamir, bakım ve montaj. 7/24 acil servis, aynı gün hizmet: 0212 212 67 26",
     intro: "Fulya, Şişli'nin Mecidiyeköy sınırında yer alan, yüksek katlı ofis ve konut projelerinin iç içe geçtiği dinamik bir mahalledir. Bölgedeki modern yapılarda merkezi ısıtma sistemleri yerini kombilere bırakmış olup yıllık bakım ihtiyacı oldukça yüksektir. Fulya'nın yoğun ulaşım ağı sayesinde teknisyenlerimiz mahalle içindeki her adrese en kısa sürede ulaşmaktadır.",
     serviceContext: "Fulya'da özellikle Bosch ve Vaillant marka kombiler yaygın olup eşanjör ve baskı kayıpları en sık karşılaşılan arızalar arasındadır.",
-    keywords: "fulya kombi servisi, fulya kombi tamiri, fulya kombi bakımı, şişli fulya kombi"
+    keywords: "fulya kombi servisi, fulya kombi tamiri, fulya kombi bakımı, şişli fulya kombi",
+    streets: ["Fulya Caddesi", "Şehit Muhtar Bey Caddesi", "Hakkı Yeten Caddesi", "Vişnezade Sokak", "Rumeli Caddesi"]
   },
   {
     slug: "mecidiyekoy",
@@ -29,7 +31,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Mecidiyeköy kombi servisi - Kombi arıza, bakım ve tamir. Aynı gün servis garantisi: 0212 212 67 26",
     intro: "Mecidiyeköy, İstanbul'un en yoğun iş ve yaşam merkezlerinden biri olarak hem ofis kulelerini hem de kalabalık konut bloklarını bünyesinde barındırmaktadır. Bölgenin büyük çoğunluğunu oluşturan 1980-2000 yapımı apartmanlarda kombiler yoğun kullanım nedeniyle sık arıza yapmaktadır. Mecidiyeköy'ün merkezi konumu teknisyenlerimizin ilçenin dört bir yanından kolayca ulaşmasını sağlamaktadır.",
     serviceContext: "Mecidiyeköy'de bina yönetimlerine toplu bakım anlaşması seçeneğimiz mevcuttur; birden fazla bağımsız bölüm için özel fiyat sunulmaktadır.",
-    keywords: "mecidiyeköy kombi servisi, mecidiyeköy kombi tamiri, mecidiyeköy kombi bakımı"
+    keywords: "mecidiyeköy kombi servisi, mecidiyeköy kombi tamiri, mecidiyeköy kombi bakımı",
+    streets: ["Büyükdere Caddesi", "Eski Büyükdere Caddesi", "Şehit Asım Caddesi", "Mecidiyeköy Yolu Caddesi", "Darülaceze Caddesi"]
   },
   {
     slug: "nisantasi",
@@ -39,7 +42,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Nişantaşı kombi servisi - Lüks konut ve butik binalara özel kombi tamir, bakım. 7/24: 0212 212 67 26",
     intro: "Nişantaşı, İstanbul'un en prestijli yaşam bölgelerinden biri olup lüks butik konutlar ve bakımlı apartman binaları ile tanınmaktadır. Bu bölgede Buderus, Viessmann ve Junkers gibi üst segment marka kombiler tercih edilmekte; cihazların periyodik bakımına özellikle önem verilmektedir. Nişantaşı'nın sakin ve yerleşik yapısı, hizmet ekiplerimizin rahatlıkla park edip çalışmasına olanak tanımaktadır.",
     serviceContext: "Nişantaşı'nda üst segment kombi markalarına yönelik yedek parça stoğumuzu sürekli güncel tutmaktayız; Viessmann ve Buderus parçaları genellikle aynı gün temin edilebilmektedir.",
-    keywords: "nişantaşı kombi servisi, nişantaşı kombi tamiri, nişantaşı kombi bakımı"
+    keywords: "nişantaşı kombi servisi, nişantaşı kombi tamiri, nişantaşı kombi bakımı",
+    streets: ["Abdi İpekçi Caddesi", "Vali Konağı Caddesi", "Teşvikiye Caddesi", "Mim Kemal Öke Caddesi", "Akkavak Sokak"]
   },
   {
     slug: "harbiye",
@@ -79,7 +83,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Osmanbey kombi servisi - Osmanbey'de kombi arıza, bakım, tamir ve montaj. 7/24 servis: 0212 212 67 26",
     intro: "Osmanbey, tekstil ve moda sektörünün kalbinin attığı, ticari binaların yanı sıra çok sayıda konut apartmanını da barındıran canlı bir Şişli mahallesidir. Hem iş yerleri hem de konutlar için kombiye olan yüksek talep, bölgede düzenli bakım hizmetini vazgeçilmez kılmaktadır. Osmanbey'in yoğun gündüz trafiğini dikkate alarak sabah erken ve akşam saatlerinde randevu avantajı sunmaktayız.",
     serviceContext: "Osmanbey'deki ticari binalarda birden fazla kombi bulunan işyerleri için toplu bakım paketlerimizden yararlanabilirsiniz.",
-    keywords: "osmanbey kombi servisi, osmanbey kombi tamiri, osmanbey kombi bakımı"
+    keywords: "osmanbey kombi servisi, osmanbey kombi tamiri, osmanbey kombi bakımı",
+    streets: ["Rumeli Caddesi", "Halaskargazi Caddesi", "Ergenekon Caddesi", "Pangaltı Caddesi", "Meşrutiyet Caddesi"]
   },
   {
     slug: "tesvikiye",
@@ -101,7 +106,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Ortaköy kombi servisi - Boğaz kıyısında kombi tamir, bakım ve montaj. 7/24 acil: 0212 212 67 26",
     intro: "Boğaz kıyısında cami ve köprü manzarasıyla ünlü Ortaköy, geleneksel konut dokusu ile modern yapıları bir arada barındırmaktadır. Boğaz'dan esen nemli rüzgarlar, özellikle baca çıkışlarının açık olduğu konutlarda kombi eşanjörlerinin hızla paslanmasına yol açmaktadır. Ortaköy'ün sahil şeridindeki yoğun turizm trafiğine karşın teknisyenlerimiz alternatif giriş güzergahlarını kullanarak zamanında hizmet vermektedir.",
     serviceContext: "Ortaköy'de denize yakın yapılarda eşanjör ve branşman borularında yoğun kireç ve korozyon görülmekte; kimyasal temizleme hizmetimiz bu sorunu etkin biçimde çözmektedir.",
-    keywords: "ortaköy kombi servisi, ortaköy kombi tamiri, beşiktaş ortaköy kombi"
+    keywords: "ortaköy kombi servisi, ortaköy kombi tamiri, beşiktaş ortaköy kombi",
+    streets: ["Muallim Naci Caddesi", "İskele Meydanı Sokak", "Salhane Sokak", "Dereboyu Caddesi", "Çırağan Caddesi"]
   },
   {
     slug: "bebek",
@@ -111,7 +117,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Bebek kombi servisi - Lüks Bebek konutlarında kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
     intro: "Bebek, Boğaz'ın Avrupa yakasındaki en gözde yerleşim bölgelerinden biri olup villa ve lüks rezidanslarıyla prestijli bir yaşam alanı sunmaktadır. Bu bölgedeki konutlarda Viessmann, Junkers ve Buderus gibi premium Avrupa markası kombiler tercih edilmekte; teknik servis beklentileri de buna uygun yüksek standarttadır. Bebek'in vilaları için özel randevu sistemi ile esneklik ve gizlilik konusunda tam destek sağlıyoruz.",
     serviceContext: "Bebek villalarında çok bölgeli sistem (multi-zone) ve yerden ısıtma entegrasyon hizmetimiz de sunulmaktadır; kombinin havuz ve kalorifer devresiyle uyumlu çalışması sağlanmaktadır.",
-    keywords: "bebek kombi servisi, bebek kombi tamiri, beşiktaş bebek kombi bakımı"
+    keywords: "bebek kombi servisi, bebek kombi tamiri, beşiktaş bebek kombi bakımı",
+    streets: ["Cevdet Paşa Caddesi", "İstanbul Caddesi", "Akdeniz Caddesi", "Dilek Sokak", "Bebek Sahil Yolu"]
   },
   {
     slug: "levent",
@@ -121,7 +128,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Levent kombi servisi - İş merkezi ve konutlarda kombi tamir, bakım. Hızlı servis: 0212 212 67 26",
     intro: "Levent, İstanbul'un finans ve kurumsal dünyasının kalbi konumundaki modern gökdelenleri ve rezidanslarıyla öne çıkan bir Beşiktaş mahallesidir. Plaza binalarındaki ofis katlarında merkezi kombi sistemleri yaygın olup arıza durumunda iş sürekliliğini korumak için acil müdahale kritik önem taşımaktadır. Levent'teki yüksek yapılarda teknisyenlerimiz kat saatlerine ve bina güvenlik sistemlerine uyumlu çalışmaktadır.",
     serviceContext: "Levent'te kurumsal binaların çatı katı veya bodrum katı makine dairelerindeki merkezi sistem kombinlerine periyodik bakım sözleşmesi sunulmaktadır.",
-    keywords: "levent kombi servisi, levent kombi tamiri, beşiktaş levent kombi bakımı"
+    keywords: "levent kombi servisi, levent kombi tamiri, beşiktaş levent kombi bakımı",
+    streets: ["Nisbetiye Caddesi", "Büyükdere Caddesi", "Levent Caddesi", "Yapı Kredi Plaza Sokak", "Kanyon Caddesi"]
   },
   {
     slug: "etiler",
@@ -617,7 +625,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Moda kombi servisi - Kadıköy Moda'da kombi tamir, bakım ve montaj. 7/24 acil servis: 0212 212 67 26",
     intro: "Moda, Kadıköy'ün deniz kıyısında konumlanan, tarihi köşkleri ve Boğaz manzaralı apartmanlarıyla İstanbul'un en gözde semtlerinden biridir. Bölgedeki eski yapılar genellikle bacalı ya da hermetik dönüşüm geçirmiş kombi sistemlerine sahip olup düzenli bakım gerektirmektedir. Moda'nın dar sokaklarına hakim teknisyenlerimiz, arama yapılmasının ardından en kısa sürede adresinizde olur.",
     serviceContext: "Moda'daki tarihi apartmanlarda baca dönüşüm danışmanlığı ve eski sistem kombilerin modern hermetik cihazlarla değişimi konusunda ücretsiz keşif sunulmaktadır.",
-    keywords: "moda kombi servisi, kadıköy moda kombi tamiri, moda kombi bakımı"
+    keywords: "moda kombi servisi, kadıköy moda kombi tamiri, moda kombi bakımı",
+    streets: ["Moda Caddesi", "Caferağa Mektebi Sokak", "Bahariye Caddesi", "Serasker Caddesi", "Yoğurtçu Parkı Sokak"]
   },
   {
     slug: "goztepe",
@@ -627,7 +636,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Göztepe kombi servisi - Kadıköy Göztepe'de kombi tamir, bakım ve montaj hizmetleri. 0212 212 67 26",
     intro: "Göztepe, Kadıköy'ün iç kesimlerinde yoğun bir konut dokusuna sahip, çarşı ve sokak pazarlarıyla hareketli bir semttir. Bölgedeki orta ve büyük ölçekli apartmanlarda kombilere yoğun biçimde başvurulmakta; özellikle kış aylarında arıza çağrıları artış göstermektedir. Göztepe'de sabah erken saatlerden akşam geç saatlere kadar teknisyen ekibimiz hizmet vermektedir.",
     serviceContext: "Göztepe'de yoğun kış sezonunda kısa randevu bekleme süresi ve öncelikli servis ile aynı gün müdahale garantisi sunulmaktadır.",
-    keywords: "göztepe kombi servisi, kadıköy göztepe kombi tamiri, göztepe kombi bakımı"
+    keywords: "göztepe kombi servisi, kadıköy göztepe kombi tamiri, göztepe kombi bakımı",
+    streets: ["Bağdat Caddesi", "Dr. Esat Işık Caddesi", "Göztepe İstasyon Caddesi", "Şehit Oğuz Sokak", "Söğütlüçeşme Caddesi"]
   },
   {
     slug: "fenerbahce",
@@ -637,7 +647,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Fenerbahçe kombi servisi - Kadıköy Fenerbahçe'de kombi tamir, bakım ve montaj. 0212 212 67 26",
     intro: "Fenerbahçe, Marmara kıyısında villa ve lüks residansların sıralandığı, yeşil dokusuyla İstanbul'un prestijli mahallelerinden biridir. Bu bölgedeki yüksek kaliteli konutlarda yerden ısıtma ve yoğuşmalı kombi sistemleri yaygın olup bakım ve kalibrasyon hassasiyeti önem taşımaktadır. Fenerbahçe'de özel randevu sistemi ile müşteri uygunluğuna göre esnek servis zamanlaması yapılmaktadır.",
     serviceContext: "Fenerbahçe'de villa ve rezidanslardaki yerden ısıtma entegre kombi sistemleri için özel bakım paketi ve yıllık periyodik kontrat seçeneği sunulmaktadır.",
-    keywords: "fenerbahçe kombi servisi, kadıköy fenerbahçe kombi tamiri, fenerbahçe kombi bakımı"
+    keywords: "fenerbahçe kombi servisi, kadıköy fenerbahçe kombi tamiri, fenerbahçe kombi bakımı",
+    streets: ["Bağdat Caddesi", "Kızıltoprak Caddesi", "Parkiçi Yolu", "Fenerbahçe Parkı Sokak", "Fener Yolu"]
   },
   {
     slug: "acibadem",
@@ -679,7 +690,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Altunizade kombi servisi - Üsküdar Altunizade'de kombi tamir, bakım ve montaj. 7/24 servis: 0212 212 67 26",
     intro: "Altunizade, Üsküdar'ın en modern ve kurumsal kimliğe sahip mahallesidir; ofis kuleleri, alışveriş merkezi ve yüksek standartlı rezidanslarıyla bölgenin gelişim odağı konumundadır. Büyük rezidans ve ofis komplekslerinde merkezi ısıtma ile bireysel kombi sistemleri bir arada kullanılmakta, profesyonel bakım hizmeti talebi yüksek kalmaktadır. Altunizade'de kurumsal müşteriler için bakım sözleşmesi ve öncelikli servis hattı seçenekleri sunulmaktadır.",
     serviceContext: "Altunizade'deki rezidans ve ofis binalarına yönelik periyodik bakım sözleşmesi ile öncelikli müdahale garantisi sağlanmaktadır.",
-    keywords: "altunizade kombi servisi, üsküdar altunizade kombi tamiri, altunizade kombi bakımı"
+    keywords: "altunizade kombi servisi, üsküdar altunizade kombi tamiri, altunizade kombi bakımı",
+    streets: ["Altunizade Caddesi", "Kısıklı Caddesi", "Bulgurlu Caddesi", "Barbaros Caddesi", "Ayrılıkçeşme Sokak"]
   },
   {
     slug: "beylerbeyi",
@@ -689,7 +701,8 @@ const details: NeighborhoodDetail[] = [
     metaDescription: "Beylerbeyi kombi servisi - Üsküdar Beylerbeyi'nde kombi tamir ve bakım hizmetleri. 0212 212 67 26",
     intro: "Beylerbeyi, Boğaz kıyısında tarihi yalıları ve saraya komşu sokaklarıyla İstanbul'un özgün dokusunu en canlı biçimde koruyan mahallelerden biridir. Yalı ve köşklerdeki ısıtma sistemleri genellikle eski tip olup dönüşüm ve modernizasyon hizmetlerine sıkça ihtiyaç duyulmaktadır. Beylerbeyi'nin kıyı şeridindeki yapılarda deniz rutubeti nedeniyle baca ve hava kanallarının periyodik kontrolü özellikle önerilmektedir.",
     serviceContext: "Beylerbeyi'ndeki yalı ve tarihi yapılarda orijinal mimariyle uyumlu kombi kurulumu ve baca entegrasyonu için özel mühendislik danışmanlığı sunulmaktadır.",
-    keywords: "beylerbeyi kombi servisi, üsküdar beylerbeyi kombi tamiri, beylerbeyi kombi bakımı"
+    keywords: "beylerbeyi kombi servisi, üsküdar beylerbeyi kombi tamiri, beylerbeyi kombi bakımı",
+    streets: ["İskele Caddesi", "Yalıboyu Caddesi", "Çengelköy Caddesi", "Nuhkuyusu Caddesi", "Mihrabat Caddesi"]
   },
   {
     slug: "cengelkoy",
