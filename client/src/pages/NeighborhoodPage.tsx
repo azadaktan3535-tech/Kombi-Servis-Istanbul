@@ -40,7 +40,7 @@ export default function NeighborhoodPage() {
     },
     {
       q: `${detail.name}'de hangi kombi markaları servis edilir?`,
-      a: `${detail.name}'de Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli, Viessmann ve diğer tüm marka kombilere servis veriyoruz.`
+      a: `${detail.name}'de piyasadaki tüm marka ve model kombilere servis veriyoruz. Teknisyenlerimiz geniş marka yelpazesinde deneyimlidir; yedek parça temininde de destek sağlanmaktadır.`
     },
     {
       q: `${detail.name}'de kombi bakım ücreti nedir?`,
@@ -171,7 +171,7 @@ export default function NeighborhoodPage() {
                   {detail.serviceContext} {detail.districtName} ilçesindeki tüm mahallelerde olduğu gibi {detail.name}'de de aynı gün servis garantisi sunmaktayız. Teknisyenlerimiz kombinin bulunduğu katı dahi aramaksızın doğrudan müdahale etmekte; iş bitiminde sahaya dökümünü içeren teknik raporu sizinle paylaşmaktadır.
                 </p>
                 <p className="text-gray-700 leading-relaxed">
-                  Bosch, Vaillant, Baymak, Demirdöküm, Ariston, Buderus, Junkers, ECA, Ferroli ve Viessmann başta olmak üzere piyasadaki tüm kombi markalarına müdahale edebilen teknisyen kadromuz; elektronik kart arızalarından gaz valfi değişimine, eşanjör temizliğinden termostat ayarına kadar geniş bir yelpazede hizmet vermektedir. İşe başlamadan önce net fiyat teklifimizi sunuyor; onay vermeden çalışmıyoruz.
+                  Teknisyen kadromuz elektronik kart arızalarından gaz valfi değişimine, eşanjör temizliğinden termostat ayarına kadar geniş bir yelpazede hizmet vermektedir. İşe başlamadan önce net fiyat teklifimizi sunuyor; onay vermeden çalışmıyoruz.
                 </p>
               </div>
 
